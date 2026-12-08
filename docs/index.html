@@ -652,6 +652,47 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 .jhere{text-align:center;font-weight:800;color:#d23c3c;padding:6px}
 .jlist{padding-left:20px;line-height:1.7}
 @media (min-width:700px){ .jmap{max-width:760px;margin:0 auto} .jn{max-width:60%} .jdot{width:64px;height:64px;font-size:30px} .jlab b{font-size:16px} }
+
+/* ===== Peta ilustrasi (satu skrin) ===== */
+.jctl{display:flex;gap:8px;margin:0 0 8px}
+.jctl .seg{flex:1;margin:0}
+.jctl .seg button{padding:8px 4px;font-size:13px}
+.jlay{display:block}
+.jside{display:none}
+.imap{position:relative;height:520px;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#1c4f3d 0%,#2c5a3a 30%,#7c6a3d 62%,#b08a4c 100%);box-shadow:var(--shadow);touch-action:manipulation}
+[data-theme=light] .imap{background:linear-gradient(180deg,#bfe3d2 0%,#d7ead4 30%,#ead8ad 62%,#e2c58d 100%)}
+.imap .iz{position:absolute;left:0;right:0;top:0;bottom:90px}
+.imap .iz>svg{position:absolute;inset:0;width:100%;height:100%}
+.imap .r0{fill:none;stroke:#e9d9a8;stroke-width:16px;stroke-linecap:round;stroke-linejoin:round;opacity:.5;vector-effect:non-scaling-stroke}
+.imap .r1{fill:none;stroke:#fff;stroke-width:2px;stroke-dasharray:6 7;opacity:.85;vector-effect:non-scaling-stroke}
+.imap .r2{fill:none;stroke:var(--acc);stroke-width:7px;stroke-linecap:round;stroke-linejoin:round;opacity:.95;vector-effect:non-scaling-stroke}
+[data-theme=light] .imap .r0{stroke:#fff;opacity:.9}[data-theme=light] .imap .r1{stroke:#b89a5a}
+.imap .deco{position:absolute;font-size:18px;opacity:.8;pointer-events:none}
+.lm{position:absolute;transform:translate(-50%,-50%);width:84px;background:none;border:none;padding:0;cursor:pointer;text-align:center;color:inherit;font:inherit}
+.lm .e{position:relative;display:flex;align-items:center;justify-content:center;margin:0 auto;width:46px;height:46px;border-radius:50%;background:rgba(6,35,26,.6);border:2.5px solid var(--pc);font-size:24px;transition:transform .15s}
+.lm:active .e{transform:scale(.92)}
+.lm .t{display:block;font-size:11.5px;font-weight:800;color:#fff;text-shadow:0 1px 3px #000,0 0 6px rgba(0,0,0,.6);margin-top:3px;line-height:1.1}
+[data-theme=light] .lm .t{color:#123;text-shadow:0 0 4px #fff,0 0 8px #fff}
+[data-theme=light] .lm .e{background:rgba(255,255,255,.85)}
+.lm.done .e{background:#2f9a68;border-color:#bff5d9}
+.lm.done .e::after{content:'✓';position:absolute;top:-5px;right:-5px;background:#3ecf8e;color:#06231a;font-weight:900;border-radius:50%;width:19px;height:19px;font-size:12px;line-height:19px;border:2px solid #06231a}
+.lm.cur .e{width:56px;height:56px;border:3px solid #ff5c5c;background:#06231a;font-size:28px;animation:jpulse 1.8s infinite}
+.lm.sel .e{box-shadow:0 0 0 4px var(--acc)}
+.lm .pin{position:absolute;top:-24px;left:50%;transform:translateX(-50%);font-size:21px;animation:bob 1.6s ease-in-out infinite;z-index:2}
+.jrs{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(6,35,26,.7);font-size:20px;cursor:pointer;z-index:3}
+.jnowf{position:absolute;left:12px;right:12px;bottom:12px;z-index:3;display:flex;gap:10px;align-items:center;cursor:pointer;background:rgba(6,35,26,.93);border:1.5px solid #ff5c5c;border-radius:16px;padding:9px 12px;color:#eaf5ef;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.jnowf small{display:block;font-size:11.5px;color:#ff9b9b}
+.jnowf b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.jnowf .kk .k{width:18px;height:18px}
+.jnowf .jbig{font-size:30px}
+.jp{text-align:center;line-height:1.1}.jp b{font-size:16px}.jp small{color:#a9c9bb!important}
+.jbtop{margin-top:8px}
+@media (min-width:700px){
+  .jlay{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,1fr);gap:16px;align-items:start}
+  .jside{display:block;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px;box-shadow:var(--shadow)}
+  .lm{width:110px}.lm .e{width:56px;height:56px;font-size:28px}.lm.cur .e{width:66px;height:66px;font-size:32px}.lm .t{font-size:13px}
+  .imap .deco{font-size:24px}
+}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -676,7 +717,7 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 <nav class="bnav" id="bnav"></nav>
 <div class="modal" id="modal"><div class="sheet"><div class="grab"></div><div style="text-align:right"><button class="mini" id="closeSheet">✕</button></div><div id="sheetBody"></div></div></div>
 <div class="toast" id="toast"></div>
-<script>window.APP_BUILD="2.1.b85b4c";</script>
+<script>window.APP_BUILD="2.1.50ae6d";</script>
 <script>/* L(bm,en) — teks dwibahasa */
 function L(bm,en){ return {bm, en: en ?? bm}; }
 
@@ -3563,6 +3604,19 @@ const KSVG={
 const KNAME={rukun:L('Rukun','Pillar'),wajib:L('Wajib','Obligatory'),sunat:L('Sunat','Sunnah')};
 function kIcon(k){ return `<i class="k ${k}" title="${T(KNAME[k])}" aria-label="${T(KNAME[k])}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${KSVG[k]}</svg></i>`; }
 function kIcons(n){ return ['rukun','wajib','sunat'].filter(k=>(n[k]||[]).length).map(kIcon).join(''); }
+/* label pendek & kedudukan pada peta ilustrasi (% lebar/tinggi) */
+JNODES[0].s=L('Rumah','Home'); JNODES[0].x=20; JNODES[0].y=76.0;
+JNODES[1].s=L('Penerbangan','Flight'); JNODES[1].x=52; JNODES[1].y=70.8;
+JNODES[2].s=L('Bersiap ihram','Get ready'); JNODES[2].x=80; JNODES[2].y=62.9;
+JNODES[3].s=L('Niat di miqat','Miqat'); JNODES[3].x=66; JNODES[3].y=53.3;
+JNODES[4].s=L('Ke Makkah','To Makkah'); JNODES[4].x=36; JNODES[4].y=48.1;
+JNODES[5].s=L('Masuk Masjid','Enter mosque'); JNODES[5].x=18; JNODES[5].y=37.6;
+JNODES[6].s=L('Tawaf','Tawaf'); JNODES[6].x=46; JNODES[6].y=30.6;
+JNODES[7].s=L('Solat & Zamzam','Prayer & Zamzam'); JNODES[7].x=78; JNODES[7].y=25.3;
+JNODES[8].s=L('Saie','Sa\'i'); JNODES[8].x=72; JNODES[8].y=13.1;
+JNODES[9].s=L('Tahallul','Tahallul'); JNODES[9].x=42; JNODES[9].y=7.0;
+JNODES[10].s=L('Selesai','Complete'); JNODES[10].x=16; JNODES[10].y=14.9;
+
 function jr(){ if(!S.jr) S.jr={run:1,cur:'j1',done:{},start:null,hist:[]}; return S.jr; }
 const jIdx = id => JNODES.findIndex(n=>n.id===id);
 const jTime = ts => ts ? new Date(ts).toLocaleString(S.lang==='en'?'en-GB':'ms-MY',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}) : '';
@@ -3588,27 +3642,39 @@ function jSetHere(id){
   }
   R.cur=id; if(S.jMode==='live' && !R.start) R.start=Date.now(); save(); render(); toast('📍 '+T(JNODES[i].t));
 }
-function jOpen(id){
+function jDetail(id, inPanel){
   const R=jr(), i=jIdx(id), n=JNODES[i], done=R.done[id], live=S.jMode==='live', isCur=R.cur===id;
   const sec=(cls,lbl,arr)=>arr&&arr.length?`<div class="jsec ${cls}"><span class="ktag ${cls}">${kIcon(cls)} ${lbl}</span><ul>${arr.map(x=>`<li>${esc(T(x))}</li>`).join('')}</ul></div>`:'';
-  openSheet(`<div class="jhead" style="--pc:${JPHASE[n.ph].c}"><span class="jbig">${n.e}</span><div><small>${T(L('Hentian','Stop'))} ${i+1}/${JNODES.length} · ${T(JPHASE[n.ph].t)}</small><div class="h2" style="margin:2px 0 0">${esc(T(n.t))}</div><div class="small muted">📍 ${esc(T(n.where))}</div></div></div>
+  return `<div class="jhead" style="--pc:${JPHASE[n.ph].c}"><span class="jbig">${n.e}</span><div><small>${T(L('Hentian','Stop'))} ${i+1}/${JNODES.length} · ${T(JPHASE[n.ph].t)}</small><div class="h2" style="margin:2px 0 0">${esc(T(n.t))}</div><div class="small muted">📍 ${esc(T(n.where))}</div></div></div>
     ${done?`<div class="jdone">✅ ${T(L('Siap','Done'))} · ${jTime(done)}</div>`:''}
     ${jr().run>1&&n.second?`<div class="tipbox small">🔁 ${esc(T(n.second))}</div>`:''}
+    <div class="jbtns jbtop">
+      ${!isCur?`<button class="btn" data-jact="here" data-id="${id}">📍 ${T(L('Saya di sini sekarang','I am here now'))}</button>`:`<div class="jhere">📍 ${live?T(L('Anda di sini','You are here')):T(L('Hentian dipilih','Selected stop'))}</div>`}
+      ${live?`<button class="btn ${done?'ghost':''}" data-jact="done" data-id="${id}">${done?T(L('↺ Batal tanda siap','↺ Unmark')):T(L('✓ Tandakan siap','✓ Mark done'))}</button>`:''}
+    </div>
     ${sec('rukun',T(L('Rukun — mesti','Pillar — must')),n.rukun)}
     ${sec('wajib',T(L('Wajib / syarat sah','Obligatory / conditions')),n.wajib)}
     ${sec('sunat',T(L('Sunat — digalakkan','Sunnah — encouraged')),n.sunat)}
     ${n.doa?.length?`<div class="small muted" style="margin:10px 0 4px">📿 ${u('doaRel')}</div>${n.doa.map(doaChip).join('')}`:''}
     <div class="jbtns">
-      ${!isCur?`<button class="btn" id="jHere">📍 ${T(L('Saya di sini sekarang','I am here now'))}</button>`:`<div class="jhere">📍 ${T(L('Anda di sini','You are here'))}</div>`}
-      ${live?`<button class="btn ${done?'ghost':''}" id="jDone">${done?T(L('↺ Batal tanda siap','↺ Unmark')):T(L('✓ Tandakan siap','✓ Mark done'))}</button>`:''}
-      ${n.tool?`<button class="btn ghost" data-go="${n.tool}" id="jTool">${T(n.toolT)}</button>`:''}
-      ${n.step?`<button class="btn ghost" data-go="guide/${n.step}" id="jFull">📖 ${T(L('Panduan penuh','Full guide'))}</button>`:''}
-      ${n.go?`<button class="btn ghost" data-go="${n.go}" id="jGo">${T(n.goT)}</button>`:''}
-    </div>`);
-  const h=$('#jHere'); if(h) h.onclick=()=>{ closeSheet(); jSetHere(id); };
-  const d=$('#jDone'); if(d) d.onclick=()=>{ const on=!jr().done[id]; jMarkDone(id,on); if(on) vib(40); closeSheet(); render(); if(on){ const R=jr(); const nx=JNODES[jIdx(R.cur)]; if(nx && nx.id!==id && !R.done[nx.id]) toast('➡️ '+T(L('Seterusnya','Next'))+': '+T(nx.t)); } };
-  ['jTool','jFull','jGo'].forEach(k=>{ const b=$('#'+k); if(b) b.addEventListener('click',()=>closeSheet()); });
+      ${n.tool?`<button class="btn ghost" data-go="${n.tool}" data-jclose>${T(n.toolT)}</button>`:''}
+      ${n.step?`<button class="btn ghost" data-go="guide/${n.step}" data-jclose>📖 ${T(L('Panduan penuh','Full guide'))}</button>`:''}
+      ${n.go?`<button class="btn ghost" data-go="${n.go}" data-jclose>${T(n.goT)}</button>`:''}
+    </div>`;
 }
+function jWide(){ return innerWidth>=700; }
+function jOpen(id){
+  if(jWide() && document.getElementById('jside')){ S._jSel=id; render(); return; }
+  openSheet(jDetail(id,false));
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-jact]'); if(b){ const id=b.dataset.id, inSheet=!!b.closest('#modal');
+    if(b.dataset.jact==='here'){ if(inSheet) closeSheet(); jSetHere(id); }
+    else { const on=!jr().done[id]; jMarkDone(id,on); if(on) vib(40); if(inSheet) closeSheet(); render();
+      if(on){ const R=jr(); const nx=JNODES[jIdx(R.cur)]; if(nx && nx.id!==id && !R.done[nx.id]){ toast('➡️ '+T(L('Seterusnya','Next'))+': '+T(nx.t)); if(jWide()){ S._jSel=nx.id; render(); } } } }
+    return; }
+  if(e.target.closest('#modal [data-jclose]')) closeSheet();
+});
 function jResetSheet(){
   const R=jr(); const nd=JNODES.filter(x=>R.done[x.id]).length;
   openSheet(`<div class="h2" style="margin-top:0">🔁 ${T(L('Mula semula','Start again'))}</div>
@@ -3625,58 +3691,50 @@ function jResetSheet(){
 
 function guideModeSwitch(){
   const m=S.guideMode||'map';
-  return `<div class="seg gseg"><button class="${m==='map'?'on':''}" data-gmode="map">🗺️ ${T(L('Peta perjalanan','Journey map'))}</button><button class="${m==='list'?'on':''}" data-gmode="list">📋 ${T(L('Senarai langkah','Step list'))}</button></div>`;
+  return `<div class="seg gseg"><button class="${m==='map'?'on':''}" data-gmode="map">🗺️ ${T(L('Peta','Map'))}</button><button class="${m==='list'?'on':''}" data-gmode="list">📋 ${T(L('Senarai','List'))}</button></div>`;
 }
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-gmode]'); if(b){ S.guideMode=b.dataset.gmode; save(); render(); } });
 
+const JDECO=[['☁️',5,2],['🌙',90,32],['🏜️',90,48],['🌴',5,60]];
+const jY = y => 10 + (y-7)*79/69;   // sebar menegak dalam ruang di atas kad
 function journeyView(){
   const R=jr(), live=S.jMode==='live';
   const nd=JNODES.filter(x=>R.done[x.id]).length, ci=jIdx(R.cur);
+  const sel = jWide() ? (S._jSel && jIdx(S._jSel)>=0 ? S._jSel : R.cur) : R.cur;
   after(()=>{
-    $$('.jn').forEach(el=>el.onclick=()=>jOpen(el.dataset.j));
+    $$('.lm').forEach(el=>el.onclick=()=>jOpen(el.dataset.j));
     $$('[data-jmode]').forEach(b=>b.onclick=()=>{ S.jMode=b.dataset.jmode; save(); render(); });
     const rs=$('#jRs'); if(rs) rs.onclick=jResetSheet;
-    const nx=$('#jNext'); if(nx) nx.onclick=()=>jOpen(R.cur);
-    jDrawRoad();
-    if(S._jScroll!==false){ const c=$('.jn.cur'); if(c && live) setTimeout(()=>c.scrollIntoView({block:'center',behavior:'smooth'}),150); }
+    const nx=$('#jNow'); if(nx) nx.onclick=()=>jOpen(R.cur);
+    jFit();
   });
-  let lastPh='';
-  const rows=JNODES.map((n,i)=>{
-    const ph = n.ph!==lastPh ? (lastPh=n.ph, `<div class="jph" style="--pc:${JPHASE[n.ph].c}"><span>${JPHASE[n.ph].e} ${T(JPHASE[n.ph].t)}</span></div>`) : '';
-    const st = R.done[n.id]?'done':(R.cur===n.id?'cur':(i<ci?'skip':''));
-    const kinds=kIcons(n);
-    return ph+`<div class="jrow ${i%2?'r':'l'}"><div class="jn ${st}" data-j="${n.id}" style="--pc:${JPHASE[n.ph].c}">
-      <div class="jdot">${R.done[n.id]?'✓':n.e}${R.cur===n.id?'<span class="jpin">📍</span>':''}</div>
-      <div class="jlab"><small>${i+1}</small><b>${esc(T(n.t))}</b><span class="jk">${kinds}</span>${R.done[n.id]&&live?`<em>${jTime(R.done[n.id])}</em>`:''}</div></div></div>`;
-  }).join('');
+  const upto=Math.max(ci, ...JNODES.map((n,i)=>R.done[n.id]?i:-1));
+  const road='M'+JNODES.map(n=>`${n.x} ${jY(n.y)}`).join(' L');
+  const prog=upto>0?'M'+JNODES.slice(0,upto+1).map(n=>`${n.x} ${jY(n.y)}`).join(' L'):'';
+  const lms=JNODES.map((n,i)=>{ const st=R.done[n.id]?'done':(R.cur===n.id?'cur':''); const isSel=jWide()&&sel===n.id&&R.cur!==n.id;
+    return `<button class="lm ${st} ${isSel?'sel':''}" data-j="${n.id}" style="left:${n.x}%;top:${jY(n.y)}%;--pc:${JPHASE[n.ph].c}" aria-label="${esc(T(n.t))}">${R.cur===n.id?'<span class="pin">📍</span>':''}<span class="e">${n.e}</span><span class="t">${esc(T(n.s))}</span></button>`; }).join('');
   const cur=JNODES[ci];
-  return `${guideModeSwitch()}
-  <div class="jtop">
-    <div class="seg jseg"><button class="${!live?'on':''}" data-jmode="learn">📖 ${T(L('Belajar','Learn'))}</button><button class="${live?'on live':''}" data-jmode="live">🔴 ${T(L('Live','Live'))}</button></div>
-    ${live?`<div class="jstat"><b>${T(L(`Umrah ke-${R.run}`,`Umrah #${R.run}`))}</b> · ${nd}/${JNODES.length} ${T(L('siap','done'))}${R.start?` · ${T(L('mula','started'))} ${jTime(R.start)}`:''}<div class="bar" style="margin-top:6px"><i style="width:${nd/JNODES.length*100}%"></i></div></div>`
-      :`<div class="small muted">${T(L('Tekan mana-mana hentian untuk lihat apa yang rukun, wajib dan sunat. Tukar ke mod Live semasa mengerjakan umrah.','Tap any stop to see what is a pillar, obligatory or sunnah. Switch to Live while performing umrah.'))}</div>`}
-  </div>
-  <div class="jnow" id="jNext" style="--pc:${JPHASE[cur.ph].c}"><span class="jbig">${cur.e}</span><div style="flex:1"><small>📍 ${live?T(L('Anda di sini','You are here')):T(L('Hentian dipilih','Selected stop'))}</small><b>${esc(T(cur.t))}</b><div class="small">${kIcons(cur)} ${T(L('Lihat apa perlu dibuat','See what to do'))} ›</div></div></div>
-  <div class="jlegend small">${['rukun','wajib','sunat'].map(k=>`<span>${kIcon(k)} ${T(KNAME[k])}</span>`).join('')}</div>
-  <div class="jmap" id="jmap"><svg class="jroad" id="jroad"></svg>${rows}
-    <div class="jfinish ${nd===JNODES.length?'on':''}">🏁 ${nd===JNODES.length?T(L('Umrah selesai — Alhamdulillah!','Umrah complete — Alhamdulillah!')):T(L('Tamat tahallul','End of tahallul'))}</div></div>
-  ${live?`<div class="row" style="margin-top:12px"><button class="btn ghost" id="jRs">🔁 ${T(L('Mula semula / umrah kedua','Restart / second umrah'))}</button></div>`:''}
+  const mapHTML=`<div class="jmapw"><div class="imap" id="imap"><div class="iz">
+     <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${road}" class="r0"/><path d="${road}" class="r1"/>${prog?`<path d="${prog}" class="r2"/>`:''}</svg>
+     ${JDECO.map(([e,x,y])=>`<span class="deco" style="left:${x}%;top:${y}%">${e}</span>`).join('')}
+     ${lms}</div>
+     ${live?`<button class="jrs" id="jRs" aria-label="${T(L('Mula semula','Restart'))}">🔁</button>`:''}
+     <div class="jnowf" id="jNow"><span class="jbig">${cur.e}</span><div style="flex:1;min-width:0"><small>📍 ${live?T(L('Anda di sini · tekan untuk butiran','You are here · tap for details')):T(L('Tekan mana-mana ikon untuk butiran','Tap any icon for details'))}</small><b>${esc(T(cur.t))}</b><span class="kk">${kIcons(cur)}</span></div>${live?`<div class="jp"><b>${nd}/${JNODES.length}</b><small>${T(L('siap','done'))}</small></div>`:''}</div>
+   </div></div>`;
+  return `<div class="jctl">${guideModeSwitch()}<div class="seg jseg"><button class="${!live?'on':''}" data-jmode="learn">📖 ${T(L('Belajar','Learn'))}</button><button class="${live?'on live':''}" data-jmode="live">🔴 ${T(L('Live','Live'))}</button></div></div>
+  <div class="jlay">${mapHTML}<aside class="jside" id="jside">${jDetail(sel,true)}</aside></div>
+  ${live&&R.start?`<div class="small muted" style="margin-top:8px">${T(L(`Umrah ke-${R.run} · dimulakan ${jTime(R.start)}`,`Umrah #${R.run} · started ${jTime(R.start)}`))}</div>`:''}
   ${R.hist.length?`<div class="h2">🗂️ ${T(L('Sejarah umrah','Umrah history'))}</div><div class="card list">${R.hist.map(h=>`<div class="li"><span class="ic">🕋</span><div><b>${T(L(`Umrah ke-${h.run}`,`Umrah #${h.run}`))}</b><span class="muted">${jTime(h.start)}${h.end?' → '+jTime(h.end):''} · ${h.n}/${JNODES.length}</span></div></div>`).join('')}</div>`:''}
   <div class="warnbox small">${T(L('Mengikut mazhab Syafie: rukun umrah 5 (niat ihram, tawaf, saie, bergunting, tertib) dan wajib umrah 2 (ihram dari miqat, meninggalkan larangan ihram). Untuk hukum terperinci, rujuk ustaz atau mutawwif.','Shafi\'i school: 5 pillars (ihram, tawaf, sa\'i, hair-cutting, order) and 2 obligations (ihram from the miqat, avoiding ihram prohibitions). For detailed rulings, ask an ustaz or mutawwif.'))}</div>`;
 }
-function jDrawRoad(){
-  const map=$('#jmap'), svg=$('#jroad'); if(!map||!svg) return;
-  const mb=map.getBoundingClientRect(); const pts=$$('.jn .jdot').map(d=>{ const r=d.getBoundingClientRect(); return [r.left-mb.left+r.width/2, r.top-mb.top+r.height/2]; });
-  const fin=$('.jfinish'); if(fin){ const r=fin.getBoundingClientRect(); pts.push([r.left-mb.left+r.width/2, r.top-mb.top+8]); }
-  if(pts.length<2) return;
-  svg.setAttribute('viewBox',`0 0 ${mb.width} ${map.scrollHeight}`); svg.style.height=map.scrollHeight+'px';
-  let d=`M${pts[0][0]} ${pts[0][1]}`; for(let i=1;i<pts.length;i++){ const [x0,y0]=pts[i-1],[x1,y1]=pts[i], my=(y0+y1)/2; d+=` C${x0} ${my} ${x1} ${my} ${x1} ${y1}`; }
-  const R=jr(); const lastDone=Math.max(-1,...JNODES.map((n,i)=>R.done[n.id]?i:-1)); const ci=jIdx(R.cur); const upto=Math.max(lastDone,ci);
-  let dp=''; if(upto>0){ dp=`M${pts[0][0]} ${pts[0][1]}`; for(let i=1;i<=upto;i++){ const [x0,y0]=pts[i-1],[x1,y1]=pts[i], my=(y0+y1)/2; dp+=` C${x0} ${my} ${x1} ${my} ${x1} ${y1}`; } }
-  svg.innerHTML=`<path d="${d}" class="rd0"/><path d="${d}" class="rd1"/>${dp?`<path d="${dp}" class="rd2"/>`:''}`;
+/* Peta muat satu skrin: tinggi = ruang antara bahagian atas peta dan bar navigasi bawah */
+function jFit(){
+  const m=$('#imap'); if(!m) return;
+  const top=m.getBoundingClientRect().top + scrollY; const nav=$('#bnav'); const nh=nav?nav.getBoundingClientRect().height:0;
+  const h=Math.max(360, innerHeight - top - nh - 12);
+  m.style.height=h+'px'; const side=$('#jside'); if(side && jWide()) side.style.maxHeight=h+'px';
 }
-window.addEventListener('resize',()=>{ if(route().v==='guide' && !route().a) jDrawRoad(); });
-
+window.addEventListener('resize',()=>{ if(route().v==='guide' && !route().a && (S.guideMode||'map')==='map') render(); });
 (function(){
   const _guide=VIEWS.guide;
   VIEWS.guide=(r)=>{
