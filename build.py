@@ -25,9 +25,12 @@ if '--embed' in sys.argv:
       if im.width>mw: im=im.resize((mw,round(im.height*mw/im.width)),Image.LANCZOS)
       b=io.BytesIO(); im.save(b,'JPEG',quality=70 if f.startswith('z-') else 75,optimize=True,progressive=True)
       emb['foto'][f.rsplit('.',1)[0]+'.jpg']='data:image/jpeg;base64,'+base64.b64encode(b.getvalue()).decode()
+  d3=os.path.join(R,'media/3d')
+  if os.path.isdir(d3):
+    emb['d3']={'js':open(os.path.join(d3,'tu3d.js'),encoding='utf-8').read(),'glb':'data:model/gltf-binary;base64,'+base64.b64encode(open(os.path.join(d3,'kaabah.glb'),'rb').read()).decode()}
 css=rd('style.css')
 fpath=os.path.join(R,'media/font/DigitalKhattIndoPak.woff2')
 if os.path.exists(fpath): css=css.replace('/*__FONTFACE__*/',"@font-face{font-family:'DK IndoPak';src:url(data:font/woff2;base64,"+base64.b64encode(open(fpath,'rb').read()).decode()+") format('woff2');font-display:swap}")
-html=rd('index.html').replace('/*__CSS__*/',css).replace('/*__EMBED__*/','window.EMBED='+json.dumps(emb)+';').replace('/*__JS__*/',js)
+html=rd('index.html').replace('/*__CSS__*/',css).replace('/*__EMBED__*/','window.EMBED='+json.dumps(emb).replace('</','<\\/')+';').replace('/*__JS__*/',js)
 os.makedirs(os.path.join(R,'dist'),exist_ok=True); out=os.path.join(R,'dist','Teman_Umrah.html'); open(out,'w',encoding='utf-8').write(html)
 print(out, round(len(html.encode())/1024,1),'KB', 'embedded:',len(emb['audio']),'audio',len(emb['img']),'img',len(emb['foto']),'foto')

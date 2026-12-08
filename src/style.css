@@ -817,3 +817,8 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 .hwrap2{display:grid;gap:14px}
 .hjbtn button{flex:1 1 0}
 @media (min-width:820px){.hwrap2{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}.hjcol{position:sticky;top:120px}}
+.v3dw{background:#cfe3f2}.v3d{position:absolute;inset:0}.v3d canvas{display:block;width:100%!important;height:100%!important;touch-action:none}
+.v3dw .v3load{color:#1d3b2f}
+.zbar .v3c{margin-left:auto;flex:none;border:1px solid var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--card));color:var(--tx);border-radius:999px;padding:7px 12px;font-weight:800;font-size:13px;cursor:pointer}
+.v3front{display:flex;gap:12px;align-items:center}
+.bt3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}

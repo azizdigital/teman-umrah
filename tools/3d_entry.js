@@ -1,0 +1,23 @@
+import {WebGLRenderer,Scene,PerspectiveCamera,HemisphereLight,DirectionalLight,Box3,Vector3,Color,ACESFilmicToneMapping,SRGBColorSpace,PMREMGenerator,Fog,CircleGeometry,Mesh,MeshStandardMaterial} from 'three';
+import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
+import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
+import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
+window.TU3D={mount(el,url,onp){
+  const W=()=>el.clientWidth, H=()=>el.clientHeight;
+  const r=new WebGLRenderer({antialias:true,alpha:false}); r.setPixelRatio(Math.min(2,devicePixelRatio)); r.setSize(W(),H());
+  r.toneMapping=ACESFilmicToneMapping; r.outputColorSpace=SRGBColorSpace; el.appendChild(r.domElement);
+  const sc=new Scene(); sc.background=new Color(0xcfe3f2); const pm=new PMREMGenerator(r); sc.environment=pm.fromScene(new RoomEnvironment(),.04).texture;
+  sc.add(new HemisphereLight(0xffffff,0x8a7a60,1.2)); const d=new DirectionalLight(0xffffff,2.2); d.position.set(30,60,20); sc.add(d);
+  const cam=new PerspectiveCamera(45,W()/H(),.1,2000); const oc=new OrbitControls(cam,r.domElement); oc.enableDamping=true; oc.autoRotate=true; oc.autoRotateSpeed=.8;
+  oc.maxPolarAngle=Math.PI*.49; let raf, alive=true;
+  new GLTFLoader().load(url,g=>{ const m=g.scene; sc.add(m);
+    m.updateMatrixWorld(true); let box=new Box3(); let k=0; m.traverse(o=>{ if(o.isMesh && /^cube_kab/i.test(o.name)){ box.expandByObject(o); k++; } }); if(!k) box.setFromObject(m);
+    const c=box.getCenter(new Vector3()), s=box.getSize(new Vector3()).length()*1.6; const far=[];
+    m.traverse(o=>{ if(o.isMesh){ const b=new Box3().setFromObject(o); if(b.getCenter(new Vector3()).distanceTo(c)>s*2.2 || b.getSize(new Vector3()).length()>s*6) far.push(o); } }); far.forEach(o=>o.visible=false); const fl=new Mesh(new CircleGeometry(s*2.4,64),new MeshStandardMaterial({color:0xf3f0ea,roughness:.55})); fl.rotation.x=-Math.PI/2; fl.position.set(c.x,box.min.y-.02,c.z); sc.add(fl);
+    oc.target.copy(c); cam.position.set(c.x+s*.75,c.y+s*.35,c.z+s*.95); oc.minDistance=s*.35; oc.maxDistance=s*4; cam.near=s/100; cam.far=s*60; cam.updateProjectionMatrix(); sc.fog=new Fog(0xcfe3f2,s*3,s*12); onp&&onp(1);
+  },x=>onp&&x.total&&onp(x.loaded/x.total),e=>onp&&onp(-1));
+  const tick=()=>{ if(!alive) return; oc.update(); r.render(sc,cam); raf=requestAnimationFrame(tick); }; tick();
+  const ro=new ResizeObserver(()=>{ r.setSize(W(),H()); cam.aspect=W()/H(); cam.updateProjectionMatrix(); }); ro.observe(el);
+  r.domElement.addEventListener('pointerdown',()=>{oc.autoRotate=false;},{once:true});
+  return ()=>{ alive=false; cancelAnimationFrame(raf); ro.disconnect(); oc.dispose(); r.dispose(); r.forceContextLoss?.(); r.domElement.remove(); };
+}};

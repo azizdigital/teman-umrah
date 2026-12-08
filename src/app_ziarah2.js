@@ -1,9 +1,9 @@
 /* ============ ZIARAH v2: depan ikut kawasan · halaman kawasan · tempat seimbang · peta Hijrah kitab lama ============ */
 const zTitleMain = g => T(g.t).split(' — ')[0];
 const zTitleSub  = g => (T(g.t).split(' — ')[1]||'');
-function zBar(R, g){
+function zBar(R, g, v3){
   return `<div class="zbar"><button class="bk" data-go="ziarah">‹ ${T(L('Ziarah','Ziarah'))}</button>
-   <span class="crumb">${R?`${R.e} ${esc(T(R.t))}`:''}${g?` › <a data-go="ziarah/g/${g.id}">${esc(zTitleMain(g))}</a>`:''}</span></div>`;
+   <span class="crumb">${R?`${R.e} ${esc(T(R.t))}`:''}${g?` › <a data-go="ziarah/g/${g.id}">${esc(zTitleMain(g))}</a>`:''}</span>${v3?`<button class="v3c" data-v360="${v3}">🌐 360°</button>`:''}</div>`;
 }
 function zAreaCard(g){
   const L1=ZIARAH.filter(z=>z.grp===g.id); const n=L1.length, st=L1.filter(z=>S.stamps[z.id]).length;
@@ -16,6 +16,8 @@ function zFront(){
      <div class="btxt"><div class="h1" style="margin:0">🐪 ${T(L('Ziarah & Sirah','Ziarah & Sirah'))}</div>
      <div class="small" style="opacity:.92">${ZIARAH.length} ${T(L('tempat','places'))} · ${T(L('Makkah, Taif, Hijrah, Madinah, Badar & Al-\'Ula','Makkah, Taif, Hijrah, Madinah, Badr & Al-\'Ula'))}</div></div></div>
    <div class="zhead">${passRing()}${tahukah()}</div>
+   <div class="card" style="margin-top:12px"><div class="v3front"><span style="font-size:30px">🌐</span><div><b>${T(L('Lawatan maya 360° & 3D','Virtual tour 360° & 3D'))}</b><div class="small muted">${T(L('Lihat tempat suci dari dekat. 📴 3D Kaabah boleh tanpa internet.','See the holy sites up close. 📴 3D Kaaba works offline.'))}</div></div></div>
+    <div class="bt3">${[['kaabah','🕋',L('Kaabah','Kaaba')],['haram','🕌',L('Masjidil Haram','Masjid al-Haram')],['nabawi','🌙',L('Masjid Nabawi','Prophet\'s Mosque')],['arafah','⛰️',L('Arafah','Arafah')],['jamarat','🪨',L('Jamarat','Jamarat')]].map(([k,e,t])=>`<button class="btn ghost sm" data-v360="${k}">${e} ${T(t)}</button>`).join('')}</div></div>
    ${ZREG.map(R=>{ const gs=ZGRP.filter(g=>g.reg===R.id); const n=ZIARAH.filter(z=>gs.some(g=>g.id===z.grp)).length;
      return `<section class="zreg2" style="--zc:${ZCOL[R.id]}"><div class="rhd"><span class="zdot">${R.e}</span><div><b>${esc(T(R.t))}</b><small>${esc(T(R.d))}</small></div>${R.id==='hijrah'?'':`<span class="n">${n}</span>`}</div>
       ${R.id==='hijrah' ? `<div class="card hteaser2" data-go="ziarah/hijrah"><div class="hmini">${hijrahKitab(-1,true)}</div><div><b>${T(L('Jalan Hijrah 622M','The Hijrah route, 622 CE'))}</b><div class="small muted">${T(L('8 hentian · ±450 km · peta gaya kitab lama','8 stops · ~450 km · old-manuscript style map'))}</div><span class="btn sm" style="margin-top:8px">${T(L('Buka peta','Open map'))} ›</span></div></div>`
@@ -57,7 +59,7 @@ function zPlace2(id){
     `<div class="card zk"><div class="zbtns" style="margin:0"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=${mapQ}" target="_blank" rel="noopener">📍 ${T(L('Lihat di peta','View on map'))}</a>
       <button class="btn ${st?'ghost':''}" id="stampBtn">${st?T(L('✓ Sudah dicop — batal','✓ Stamped — undo')):T(L('🛂 Dah sampai — cop pasport','🛂 I\'m here — stamp passport'))}</button></div></div>`
   ].filter(Boolean);
-  return `${zBar(R,g)}
+  return `${zBar(R,g,v3)}
    <div class="banner zpban" style="--zc:${ZCOL[reg]}">${photo(z.f, z.e, 'fill', T(z.t))}<div class="bshade"></div>
     <div class="btxt"><span class="tag" style="background:var(--zc);color:#fff">${g.e} ${esc(zTitleMain(g))}</span>
     <div class="h1" style="margin:6px 0 0">${z.e} ${esc(T(z.t))}</div></div>${st?`<div class="stampmark">🛂 ${st}</div>`:''}</div>

@@ -18,7 +18,7 @@ for d in ['foto','audio','img','icons']: os.makedirs(os.path.join(D,d))
 h8=lambda b: hashlib.sha1(b).hexdigest()[:10]
 assets=[]
 def add(rel,data):
-  open(os.path.join(D,rel),'wb').write(data); assets.append({'p':rel,'s':len(data),'h':h8(data)})
+  os.makedirs(os.path.dirname(os.path.join(D,rel)),exist_ok=True); open(os.path.join(D,rel),'wb').write(data); assets.append({'p':rel,'s':len(data),'h':h8(data)})
 
 # ---- media ----
 fp=os.path.join(R,'media/foto')
@@ -28,7 +28,7 @@ for f in sorted(os.listdir(fp)):
   if im.width>mw: im=im.resize((mw,round(im.height*mw/im.width)),Image.LANCZOS)
   b=io.BytesIO(); im.save(b,'JPEG',quality=70 if f.startswith('z-') else 75,optimize=True,progressive=True)
   add('foto/'+f.rsplit('.',1)[0]+'.jpg', b.getvalue())
-for sub in ['audio','img']:
+for sub in ['audio','img','3d']:
   p=os.path.join(R,'media',sub)
   for f in sorted(os.listdir(p)) if os.path.isdir(p) else []:
     if f.startswith('.'): continue
