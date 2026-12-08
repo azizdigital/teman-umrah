@@ -157,7 +157,7 @@ Z({id:'hira', grp:'mk-luar1', e:'📖', f:'tempat-jabal-nur.jpg', t:L("Jabal Nur
  lesson:[L('Islam bermula dengan perintah membaca — ilmu ialah asas.','Islam began with the command to read — knowledge is the foundation.')],
  tip:L('Tiada kewajipan solat di dalam gua — elak berebut. Bawa air, makanan ringan, dan pergi bersama rombongan atau orang yang boleh berbahasa Arab.','There is no requirement to pray in the cave — avoid jostling. Bring water and snacks, and go with a group or an Arabic speaker.')});
 
-Z({id:'arafah', grp:'mk-luar1', e:'🌄', f:'tempat-jabal-rahmah.jpg', t:L('Padang Arafah','The Plain of Arafah'), q:'Arafat',
+Z({id:'arafah', grp:'mk-luar1', e:'🌄', f:'z-arafah.jpg', t:L('Padang Arafah','The Plain of Arafah'), q:'Arafat',
  lead:L('Padang luas ±25 km di timur Masjidil Haram — tempat wukuf, puncak ibadah haji pada 9 Zulhijjah.','A vast plain ~25 km east of the Haram — site of wuquf, the peak of Hajj on 9 Dhul Hijjah.'),
  story:[L('Menurut satu riwayat, Nabi Adam AS dan Hawa dipertemukan semula di sini setelah terpisah — dan di sini mereka memohon keampunan.','According to one narration, Adam AS and Hawa were reunited here after separation — and here they sought forgiveness.'),
   L('Rasulullah ﷺ berwukuf di Arafah ketika Haji Wada\' (10H) dan bersabda: "Haji itu ialah Arafah."','The Prophet ﷺ stood at Arafah during the Farewell Hajj (10 AH) and said: "Hajj is Arafah."')],

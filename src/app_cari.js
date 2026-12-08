@@ -44,6 +44,7 @@ function srIndex(){
   [['guide/women','🌸',L('Wanita & haid','Women & menses'),WOMEN_INFO],['guide/repeat','🔁',L('Umrah kedua & wada\'','Repeat Umrah & farewell'),REPEAT_INFO],['guide/prayer','🕌',L('Solat musafir','Travel prayers'),PRAYER_TRAVEL]]
     .forEach(([go,ic,t,arr])=>arr.forEach(x=>add('langkah',ic,T(t),T(x),{go})));
   Object.entries(MAPS).forEach(([k,m])=>m.pts.forEach(p=>add('langkah','🗺️',`${T(m.t)} · ${T(p[3])}`, T(p[4]), {go:`map/${k}/${p[0]}`})));
+  add('langkah','👳',T(L('Cara pakai ihram','How to wear ihram')), srCollect([IHRAM_WEAR.map(x=>x.c),IHRAM_WEAR_NOTE,IHRAM_WOMEN]).join(' · '), {go:'guide/s1'});
   DOA.forEach(d=>add('doa','📿',T(d.t), [d.rumi, T(d.m), d.note?T(d.note):''].filter(Boolean).join(' · '), {doa:d.id}));
   FIQH.forEach(f=>add('belajar',f.ic,T(f.t), srCollect([f.s,f.sec,f.table]).join(' · '), {go:f.go||'learn/fiqh/'+f.id}));
   Object.values(FIELD).forEach(F=>F.li.forEach(x=>add('belajar',x.ic,`${T(F.t)} · ${T(x.q)}`, T(x.a), {go:'learn/fiqh/masalah'})));

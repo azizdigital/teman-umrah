@@ -90,43 +90,43 @@ Z({id:'masjid-asal', grp:'md-dalam2', e:'📐', f:'hero-2-nabawi.jpg', t:L('Kawa
  lesson:[L('Pemimpin yang turun bekerja bersama rakyat.','A leader who works side by side with his people.')]});
 
 const TIANG_NOTE = L('Tiang-tiang di kawasan Raudhah berwarna putih dengan nama tertulis di atasnya. Bezakan dengan papan tanda semasa masuk.','The Raudhah pillars are white with their names written on top. Look for the labels as you enter.');
-Z({id:'tiang-wangi', grp:'md-dalam2', e:'🌿', f:'z-tiang.jpg', t:L('Tiang Wangi (Mukhallaqah / Hannanah)','The Perfumed Pillar (Mukhallaqah / Hannanah)'),
+Z({id:'tiang-wangi', grp:'md-dalam2', e:'🌿', f:'z-tiang-wangi.jpg', t:L('Tiang Wangi (Mukhallaqah / Hannanah)','The Perfumed Pillar (Mukhallaqah / Hannanah)'),
  lead:L('Menandakan tempat batang kurma yang menjadi sandaran Rasulullah ﷺ berkhutbah sebelum mimbar dibina.','Marks where the palm trunk stood that the Prophet ﷺ leaned on to preach before the pulpit was built.'),
  story:[L('Apabila mimbar baharu dibina, batang kurma itu menangis seperti anak unta. Rasulullah ﷺ turun dan memeluknya sehingga ia diam (Sahih al-Bukhari).','When the new pulpit was built, the trunk cried like a young camel. The Prophet ﷺ came down and embraced it until it fell silent (Sahih al-Bukhari).'),
   L('"Mukhallaqah" bermaksud yang diwangikan — tiang ini dahulu sering disapu wangian.','"Mukhallaqah" means perfumed — the pillar was often scented.')],
  fact:TIANG_NOTE,
  lesson:[L('Sebatang kayu pun rindu kepada Nabi ﷺ — bagaimana pula kita?','Even a tree trunk longed for the Prophet ﷺ — what about us?')]});
 
-Z({id:'tiang-aisyah', grp:'md-dalam2', e:'🌿', f:'z-tiang.jpg', t:L('Tiang Saidatina Aisyah RA','The Pillar of Aishah RA'),
+Z({id:'tiang-aisyah', grp:'md-dalam2', e:'🌿', f:'z-tiang-aisyah.jpg', t:L('Tiang Saidatina Aisyah RA','The Pillar of Aishah RA'),
  lead:L('Juga dikenali sebagai Tiang Muhajirin atau Tiang Qur\'ah (undian).','Also called the Pillar of the Muhajirin or the Pillar of Lots (Qur\'ah).'),
  story:[L('Aisyah RA menyebut bahawa di masjid itu ada satu tempat yang jika orang tahu kelebihannya, mereka akan membuat undian untuk solat di situ. Beliau menunjukkannya kepada anak saudaranya — lalu dinamakan Tiang Aisyah.','Aishah RA said there was a spot in the mosque that, if people knew its virtue, they would draw lots to pray there. She pointed it out to her nephew — hence its name.'),
   L('Rasulullah ﷺ pernah solat di sini, dan para sahabat Muhajirin suka berkumpul di sisinya.','The Prophet ﷺ prayed here, and the Muhajirin liked to gather beside it.')],
  fact:L('📝 Ada yang menyebut tiang ini tempat tahajjud. Mengikut kitab sejarah Madinah, Tiang Tahajjud ialah tiang yang berlainan (lihat Tiang Tahajjud).','📝 Some call this the tahajjud spot. According to Madinah history books, the Tahajjud Pillar is a different one (see below).'),
  lesson:[L('Kelebihan sesuatu tempat tidak semestinya diketahui semua — carilah dengan ilmu.','Not every virtue is widely known — seek it with knowledge.')]});
 
-Z({id:'tiang-taubah', grp:'md-dalam2', e:'🌿', f:'z-tiang.jpg', t:L('Tiang Taubah (Abu Lubabah)','The Pillar of Repentance (Abu Lubabah)'),
+Z({id:'tiang-taubah', grp:'md-dalam2', e:'🌿', f:'z-tiang-taubah.jpg', t:L('Tiang Taubah (Abu Lubabah)','The Pillar of Repentance (Abu Lubabah)'),
  lead:L('Tiang tempat sahabat Abu Lubabah RA mengikat dirinya sehingga taubatnya diterima Allah.','Where the companion Abu Lubabah RA tied himself until Allah accepted his repentance.'),
  story:[L('Ketika pengepungan Bani Quraizah (5H), Abu Lubabah RA ditanya oleh mereka tentang nasib mereka. Beliau memberi isyarat ke lehernya — terbocor rahsia keputusan.','During the siege of Banu Qurayzah (5 AH) they asked Abu Lubabah RA about their fate. He gestured to his throat — revealing a secret.'),
   L('Menyesal, beliau mengikat diri pada tiang ini dan bersumpah tidak akan melepaskannya sehingga Allah menerima taubatnya. Selepas beberapa hari, Rasulullah ﷺ sendiri melepaskan ikatannya.','In remorse he tied himself to this pillar, vowing not to be freed until Allah accepted his repentance. After several days the Prophet ﷺ himself untied him.')],
  fact:L('📝 Ada yang menyebut beliau "berbohong". Mengikut riwayat sirah, kesalahan beliau ialah membocorkan rahsia, bukan berbohong.','📝 Some say he "lied". In the sirah, his mistake was revealing a secret, not lying.'),
  lesson:[L('Pintu taubat sentiasa terbuka bagi yang benar-benar menyesal.','The door of repentance is open to the truly remorseful.')]});
 
-Z({id:'tiang-sarir', grp:'md-dalam2', e:'🌿', f:'z-tiang.jpg', t:L('Tiang Sarir','The Pillar of the Bed (Sarir)'),
+Z({id:'tiang-sarir', grp:'md-dalam2', e:'🌿', f:'z-tiang-sarir.jpg', t:L('Tiang Sarir','The Pillar of the Bed (Sarir)'),
  lead:L('"Sarir" bermaksud katil — tempat Rasulullah ﷺ beriktikaf dan berehat.','"Sarir" means bed — where the Prophet ﷺ made i\'tikaf and rested.'),
  story:[L('Rasulullah ﷺ selalu berehat di sini, dan Aisyah RA menyikat rambut baginda dari biliknya yang bersebelahan.','The Prophet ﷺ often rested here while Aishah RA combed his hair from her adjoining room.')],
  fact:TIANG_NOTE, lesson:[L('Kehidupan Nabi ﷺ yang sederhana dan mesra keluarga.','The Prophet\'s simple, family-warm life.')]});
 
-Z({id:'tiang-pengawal', grp:'md-dalam2', e:'🌿', f:'z-tiang.jpg', t:L('Tiang Pengawal (Mahras / Ali)','The Guard Pillar (Mahras / Ali)'),
+Z({id:'tiang-pengawal', grp:'md-dalam2', e:'🌿', f:'z-tiang-pengawal.jpg', t:L('Tiang Pengawal (Mahras / Ali)','The Guard Pillar (Mahras / Ali)'),
  lead:L('Tempat para sahabat berjaga mengawal Rasulullah ﷺ — diketuai Saidina Ali RA.','Where companions stood guard over the Prophet ﷺ — led by Ali RA.'),
  story:[L('Kawalan ini dihentikan apabila turun ayat "Allah memelihara engkau daripada manusia" (al-Ma\'idah 5:67).','The guarding stopped when the verse "Allah will protect you from the people" was revealed (al-Ma\'idah 5:67).')],
  fact:TIANG_NOTE, lesson:[L('Akhirnya, penjaga sebenar ialah Allah.','Ultimately, the true protector is Allah.')]});
 
-Z({id:'tiang-wufud', grp:'md-dalam2', e:'🌿', f:'z-tiang.jpg', t:L('Tiang Perwakilan (Wufud)','The Pillar of Delegations (Wufud)'),
+Z({id:'tiang-wufud', grp:'md-dalam2', e:'🌿', f:'z-tiang-wufud.jpg', t:L('Tiang Perwakilan (Wufud)','The Pillar of Delegations (Wufud)'),
  lead:L('Tempat Rasulullah ﷺ menerima ketua-ketua rombongan dari luar Madinah.','Where the Prophet ﷺ received delegations from outside Madinah.'),
  story:[L('Selepas Pembukaan Makkah, kabilah-kabilah Arab datang beramai-ramai ke Madinah untuk memeluk Islam — tahun 9H dikenali sebagai "Tahun Delegasi".','After the Conquest of Makkah, Arab tribes came in numbers to embrace Islam — 9 AH is known as the "Year of Delegations".')],
  fact:TIANG_NOTE, lesson:[L('Diplomasi dan akhlak menarik manusia kepada Islam.','Diplomacy and character draw people to Islam.')]});
 
-Z({id:'tiang-tahajjud', grp:'md-dalam2', e:'🌙', f:'z-tiang.jpg', t:L('Tiang Tahajjud','The Tahajjud Pillar'),
+Z({id:'tiang-tahajjud', grp:'md-dalam2', e:'🌙', f:'z-tiang-tahajjud.jpg', t:L('Tiang Tahajjud','The Tahajjud Pillar'),
  lead:L('Terletak di belakang (utara) bilik Saidatina Fatimah RA — tempat Rasulullah ﷺ solat malam.','Behind (north of) Fatimah\'s room — where the Prophet ﷺ prayed at night.'),
  story:[L('Menurut kitab sejarah Madinah, baginda membentangkan tikar di sini pada waktu malam untuk solat tahajjud, selepas orang ramai pulang.','According to Madinah history books, he would spread a mat here at night for tahajjud after people had left.')],
  fact:L('Tiang ini berada di luar kawasan Raudhah, berhampiran kawasan Ahlus Suffah.','This pillar is outside the Raudhah, near the Ahl as-Suffah area.'),
@@ -225,7 +225,7 @@ Z({id:'uhud', grp:'md-luar', e:'⛰️', f:'tempat-uhud.jpg', t:L('Bukit Uhud & 
  lesson:[L('Ingkar arahan pemimpin membawa padah — walaupun di ambang kemenangan.','Disobeying the leader brings disaster — even on the verge of victory.')],
  tip:L('Baca salam kepada para syuhada Uhud (tab Doa). Bukit Rumat boleh didaki dengan mudah.','Read the salam to the martyrs of Uhud (Duas tab). Mount Rumat is an easy climb.')});
 
-Z({id:'khandak', grp:'md-luar', e:'⛏️', f:'z-fath.jpg', t:L('Perang Khandak (Ahzab)','Battle of the Trench (Ahzab)'),
+Z({id:'khandak', grp:'md-luar', e:'⛏️', f:'z-khandak.jpg', t:L('Perang Khandak (Ahzab)','Battle of the Trench (Ahzab)'),
  lead:L('5H: ±10,000 tentera bersekutu mengepung Madinah — umat Islam mempertahankannya dengan menggali parit.','5 AH: ~10,000 allied troops besieged Madinah — the Muslims defended it by digging a trench.'),
  story:[L('Cadangan menggali parit datang daripada Salman al-Farisi RA, berdasarkan pengalaman di Parsi.','The trench was Salman al-Farisi\'s idea, from his experience in Persia.'),
   L('Rasulullah ﷺ turut menggali dengan tangan baginda sendiri, sehingga perut baginda berbalut batu kerana lapar (Sahih al-Bukhari).','The Prophet ﷺ dug with his own hands, a stone tied to his stomach from hunger (Sahih al-Bukhari).'),
@@ -233,7 +233,7 @@ Z({id:'khandak', grp:'md-luar', e:'⛏️', f:'z-fath.jpg', t:L('Perang Khandak 
  ayah:{ar:'فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا وَجُنُودًا لَّمْ تَرَوْهَا', m:L('"Lalu Kami kirimkan kepada mereka angin dan tentera yang tidak dapat kamu lihat."','"And We sent upon them a wind and armies you did not see."'), ref:'Al-Ahzab 33:9'},
  lesson:[L('Terima idea yang baik walau dari siapa pun.','Accept a good idea whoever it comes from.')]});
 
-Z({id:'ghazwah', grp:'md-perang', e:'🛡️', f:'z-badar.jpg', t:L('27 Perang (Ghazwah) Rasulullah ﷺ','The 27 Campaigns (Ghazawat) of the Prophet ﷺ'),
+Z({id:'ghazwah', grp:'md-perang', e:'🛡️', f:'z-ghazwah.jpg', t:L('27 Perang (Ghazwah) Rasulullah ﷺ','The 27 Campaigns (Ghazawat) of the Prophet ﷺ'),
  lead:L('Ghazwah ialah ekspedisi yang disertai Rasulullah ﷺ sendiri — 27 kesemuanya, bertempur sebenar dalam ±9 sahaja.','A ghazwah is an expedition the Prophet ﷺ led in person — 27 in all, with actual fighting in about 9.'),
  story:[L('Ekspedisi yang tidak disertai baginda dipanggil "sariyyah" — jumlahnya lebih banyak.','Expeditions he did not lead are called "sariyyah" — far more numerous.'),
   L('Perang-perang utama: Badar (2H), Uhud (3H), Khandak (5H), Khaibar (7H), Fathu Makkah & Hunain (8H), Tabuk (9H).','Main battles: Badr (2 AH), Uhud (3 AH), Trench (5 AH), Khaybar (7 AH), Conquest of Makkah & Hunayn (8 AH), Tabuk (9 AH).')],
@@ -260,13 +260,6 @@ Z({id:'dira', grp:'md-tambah', e:'🛡️', f:'z-dira.jpg', t:L("Masjid Al-Dira'
   L('Ia juga dikenali sebagai Masjid asy-Syaikhain, Masjid al-Bada\'i dan Masjid al-\'Udwah.','It is also known as Masjid ash-Shaykhayn, al-Bada\'i and al-\'Udwah.')],
  fact:L('Terletak lebih kurang separuh jalan antara Masjid Nabawi dan Uhud, berdekatan Masjid al-Mustarah.','Roughly halfway between the Prophet\'s Mosque and Uhud, near al-Mustarah.'),
  lesson:[L('Bersedia sepenuhnya sebelum bertawakal.','Prepare fully, then trust Allah.')]});
-
-Z({id:'kaab-asyraf', grp:'md-tambah', e:'🏚️', f:'z-kaab.jpg', t:L("Kubu Ka'ab bin Al-Asyraf","The Fortress of Ka'b ibn al-Ashraf"),
- lead:L('Runtuhan kubu milik Ka\'ab bin al-Asyraf, pemimpin Yahudi Bani Nadhir yang memusuhi Islam.','Ruins of the fortress of Ka\'b ibn al-Ashraf, a Banu Nadir leader hostile to Islam.'),
- story:[L('Selepas Badar, Ka\'ab pergi ke Makkah menghasut Quraisy membalas dendam dan menulis syair menghina umat Islam.','After Badr, Ka\'b went to Makkah inciting Quraysh to revenge and wrote poetry insulting the Muslims.'),
-  L('Beliau dihukum pada tahun 3H oleh Muhammad bin Maslamah RA atas perbuatannya mengkhianati perjanjian Madinah (Sahih al-Bukhari).','He was executed in 3 AH by Muhammad ibn Maslamah RA for betraying the Madinah covenant (Sahih al-Bukhari).')],
- fact:L('⚠️ Tapak berada di kawasan tenggara Madinah dan tidak selalu dibuka. Tanya mutawwif.','⚠️ The site is in south-east Madinah and not always accessible. Ask your mutawwif.'),
- lesson:[L('Pengkhianatan perjanjian membawa padah.','Betraying a covenant has consequences.')]});
 
 Z({id:'quraizah', grp:'md-tambah', e:'🏔️', f:'z-khuraidah.jpg', t:L('Bukit Khuraidah','"Bukit Khuraidah"'),
  lead:L('⚠️ Nama ini tidak ditemui dalam sumber kami. Kemungkinan merujuk kawasan Bani Quraizah di tenggara Madinah.','⚠️ This name was not found in our sources. It may refer to the Banu Qurayzah area in south-east Madinah.'),

@@ -231,3 +231,26 @@ const GLOSS = [
  {k:'nusuk', t:L('Nusuk','Nusuk'), ar:'نُسُك', c:'madinah', d:L('App rasmi Arab Saudi untuk permit umrah dan Raudhah. Dari segi bahasa: ibadah.','Saudi Arabia\'s official app for Umrah and Rawdah permits. Linguistically: worship.'), v:['nusuk']},
  {k:'ziarah', t:L('Ziarah','Ziyarah'), ar:'زِيَارَة', c:'madinah', d:L('Lawatan ke tempat bersejarah. Bukan rukun atau wajib umrah.','Visiting historic places. Not a pillar or obligation of Umrah.')}
 ];
+
+/* ---------- CARA PAKAI IHRAM (lelaki, 8 langkah bergambar) & PAKAIAN IHRAM WANITA ---------- */
+const IHRAM_WEAR = [
+ {f:'ihram-1.jpg', c:L('Lilitkan kain pertama (izar) di pinggang — tutup dari pusat hingga bawah lutut.','Wrap the first cloth (izar) around your waist — covering from the navel to below the knees.')},
+ {f:'ihram-2.jpg', c:L('Pegang kedua-dua hujung, tarik ketat dan lipat ke dalam.','Hold both ends, pull tight and fold them in.')},
+ {f:'ihram-3.jpg', c:L('Gulung bahagian atas beberapa kali supaya kukuh. Tali pinggang atau beg pinggang dibenarkan.','Roll the top a few times so it holds. A belt or waist pouch is allowed.')},
+ {f:'ihram-4.jpg', c:L('Bentangkan kain kedua (rida\') di belakang badan.','Spread the second cloth (rida\') behind your back.')},
+ {f:'ihram-5.jpg', c:L('Selimutkan ke bahu kiri dan bawa ke hadapan badan.','Drape it over the left shoulder and bring it across the front.')},
+ {f:'ihram-6.jpg', c:L('Untuk tawaf: lalukan kain di bawah ketiak kanan.','For tawaf: pass the cloth under the right armpit.')},
+ {f:'ihram-7.jpg', c:L('Selitkan hujung kain di bahu kiri. Jangan diikat simpul atau dipin.','Tuck the end in at the left shoulder. Do not knot or pin it.')},
+ {f:'ihram-8.jpg', c:L('Siap untuk tawaf — bahu kanan terbuka (idtiba\'). Di luar tawaf, tutup kedua-dua bahu.','Ready for tawaf — right shoulder bare (idtiba\'). Outside tawaf, cover both shoulders.')}
+];
+const IHRAM_WEAR_NOTE = [
+ L('2 helai kain putih yang bersih dan tidak berjahit. Tiada baju, seluar atau seluar dalam.','2 clean, unstitched white cloths. No shirt, trousers or underwear.'),
+ L('Selipar yang menampakkan tumit dan jari kaki.','Sandals that leave the heels and toes uncovered.'),
+ L('Kepala tidak ditutup (kopiah, serban atau kain).','The head stays uncovered (no cap, turban or cloth).')
+];
+const IHRAM_WOMEN = [
+ L('Pakaian biasa yang menutup aurat kecuali muka dan tapak tangan — tidak semestinya putih.','Ordinary clothes covering the whole body except the face and palms — not necessarily white.'),
+ L('Tidak memakai niqab/purdah dan sarung tangan.','No niqab and no gloves.'),
+ L('Tudung beralas dagu, tidak menutup dahi atau muka. Pakai anak tudung supaya rambut tidak terdedah atau gugur.','A scarf secured under the chin, not covering the forehead or face. Wear an under-scarf so hair is not exposed or shed.'),
+ L('Stokin dan kasut biasa dibenarkan.','Socks and normal shoes are allowed.')
+];
