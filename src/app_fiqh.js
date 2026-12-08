@@ -34,7 +34,8 @@ stepView = function(id){
 if(typeof jDetail==='function'){
   const _jDetailF = jDetail;
   jDetail = function(id,inPanel){ let h=_jDetailF(id,inPanel); const k=FIELD_NODE[id];
-    if(id==='j1') h+=ihramWearCard('📚 '+T(L('Belajar dulu sebelum pergi','Learn before you go')));
+    if(id==='j1') h+=`<div class="h2">📚 ${T(L('Belajar dulu sebelum pergi','Learn before you go'))}</div>
+      <details class="fx ihd"><summary><span class="i">👳</span><b>${T(L('Cara pakai ihram (lelaki & wanita)','How to wear ihram (men & women)'))}</b><em>›</em></summary><div class="ihdb">${ihramWearCard()}</div></details>`;
     return k? h+fieldCard(k) : h; };
 }
 

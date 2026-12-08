@@ -740,3 +740,7 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 @media (min-width:700px){.ihc{grid-template-columns:repeat(4,minmax(0,1fr))}.ihcap{font-size:14px}}
 .jside .ihc{grid-template-columns:repeat(2,minmax(0,1fr))}
 
+
+.fx.ihd[open]{border-color:var(--acc)}
+.ihdb{padding:0 10px 12px}
+.ihdb>.h2:first-child{margin-top:4px}

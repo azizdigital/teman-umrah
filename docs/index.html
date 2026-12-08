@@ -749,6 +749,10 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 @media (min-width:700px){.ihc{grid-template-columns:repeat(4,minmax(0,1fr))}.ihcap{font-size:14px}}
 .jside .ihc{grid-template-columns:repeat(2,minmax(0,1fr))}
 
+
+.fx.ihd[open]{border-color:var(--acc)}
+.ihdb{padding:0 10px 12px}
+.ihdb>.h2:first-child{margin-top:4px}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -774,7 +778,7 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 <nav class="bnav" id="bnav"></nav>
 <div class="modal" id="modal"><div class="sheet"><div class="grab"></div><div style="text-align:right"><button class="mini" id="closeSheet">✕</button></div><div id="sheetBody"></div></div></div>
 <div class="toast" id="toast"></div>
-<script>window.APP_BUILD="2.1.41a9d8";</script>
+<script>window.APP_BUILD="2.1.589dcf";</script>
 <script>/* L(bm,en) — teks dwibahasa */
 function L(bm,en){ return {bm, en: en ?? bm}; }
 
@@ -4090,7 +4094,8 @@ stepView = function(id){
 if(typeof jDetail==='function'){
   const _jDetailF = jDetail;
   jDetail = function(id,inPanel){ let h=_jDetailF(id,inPanel); const k=FIELD_NODE[id];
-    if(id==='j1') h+=ihramWearCard('📚 '+T(L('Belajar dulu sebelum pergi','Learn before you go')));
+    if(id==='j1') h+=`<div class="h2">📚 ${T(L('Belajar dulu sebelum pergi','Learn before you go'))}</div>
+      <details class="fx ihd"><summary><span class="i">👳</span><b>${T(L('Cara pakai ihram (lelaki & wanita)','How to wear ihram (men & women)'))}</b><em>›</em></summary><div class="ihdb">${ihramWearCard()}</div></details>`;
     return k? h+fieldCard(k) : h; };
 }
 
