@@ -753,6 +753,79 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 .fx.ihd[open]{border-color:var(--acc)}
 .ihdb{padding:0 10px 12px}
 .ihdb>.h2:first-child{margin-top:4px}
+
+/* ===== Ziarah v2 ===== */
+.zbar{position:sticky;top:62px;z-index:6;display:flex;align-items:center;gap:8px;margin:0 0 10px;padding:6px 0;background:linear-gradient(var(--bg) 70%,transparent);font-size:13px}
+.zbar .bk{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:8px 14px;font-weight:800;cursor:pointer;font-size:14px;flex:none}
+.zbar .crumb{color:var(--tx3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zbar .crumb a{color:var(--acc);cursor:pointer}
+.zban2{min-height:150px}
+.zreg2{margin-top:16px}
+.rhd{display:flex;align-items:center;gap:10px;margin:6px 2px 10px}
+.rhd .zdot{width:38px;height:38px;border-radius:13px;background:var(--zc);display:flex;align-items:center;justify-content:center;font-size:20px;flex:none}
+.rhd b{display:block;font-size:17px}.rhd small{color:var(--tx2);font-size:12px;display:block;line-height:1.3}
+.rhd .n{margin-left:auto;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;color:var(--tx2)}
+.agrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:700px){.agrid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
+.acard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;transition:transform .15s}
+.acard:active{transform:scale(.98)}
+.acol{display:grid;gap:2px;height:112px;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.acol>div{position:relative;overflow:hidden}
+.acol.n1{grid-template-columns:1fr;grid-template-rows:1fr}
+.acol.n2{grid-template-rows:1fr}
+.acol.n3>div:first-child{grid-row:span 2}
+.acard .at{padding:8px 10px 10px;border-top:3px solid var(--zc)}
+.acard .at b{display:block;font-size:13.5px;line-height:1.25}
+.acard .at small{display:block;color:var(--tx3);font-size:12px;margin-top:2px}
+.acard .at small.sub{color:var(--tx2);font-size:11.5px;line-height:1.25}
+.hteaser2{display:flex;gap:12px;align-items:center;cursor:pointer}
+.hmini{width:86px;flex:none;border-radius:10px;overflow:hidden}
+.plist{display:flex;flex-direction:column;gap:8px}
+@media (min-width:700px){.plist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prow{display:flex;gap:10px;align-items:center;padding:8px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--zc);border-radius:14px;cursor:pointer}
+.prow .pt{position:relative;width:68px;height:68px;flex:none;border-radius:10px;overflow:hidden}
+.prow .pb{min-width:0}.prow b{display:block;font-size:14.5px;line-height:1.25}
+.prow small{color:var(--tx2);font-size:12.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px}
+.prow .st{margin-left:auto;font-size:18px;color:var(--tx3);flex:none}
+.zmas{columns:1;column-gap:16px;margin-top:10px}
+.zmas>.zk{break-inside:avoid;margin:0 0 12px;display:block}
+.zmas>.tahu.zk{display:flex}
+.zmas .card h3{margin:0 0 10px;font-size:16px}
+.zmas .tahu.solo{margin:0 0 12px}
+.zmas .zdoa .doachip{margin:6px 0}
+@media (min-width:820px){.zmas{columns:2}}
+.v3prev{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;cursor:pointer}
+.v3prev span{position:absolute;inset:auto 10px 10px 10px;background:rgba(0,0,0,.6);color:#fff;border-radius:999px;padding:8px 12px;font-weight:800;text-align:center}
+.v3b small{font-weight:600;opacity:.75}
+.segx{display:flex;gap:6px;margin:8px 0;flex-wrap:wrap}
+.segx button{flex:1 1 30%;border:1px solid var(--line);background:var(--card2);color:var(--tx);border-radius:10px;padding:8px 6px;font-weight:700;font-size:12.5px;cursor:pointer}
+.segx button.on{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.v3wrap{position:relative;height:min(62vh,560px);border-radius:14px;overflow:hidden;background:#000;border:1px solid var(--line)}
+.v3wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.v3wrap:fullscreen{height:100vh;border-radius:0}
+.v3load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;pointer-events:none}
+.v3off{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#fff}
+.v3fs{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:10px;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:18px;cursor:pointer}
+/* peta Hijrah kitab lama */
+.hjk{width:100%;display:block}
+.hjframe{padding:8px;background:#d9b97f;border:1px solid #b88f52;border-radius:16px;box-shadow:var(--shadow)}
+.hjk .hjroute{fill:none;stroke:#7a2e1d;stroke-width:.9;stroke-dasharray:2 1.4;stroke-linecap:round}
+.hjk .hjs circle{fill:#7a2e1d;stroke:#f3e2b8;stroke-width:.7;transition:r .2s}
+.hjk .hjs{cursor:pointer}
+.hjk .hjs.sel circle{fill:#b3261e;r:3.8}
+.hjk .hjn{font-size:3px;fill:#f3e2b8;font-weight:800;text-anchor:middle;pointer-events:none}
+.hjk .hjl{font-size:3.6px;font-family:Georgia,"Times New Roman",serif;font-style:italic;fill:#3b2412}
+.hjk .hjsea{font-size:5px;font-family:Georgia,serif;font-style:italic;fill:#3d5a66}
+.hjk .hjtt{font-size:5px;font-family:Georgia,serif;font-weight:700;fill:#3b2412}
+.hjk .hjs2{font-size:3px;font-family:Georgia,serif;fill:#3b2412}
+.hjk .hjmt{fill:none;stroke:#6b4a2a;stroke-width:.5}.hjk .hjmt2{stroke:#6b4a2a;stroke-width:.3}
+.hjk .hjdots circle{fill:#8a6a3a;opacity:.5}
+.hjk .hjcamel{transition:transform .8s cubic-bezier(.4,.1,.3,1)}
+.hjk .hjcamel.run{transition:none}
+.hjk.mini .hjroute{stroke-width:1.4}
+.hwrap2{display:grid;gap:14px}
+.hjbtn button{flex:1 1 0}
+@media (min-width:820px){.hwrap2{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}.hjcol{position:sticky;top:120px}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -778,7 +851,7 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 <nav class="bnav" id="bnav"></nav>
 <div class="modal" id="modal"><div class="sheet"><div class="grab"></div><div style="text-align:right"><button class="mini" id="closeSheet">✕</button></div><div id="sheetBody"></div></div></div>
 <div class="toast" id="toast"></div>
-<script>window.APP_BUILD="2.1.589dcf";</script>
+<script>window.APP_BUILD="2.1.12934b";</script>
 <script>/* L(bm,en) — teks dwibahasa */
 function L(bm,en){ return {bm, en: en ?? bm}; }
 
@@ -4381,6 +4454,231 @@ VIEWS.search = ()=>{
   <div class="small muted" id="smeta" style="margin:6px 2px"></div>
   <div class="chips" id="sgrp" style="margin:4px 0"></div>
   <div id="sres"></div>`;
+};
+
+/* ============ PAPARAN 360° & 3D (dalam talian, tanpa iklan) ============
+   Hanya halaman PEMAIN (player) dimuatkan — bukan laman penuh — jadi tiada iklan.
+   360riyadh.com: panorama krpano. Sketchfab: pemain embed rasmi. Kredit & pautan asal sentiasa dipaparkan. */
+const RY = 'https://360riyadh.com/explore/';
+const SKF = id => `https://sketchfab.com/models/${id}/embed?ui_theme=dark&autostart=1&ui_infos=0&ui_watermark_link=0`;
+const V360 = {
+ 'kaaba-360':   {t:L('Kaabah 360°','Kaaba 360°'), ic:'🕋', src:RY+'player-v2/kaaba-360/', by:'360riyadh.com', link:RY+'en/makkah/kaaba-360/'},
+ 'mataf':       {t:L('Dari mataf','From the mataf'), ic:'🔄', src:RY+'player-v2/haram-scene-111/', by:'360riyadh.com', link:RY+'en/makkah/masjid-al-haram/kaaba-from-mataf/'},
+ 'kaaba-view':  {t:L('Pandangan Kaabah','Kaaba view'), ic:'👁️', src:RY+'player-v2/kaaba-view/', by:'360riyadh.com', link:RY+'en/makkah/kaaba-view/'},
+ 'haram':       {t:L('Masjidil Haram','Masjid al-Haram'), ic:'🕌', src:RY+'player-v2/masjid-al-haram/', by:'360riyadh.com', link:RY+'en/makkah/masjid-al-haram/'},
+ 'haram-luar':  {t:L('Dataran & menara','Courtyards & towers'), ic:'🏙️', src:RY+'player-v2/haram-scene-1/', by:'360riyadh.com', link:RY+'en/makkah/masjid-al-haram/grand-mosque-courtyards-makkah-towers/'},
+ 'haram-dalam': {t:L('Serambi dalam','Inner arcades'), ic:'🏛️', src:RY+'player-v2/haram-scene-102/', by:'360riyadh.com', link:RY+'en/makkah/masjid-al-haram/grand-mosque-interior-arcades/'},
+ 'nabawi':      {t:L('Masjid Nabawi 360°','Prophet\'s Mosque 360°'), ic:'🌙', src:RY+'player-v2/prophets-mosque/', by:'360riyadh.com', link:RY+'en/madinah/prophets-mosque/'},
+ '3d-kaaba':    {t:L('Model 3D Kaabah','3D Kaaba'), ic:'🧊', src:SKF('43041d42a0ae4cb58e20a86edc572688'), by:'agrees_putra · Sketchfab (CC BY)', link:'https://sketchfab.com/3d-models/kaaba-in-mecca-43041d42a0ae4cb58e20a86edc572688'},
+ '3d-haram':    {t:L('Model 3D Masjidil Haram','3D Masjid al-Haram'), ic:'🧊', src:SKF('014cf5f9545b4e9c89f461c114a0c2f4'), by:'kaaba · Sketchfab', link:'https://sketchfab.com/3d-models/great-mosque-of-mecca-014cf5f9545b4e9c89f461c114a0c2f4'},
+ '3d-nabawi':   {t:L('Model 3D Masjid Nabawi','3D Prophet\'s Mosque'), ic:'🧊', src:SKF('aa1512bd777247cbbda5d5c565ad3176'), by:'feisalkassim · Sketchfab', link:'https://sketchfab.com/3d-models/masjid-nabawi-madina-al-munawwara-aa1512bd777247cbbda5d5c565ad3176'},
+ '3d-arafah':   {t:L('Model 3D Arafah','3D Arafah'), ic:'🧊', src:SKF('8971a7f14c0c427cb25771e6acbfd044'), by:'kaaba · Sketchfab', link:'https://sketchfab.com/3d-models/arafah-8971a7f14c0c427cb25771e6acbfd044'},
+ '3d-jamarat':  {t:L('Model 3D Jamarat','3D Jamarat'), ic:'🧊', src:SKF('ec0db00a3587489c9e2f18ebe5a289d3'), by:'Sketchfab', link:'https://sketchfab.com/3d-models/jamaraat-ec0db00a3587489c9e2f18ebe5a289d3'}
+};
+const V360_SET = {
+ haram:['haram','haram-luar','haram-dalam','3d-haram'],
+ tawaf:['kaaba-360','mataf','kaaba-view','3d-kaaba'],
+ kaabah:['mataf','kaaba-360','3d-kaaba'],
+ nabawi:['nabawi','3d-nabawi'],
+ arafah:['3d-arafah'],
+ jamarat:['3d-jamarat']
+};
+const V360_STEP = {s4:'haram', s5:'tawaf', s6:'kaabah'};
+const V360_NODE = {j6:'haram', j7:'tawaf'};
+const V360_PLACE = {kaabah:'tawaf', multazam:'kaabah', 'hajar-aswad':'kaabah', 'maqam-ibrahim':'kaabah', 'hijr-ismail':'kaabah', mizab:'kaabah', 'kunci-kaabah':'kaabah',
+  raudhah:'nabawi', makam:'nabawi', 'kubah-hijau':'nabawi', 'masjid-asal':'nabawi', mihrab:'nabawi', mimbar:'nabawi', 'pintu-abubakar':'nabawi', suffah:'nabawi',
+  arafah:'arafah', 'jabal-rahmah':'arafah', namirah:'arafah', jamrah:'jamarat', mina:'jamarat'};
+
+function v360Btn(set, label){
+  if(!V360_SET[set]) return '';
+  return `<button class="btn block v3b" data-v360="${set}">🌐 ${label||T(L('Lihat 360° & 3D','View 360° & 3D'))} <small>${T(L('· perlu internet','· needs internet'))}</small></button>`;
+}
+function openV360(set, k){
+  const keys=V360_SET[set]; if(!keys) return; k = k && keys.includes(k) ? k : keys[0]; const v=V360[k];
+  const off = navigator.onLine===false;
+  openSheet(`<div class="h2" style="margin-top:0">🌐 ${T(L('Paparan 360° & 3D','360° & 3D view'))}</div>
+   ${keys.length>1?`<div class="segx">${keys.map(x=>`<button class="${x===k?'on':''}" data-v3k="${x}" data-v3s="${set}">${V360[x].ic} ${T(V360[x].t)}</button>`).join('')}</div>`:''}
+   <div class="v3wrap" id="v3wrap">${off?`<div class="v3off">📶 ${T(L('Tiada internet. Paparan 360° & 3D perlu sambungan internet.','No internet. The 360° & 3D view needs a connection.'))}</div>`
+     :`<iframe id="v3f" src="${v.src}" title="${esc(T(v.t))}" allow="fullscreen; xr-spatial-tracking; gyroscope; accelerometer" allowfullscreen></iframe>
+       <div class="v3load">⏳ ${T(L('Memuatkan…','Loading…'))}</div>`}
+    <button class="v3fs" id="v3fs" aria-label="Fullscreen">⤢</button></div>
+   <div class="small muted" style="margin-top:8px">${T(L('Seret untuk pusing · cubit untuk zum','Drag to look around · pinch to zoom'))} · ${T(L('Sumber','Source'))}: <a href="${v.link}" target="_blank" rel="noopener">${esc(v.by)}</a></div>`);
+  const f=$('#v3f'); if(f) f.addEventListener('load',()=>$('.v3load')?.remove(),{once:true});
+  const fs=$('#v3fs'); if(fs) fs.onclick=()=>{ const w=$('#v3wrap'); (w.requestFullscreen||w.webkitRequestFullscreen||function(){}).call(w); };
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-v360]'); if(b){ e.preventDefault(); openV360(b.dataset.v360); return; }
+  const t=e.target.closest('[data-v3k]'); if(t){ openV360(t.dataset.v3s, t.dataset.v3k); }
+});
+
+/* Panduan: butang dalam langkah */
+const _stepViewV = stepView;
+stepView = function(id){
+  const h=_stepViewV(id); const set=V360_STEP[id]; if(!set) return h;
+  const at=h.indexOf('<div class="h2">📿'); const btn=`<div style="margin:12px 0">${v360Btn(set)}</div>`;
+  return at<0 ? h+btn : h.slice(0,at)+btn+h.slice(at);
+};
+/* Peta perjalanan */
+if(typeof jDetail==='function'){
+  const _jDetailV = jDetail;
+  jDetail = function(id,p){ const h=_jDetailV(id,p); const set=V360_NODE[id]; return set? h+`<div style="margin-top:12px">${v360Btn(set)}</div>` : h; };
+}
+/* Madinah & Raudhah */
+const _madinahV = VIEWS.madinah;
+VIEWS.madinah = (r)=>{ const h=_madinahV(r); const at=h.indexOf('<div class="warnbox">'); const btn=`<div style="margin:12px 0">${v360Btn('nabawi',T(L('Lihat Masjid Nabawi 360° & 3D','View the Prophet\'s Mosque in 360° & 3D')))}</div>`; return at<0? h+btn : h.slice(0,at)+btn+h.slice(at); };
+/* Peta Kaabah / Nabawi */
+const _mapViewV = VIEWS.map;
+VIEWS.map = (r)=>{ const h=_mapViewV(r); const k=MAPS[r.a]?r.a:'kaabah'; const set={kaabah:'tawaf',nabawi:'nabawi',saie:'haram'}[k]; return set? h+`<div style="margin-top:12px">${v360Btn(set)}</div>` : h; };
+
+/* ============ ZIARAH v2: depan ikut kawasan · halaman kawasan · tempat seimbang · peta Hijrah kitab lama ============ */
+const zTitleMain = g => T(g.t).split(' — ')[0];
+const zTitleSub  = g => (T(g.t).split(' — ')[1]||'');
+function zBar(R, g){
+  return `<div class="zbar"><button class="bk" data-go="ziarah">‹ ${T(L('Ziarah','Ziarah'))}</button>
+   <span class="crumb">${R?`${R.e} ${esc(T(R.t))}`:''}${g?` › <a data-go="ziarah/g/${g.id}">${esc(zTitleMain(g))}</a>`:''}</span></div>`;
+}
+function zAreaCard(g){
+  const L1=ZIARAH.filter(z=>z.grp===g.id); const n=L1.length, st=L1.filter(z=>S.stamps[z.id]).length;
+  const fs=[...new Set(L1.map(z=>z.f))].slice(0,4);
+  return `<div class="acard" data-go="ziarah/g/${g.id}" style="--zc:${ZCOL[g.reg]}"><div class="acol n${fs.length}">${fs.map(f=>`<div>${photo(f,g.e,'fill','')}</div>`).join('')}</div>
+   <div class="at"><b>${g.e} ${esc(zTitleMain(g))}</b>${zTitleSub(g)?`<small class="sub">${esc(zTitleSub(g))}</small>`:''}<small>${n} ${T(L('tempat','places'))}${st?` · 🛂 ${st}`:''}</small></div></div>`;
+}
+function zFront(){
+  return `<div class="banner zban2">${photo('tempat-jabal-nur.jpg','🐪','fill',T(L('Jabal Nur','Jabal an-Nur')))}<div class="bshade"></div>
+     <div class="btxt"><div class="h1" style="margin:0">🐪 ${T(L('Ziarah & Sirah','Ziarah & Sirah'))}</div>
+     <div class="small" style="opacity:.92">${ZIARAH.length} ${T(L('tempat','places'))} · ${T(L('Makkah, Taif, Hijrah, Madinah, Badar & Al-\'Ula','Makkah, Taif, Hijrah, Madinah, Badr & Al-\'Ula'))}</div></div></div>
+   <div class="zhead">${passRing()}${tahukah()}</div>
+   ${ZREG.map(R=>{ const gs=ZGRP.filter(g=>g.reg===R.id); const n=ZIARAH.filter(z=>gs.some(g=>g.id===z.grp)).length;
+     return `<section class="zreg2" style="--zc:${ZCOL[R.id]}"><div class="rhd"><span class="zdot">${R.e}</span><div><b>${esc(T(R.t))}</b><small>${esc(T(R.d))}</small></div>${R.id==='hijrah'?'':`<span class="n">${n}</span>`}</div>
+      ${R.id==='hijrah' ? `<div class="card hteaser2" data-go="ziarah/hijrah"><div class="hmini">${hijrahKitab(-1,true)}</div><div><b>${T(L('Jalan Hijrah 622M','The Hijrah route, 622 CE'))}</b><div class="small muted">${T(L('8 hentian · ±450 km · peta gaya kitab lama','8 stops · ~450 km · old-manuscript style map'))}</div><span class="btn sm" style="margin-top:8px">${T(L('Buka peta','Open map'))} ›</span></div></div>`
+        : `<div class="agrid">${gs.map(zAreaCard).join('')}</div>`}</section>`; }).join('')}
+   <div class="warnbox small">${T(L('Kisah sirah diringkaskan. Tempat bertanda ⚠️ belum dapat dipastikan — sila semak dengan mutawwif. Untuk hukum, rujuk ustaz.','Sirah stories are summarised. Places marked ⚠️ are unconfirmed — check with your mutawwif. For rulings, ask an ustaz.'))}</div>
+   ${footer()}`;
+}
+function zArea(gid){
+  const g=zGrp(gid); if(!g) return zFront(); const R=ZREG.find(x=>x.id===g.reg);
+  const L1=ZIARAH.filter(z=>z.grp===g.id);
+  return `${zBar(R)}<div class="h1" style="margin:4px 0 2px">${g.e} ${esc(zTitleMain(g))}</div>${zTitleSub(g)?`<div class="muted small">${esc(zTitleSub(g))}</div>`:''}
+   <div class="small muted" style="margin:4px 0 12px">${L1.length} ${T(L('tempat','places'))} · 🛂 ${L1.filter(z=>S.stamps[z.id]).length}</div>
+   <div class="plist">${L1.map(z=>`<div class="prow" data-go="ziarah/p/${z.id}" style="--zc:${ZCOL[g.reg]}"><div class="pt">${photo(z.f,z.e,'fill','')}</div>
+     <div class="pb"><b>${z.e} ${esc(T(z.t))}</b><small>${esc(T(z.lead))}</small></div><span class="st">${S.stamps[z.id]?'🛂':'›'}</span></div>`).join('')}</div>
+   ${zNeighbours(g)}`;
+}
+function zNeighbours(g){
+  const gs=ZGRP.filter(x=>x.reg===g.reg); const i=gs.indexOf(g);
+  return `<div class="row" style="margin-top:14px">${i>0?`<button class="btn ghost" data-go="ziarah/g/${gs[i-1].id}">‹ ${esc(zTitleMain(gs[i-1]))}</button>`:''}<div class="spacer"></div>${i<gs.length-1?`<button class="btn ghost" data-go="ziarah/g/${gs[i+1].id}">${esc(zTitleMain(gs[i+1]))} ›</button>`:''}</div>`;
+}
+function zPlace2(id){
+  const z = zById(id); if(!z) return zFront();
+  const g=zGrp(z.grp), R=ZREG.find(x=>x.id===g.reg);
+  const list = ZIARAH.filter(x=>x.grp===z.grp); const i=list.indexOf(z);
+  const reg = zReg(z); const st=S.stamps[z.id];
+  const mapQ = encodeURIComponent(z.q || T(z.t).replace(/\(.*?\)/g,'') + (reg==='taif'?' Taif':reg==='madinah'?' Madinah':reg==='makkah'?' Makkah':''));
+  after(()=>{ const b=$('#stampBtn'); if(b) b.onclick=()=>{ if(S.stamps[z.id]) delete S.stamps[z.id]; else { S.stamps[z.id]=new Date().toISOString().slice(0,10); vib([20,40,30]); } save();
+      if(S.stamps[z.id]){ const s=document.createElement('div'); s.className='bigstamp'; s.innerHTML=`<div>🛂<b>${esc(T(z.t))}</b><small>${S.stamps[z.id]}</small></div>`; document.body.appendChild(s); setTimeout(()=>{ s.remove(); render(); },1400); } else render(); }; });
+  const v3=V360_PLACE[z.id];
+  const cards=[
+    `<div class="card zk"><h3>📜 ${T(L('Kisah Sirah','The Story'))}</h3><div class="tl">${z.story.map((s,k)=>`<div class="tli"><span class="tln">${k+1}</span><div>${esc(T(s))}</div></div>`).join('')}</div></div>`,
+    z.ghazwah?`<div class="card zk"><h3>🛡️ ${T(L('Senarai 27 Ghazwah','The 27 Ghazawat'))}</h3><div class="gzw">${GHAZWAH.map(([y,n],k)=>`<div><i>${k+1}</i><b>${esc(n)}</b><small>${y}</small></div>`).join('')}</div></div>`:'',
+    z.fact?`<div class="tahu solo zk"><span class="tbulb">💡</span><div><b>${T(L('Fakta','Fact'))}</b><div>${esc(T(z.fact))}</div></div></div>`:'',
+    z.ayah?`<div class="ayah zk"><div class="ar">${z.ayah.ar}</div><div class="m">${esc(T(z.ayah.m))}</div><small>— ${esc(z.ayah.ref)}</small></div>`:'',
+    z.lesson?`<div class="card zk"><h3>🌱 ${T(L('Pengajaran','Lessons'))}</h3><div class="list">${z.lesson.map(x=>`<div class="li"><span class="ic">✨</span><div>${esc(T(x))}</div></div>`).join('')}</div></div>`:'',
+    z.tip?`<div class="card zk"><h3>🧳 ${T(L('Tips ziarah','Visiting tips'))}</h3><div class="tipbox" style="margin:0">${esc(T(z.tip))}</div></div>`:'',
+    (()=>{ const d=zDoaLinks(z.id); return d?`<div class="card zk zdoa">${d.replace('<div class="h2">','<h3>').replace('</div>','</h3>')}</div>`:''; })(),
+    v3?`<div class="card zk"><h3>🌐 ${T(L('Lihat 360° & 3D','View 360° & 3D'))}</h3><div class="v3prev" data-v360="${v3}">${photo(z.f,z.e,'fill','')}<span>🌐 ${T(L('Buka paparan 360°','Open 360° view'))}</span></div><div class="small muted" style="margin-top:6px">${T(L('Perlu internet','Needs internet'))}</div></div>`:'',
+    `<div class="card zk"><div class="zbtns" style="margin:0"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=${mapQ}" target="_blank" rel="noopener">📍 ${T(L('Lihat di peta','View on map'))}</a>
+      <button class="btn ${st?'ghost':''}" id="stampBtn">${st?T(L('✓ Sudah dicop — batal','✓ Stamped — undo')):T(L('🛂 Dah sampai — cop pasport','🛂 I\'m here — stamp passport'))}</button></div></div>`
+  ].filter(Boolean);
+  return `${zBar(R,g)}
+   <div class="banner zpban" style="--zc:${ZCOL[reg]}">${photo(z.f, z.e, 'fill', T(z.t))}<div class="bshade"></div>
+    <div class="btxt"><span class="tag" style="background:var(--zc);color:#fff">${g.e} ${esc(zTitleMain(g))}</span>
+    <div class="h1" style="margin:6px 0 0">${z.e} ${esc(T(z.t))}</div></div>${st?`<div class="stampmark">🛂 ${st}</div>`:''}</div>
+   <p class="lead">${esc(T(z.lead))}</p>
+   ${z.quick?`<div class="qfacts stag">${z.quick.map(([ic,a,b])=>`<div><span>${ic}</span><small>${esc(T(a))}</small><b>${esc(T(b))}</b></div>`).join('')}</div>`:''}
+   <div class="zmas">${cards.join('')}</div>
+   <div class="row" style="margin-top:6px">
+    ${i>0?`<button class="btn ghost" data-go="ziarah/p/${list[i-1].id}">‹ ${esc(T(list[i-1].t)).slice(0,24)}</button>`:''}<div class="spacer"></div>
+    ${i<list.length-1?`<button class="btn ghost" data-go="ziarah/p/${list[i+1].id}">${esc(T(list[i+1].t)).slice(0,24)} ›</button>`:''}
+   </div>`;
+}
+
+/* ---------- Peta Hijrah gaya kitab lama (geografi sebenar, lat/long) ---------- */
+const HJ_BOX={lo0:37.7,lo1:40.6,la0:20.9,la1:24.95,W:100,H:140};
+const hjP=(lo,la)=>[ (lo-HJ_BOX.lo0)/(HJ_BOX.lo1-HJ_BOX.lo0)*HJ_BOX.W, (HJ_BOX.la1-la)/(HJ_BOX.la1-HJ_BOX.la0)*HJ_BOX.H ];
+/* koordinat hentian (anggaran laluan sirah); 6–8 dijarakkan sedikit supaya jelas (Quba'–Madinah hanya ±5 km) */
+const HJ_STOPS=[[39.826,21.423,0,0],[39.85,21.33,4,3],[39.10,21.78,0,0],[39.06,22.30,0,0],[39.28,22.78,0,0],[39.617,24.39,-1,3],[39.60,24.45,4,0],[39.611,24.50,0,-3]];
+const HJ_WAY={4:[[39.08,23.25],[39.22,23.75],[39.45,24.15]]}; /* titik laluan antara 5 → 6 */
+function hjPts(){ return HJ_STOPS.map(([lo,la,dx,dy])=>{ const [x,y]=hjP(lo,la); return [x+dx,y+dy]; }); }
+function hjPath(){ const P=hjPts(); let d=`M${P[0][0].toFixed(1)} ${P[0][1].toFixed(1)}`; P.forEach((p,i)=>{ if(i) d+=` L${p[0].toFixed(1)} ${p[1].toFixed(1)}`; (HJ_WAY[i]||[]).forEach(([lo,la])=>{ const [x,y]=hjP(lo,la); d+=` L${x.toFixed(1)} ${y.toFixed(1)}`; }); }); return d; }
+function hijrahKitab(sel, mini){
+  const P=hjPts();
+  const coast=[[39.25,20.9],[39.17,21.3],[39.15,21.55],[39.05,21.8],[38.98,22.2],[39.05,22.6],[38.95,22.95],[38.75,23.3],[38.5,23.6],[38.25,23.85],[38.05,24.1],[37.85,24.35],[37.6,24.7],[37.4,25]].map(([a,b])=>hjP(a,b));
+  const sea='M-5 -5 L'+coast.slice().reverse().map(p=>p.map(v=>v.toFixed(1)).join(' ')).join(' L')+' L-5 145 Z';
+  const cd='M'+coast.map(p=>p.map(v=>v.toFixed(1)).join(' ')).join(' L');
+  const mts=[[39.9,22.3],[40.15,22.9],[39.95,23.4],[40.2,23.95],[39.8,23.0],[40.05,21.9],[39.55,23.7],[40.3,22.45],[40.35,23.5],[39.7,22.6],[40.0,24.3],[39.45,21.9]].map(([a,b])=>hjP(a,b));
+  const names=[T(L('Makkah','Makkah')),T(L('Gua Thur','Thawr')),'','','',"Quba'",'',T(L('Madinah','Madinah'))];
+  const [cx,cy]= sel>=0? P[sel] : P[0];
+  return `<svg class="hjk ${mini?'mini':''}" viewBox="0 0 100 140" aria-label="Hijrah map">
+   <defs><radialGradient id="hjpar" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#f4e4bc"/><stop offset=".7" stop-color="#e8cf98"/><stop offset="1" stop-color="#c9a466"/></radialGradient>
+   <pattern id="hjwv" width="8" height="5" patternUnits="userSpaceOnUse"><path d="M0 3 Q2 1 4 3 T8 3" fill="none" stroke="#5a7a8a" stroke-width=".35" opacity=".6"/></pattern></defs>
+   <rect width="100" height="140" fill="url(#hjpar)"/>
+   <path d="${sea}" fill="#a9c2c0" opacity=".55"/><path d="${sea}" fill="url(#hjwv)"/>
+   <path d="${cd}" fill="none" stroke="#4a3a28" stroke-width=".8"/>
+   ${mini?'':`<text x="10" y="74" class="hjsea" transform="rotate(-62 10 74)">${T(L('Laut Merah','Red Sea'))}</text>`}
+   ${mts.map(([x,y])=>`<path d="M${(x-3).toFixed(1)} ${(y+2).toFixed(1)} L${x.toFixed(1)} ${(y-3).toFixed(1)} L${(x+3).toFixed(1)} ${(y+2).toFixed(1)}" class="hjmt"/><path d="M${x.toFixed(1)} ${(y-3).toFixed(1)} L${(x+1.1).toFixed(1)} ${(y+2).toFixed(1)}" class="hjmt2"/>`).join('')}
+   <g class="hjdots">${Array.from({length:70},(_,i)=>`<circle cx="${(i*37)%95+3}" cy="${(i*53)%132+4}" r=".33"/>`).join('')}</g>
+   <path id="hjroute" d="${hjPath()}" class="hjroute"/>
+   ${P.map(([x,y],i)=>`<g class="hjs ${i===sel?'sel':''}" data-hj="${i}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${mini?2.6:3}"/>${mini?'':`<text x="${x.toFixed(1)}" y="${(y+1.1).toFixed(1)}" class="hjn">${i+1}</text>`}</g>
+     ${!mini&&names[i]?`<text x="${(x+(i===5?-4.6:4.6)).toFixed(1)}" y="${(y+1.3).toFixed(1)}" class="hjl" text-anchor="${i===5?'end':'start'}">${esc(names[i])}</text>`:''}`).join('')}
+   <g id="hjcamel" class="hjcamel" style="transform:translate(${cx.toFixed(1)}px,${(cy-5).toFixed(1)}px)"><text font-size="${mini?10:8}" text-anchor="middle">🐪</text></g>
+   ${mini?'':`<g transform="translate(13 20)"><circle r="6.5" fill="none" stroke="#5a3d22" stroke-width=".4"/><path d="M0 -7.5 L1.3 0 L0 7.5 L-1.3 0 Z" fill="#5a3d22"/><text y="-8.6" class="hjl" text-anchor="middle" style="font-style:normal">U</text></g>
+   <g transform="translate(7 131)"><rect width="${(100/(HJ_BOX.lo1-HJ_BOX.lo0)/1.03).toFixed(1)}" height="1.4" fill="#3b2412"/><text y="-1.3" class="hjs2">0</text><text x="${(100/(HJ_BOX.lo1-HJ_BOX.lo0)/1.03).toFixed(1)}" y="-1.3" class="hjs2" text-anchor="end">100 km</text></g>
+   <text x="50" y="9" class="hjtt" text-anchor="middle">${T(L('Jalan Hijrah · 622M','The Hijrah Route · 622 CE'))}</text>`}
+   <rect x="1" y="1" width="98" height="138" fill="none" stroke="#6b4a2a" stroke-width="1.2"/><rect x="2.5" y="2.5" width="95" height="135" fill="none" stroke="#6b4a2a" stroke-width=".3"/>
+  </svg>`;
+}
+function hijrahView2(){
+  const sel = S._hj ?? 0;
+  after(()=>{
+    const P=hjPts(); const cam=$('#hjcamel'); let anim=null;
+    const setSel=(i,move=true)=>{ S._hj=i; $$('.hjs').forEach((g,j)=>g.classList.toggle('sel',i===j)); $$('.hstep').forEach((x,j)=>x.classList.toggle('on',i===j));
+      if(move&&cam) cam.style.transform=`translate(${P[i][0]}px,${P[i][1]-5}px)`;
+      const c=$('#hjcard'); if(c){ const s=HIJRAH.steps[i]; c.innerHTML=`<div class="row"><span class="chip on">${i+1}</span><b>${s.e} ${esc(T(s.t))}</b></div><div class="small" style="margin-top:6px">${esc(T(s.d))}</div>`; } };
+    const stop=()=>{ if(anim){ cancelAnimationFrame(anim); anim=null; cam&&cam.classList.remove('run'); $('#hjPlay').textContent='▶ '+T(L('Perjalanan penuh','Full journey')); } };
+    $$('.hjs').forEach(g=>g.onclick=()=>{ stop(); setSel(+g.dataset.hj); });
+    $$('.hstep').forEach((x,i)=>x.onclick=()=>{ stop(); setSel(i); $('#hjmap').scrollIntoView({behavior:'smooth',block:'nearest'}); });
+    $('#hjPrev').onclick=()=>{ stop(); setSel(Math.max(0,(S._hj||0)-1)); };
+    $('#hjNext').onclick=()=>{ stop(); setSel(Math.min(P.length-1,(S._hj||0)+1)); };
+    $('#hjPlay').onclick=()=>{ if(anim){ stop(); return; }
+      const path=$('#hjroute'), len=path.getTotalLength(); const stopsAt=P.map(([x,y])=>{ let best=0,bd=1e9; for(let l=0;l<=len;l+=0.5){ const q=path.getPointAtLength(l); const d=(q.x-x)**2+(q.y-y)**2; if(d<bd){bd=d;best=l;} } return best; });
+      const dur=14000, t0=performance.now(); cam.classList.add('run'); $('#hjPlay').textContent='⏸ '+T(L('Berhenti','Stop')); setSel(0,false);
+      const step=t=>{ const k=Math.min(1,(t-t0)/dur), l=k*len, q=path.getPointAtLength(l); cam.style.transform=`translate(${q.x}px,${q.y-5}px)`;
+        let cur=0; stopsAt.forEach((s,i)=>{ if(l>=s-0.5) cur=i; }); if(cur!==S._hj) setSel(cur,false);
+        if(k<1) anim=requestAnimationFrame(step); else { anim=null; cam.classList.remove('run'); $('#hjPlay').textContent='▶ '+T(L('Perjalanan penuh','Full journey')); } };
+      anim=requestAnimationFrame(step); };
+    setSel(sel);
+  });
+  const R=ZREG.find(x=>x.id==='hijrah');
+  return `${zBar(R)}<div class="h1" style="margin:4px 0 8px">🐪 ${T(L('Hijrah Rasulullah ﷺ','The Hijrah of the Prophet ﷺ'))}</div>
+   <div class="hwrap2"><div class="hjcol"><div class="hjframe" id="hjmap">${hijrahKitab(sel,false)}</div>
+     <div class="segx hjbtn"><button id="hjPrev">◀ ${T(L('Sebelum','Prev'))}</button><button class="on" id="hjPlay">▶ ${T(L('Perjalanan penuh','Full journey'))}</button><button id="hjNext">${T(L('Seterus','Next'))} ▶</button></div>
+     <div class="card" id="hjcard" style="border-color:var(--acc)"></div>
+     <div class="small muted" style="text-align:center;margin-top:6px">${T(L('Kedudukan ikut peta sebenar; laluan tepat ialah anggaran ahli sirah. Quba\'–Madinah dijarakkan supaya jelas.','Positions follow the real map; the exact route is the sirah historians\' estimate. Quba\'–Madinah spread out for clarity.'))}</div></div>
+   <div><div class="tipbox">${esc(T(HIJRAH.intro))}</div>
+   <div class="tl stag">${HIJRAH.steps.map((s,i)=>`<div class="hstep tli"><span class="tln">${i+1}</span><div><b>${s.e} ${esc(T(s.t))}</b><div class="small">${esc(T(s.d))}</div></div></div>`).join('')}</div></div></div>
+   <div class="h2">🌱 ${T(L('Pengajaran','Lessons'))}</div><div class="card list">${HIJRAH.lesson.map(x=>`<div class="li"><span class="ic">✨</span><div>${esc(T(x))}</div></div>`).join('')}</div>
+   <div class="h2">📍 ${T(L('Tempat berkaitan','Related places'))}</div>
+   <div class="zrow">${['thur','quba','jumuah','abu-ayub','iziq'].map(zById).filter(Boolean).map(zCard).join('')}</div>`;
+}
+
+const _ziarahV1 = VIEWS.ziarah;
+VIEWS.ziarah = (r)=>{
+  if(r.a==='p') return zPlace2(r.b);
+  if(r.a==='g') return zArea(r.b);
+  if(r.a==='hijrah') return hijrahView2();
+  if(r.a==='pasport') return zBar(null)+_ziarahV1(r);
+  if(r.a) return _ziarahV1(r);
+  return zFront();
 };
 
 /* ============================================================

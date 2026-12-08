@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFilter
 R=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(R,'src'); D=os.path.join(R,'docs')
 rd=lambda f: open(os.path.join(S,f),encoding='utf-8').read()
 JS=['prelude.js','data_doa.js','data_steps.js','data_check.js','data_tips.js','data_quiz.js','data_foto.js','data_kredit.js',
-    'data_ziarah1.js','data_ziarah2.js','data_ziarah3.js','data_belajar.js','data_fiqh.js','app.js','app_ziarah.js','app_jalan.js','app_fiqh.js','app_cari.js','pwa.js']
+    'data_ziarah1.js','data_ziarah2.js','data_ziarah3.js','data_belajar.js','data_fiqh.js','app.js','app_ziarah.js','app_jalan.js','app_fiqh.js','app_cari.js','app_v360.js','app_ziarah2.js','pwa.js']
 APP_VER=re.search(r"const APP_VER = '([^']+)'",rd('app.js')).group(1)
 
 if os.path.isdir(D): shutil.rmtree(D)
