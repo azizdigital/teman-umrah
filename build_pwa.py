@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFilter
 R=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(R,'src'); D=os.path.join(R,'docs')
 rd=lambda f: open(os.path.join(S,f),encoding='utf-8').read()
 JS=['prelude.js','data_doa.js','data_steps.js','data_check.js','data_tips.js','data_quiz.js','data_foto.js','data_kredit.js',
-    'data_ziarah1.js','data_ziarah2.js','data_ziarah3.js','data_belajar.js','app.js','app_ziarah.js','pwa.js']
+    'data_ziarah1.js','data_ziarah2.js','data_ziarah3.js','data_belajar.js','app.js','app_ziarah.js','app_jalan.js','pwa.js']
 APP_VER=re.search(r"const APP_VER = '([^']+)'",rd('app.js')).group(1)
 
 if os.path.isdir(D): shutil.rmtree(D)
@@ -69,7 +69,9 @@ for n,sz,mk in [('icon-192.png',192,False),('icon-512.png',512,False),('maskable
 # ---- index.html ----
 js='\n'.join(rd(f) for f in JS)
 media_hash=h8(json.dumps(assets,sort_keys=True).encode())
-tmp=rd('index.html').replace('/*__CSS__*/',rd('style.css')).replace('/*__JS__*/',js)
+os.makedirs(os.path.join(D,'fonts'),exist_ok=True); shutil.copy(os.path.join(R,'media/font/DigitalKhattIndoPak.woff2'),os.path.join(D,'fonts/DigitalKhattIndoPak.woff2')); shutil.copy(os.path.join(R,'media/font/OFL.txt'),os.path.join(D,'fonts/OFL.txt'))
+css=rd('style.css').replace('/*__FONTFACE__*/',"@font-face{font-family:'DK IndoPak';src:url(fonts/DigitalKhattIndoPak.woff2) format('woff2');font-display:swap}")
+tmp=rd('index.html').replace('/*__CSS__*/',css).replace('/*__JS__*/',js)
 core_hash=h8(tmp.encode())
 BUILD=f"{APP_VER}.{core_hash[:6]}"
 head='''<link rel="manifest" href="manifest.webmanifest">
@@ -95,7 +97,7 @@ open(os.path.join(D,'version.json'),'w').write(json.dumps({'build':BUILD,'app':A
 open(os.path.join(D,'.nojekyll'),'w').write('')
 
 # ---- service worker ----
-CORE=['./','index.html','manifest.webmanifest','assets.json','version.json','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png','icons/favicon-32.png']
+CORE=['./','index.html','fonts/DigitalKhattIndoPak.woff2','manifest.webmanifest','assets.json','version.json','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png','icons/favicon-32.png']
 sw=f"""/* Teman Umrah service worker — dijana oleh build_pwa.py */
 const BUILD='{BUILD}';
 const CORE_CACHE='tu-core-'+BUILD, MEDIA_CACHE='tu-media';

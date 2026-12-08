@@ -1,8 +1,9 @@
+/*__FONTFACE__*/
 :root{
   --radius:18px; --radius-sm:12px;
   --ar-size:30px;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-ar: "Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic","Geeza Pro","Times New Roman",serif;
+  --font-ar: "DK IndoPak","Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic","Geeza Pro","Times New Roman",serif;
   --safe-b: env(safe-area-inset-bottom, 0px);
 }
 /* ---------- THEMES ---------- */
@@ -587,3 +588,50 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 .pwainst .pi{font-size:30px}
 .steps-ios{padding-left:22px;line-height:1.7;font-size:15px}
 .steps-ios li{margin-bottom:6px}
+
+/* ================= PETA PERJALANAN UMRAH ================= */
+.gseg{margin-top:2px}
+.jtop{margin:6px 0 10px}
+.jseg button.on.live{background:#d23c3c;color:#fff}
+.jstat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:14px}
+.jnow{display:flex;gap:12px;align-items:center;cursor:pointer;border-radius:18px;padding:12px 14px;margin:4px 0 8px;color:#fff;background:linear-gradient(135deg,var(--pc),color-mix(in srgb,var(--pc) 55%,#000));box-shadow:0 8px 20px color-mix(in srgb,var(--pc) 35%,transparent)}
+.jnow small{opacity:.9;display:block}.jnow b{font-size:17px;display:block;margin:2px 0}
+.jbig{font-size:34px;line-height:1}
+.k{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:6px;font-style:normal;font-size:11px;font-weight:900;margin-right:3px;color:#fff;vertical-align:middle}
+.k.rukun{background:#d23c3c}.k.wajib{background:#d98a1f}.k.sunat{background:#2f9a68}
+.jlegend{display:flex;gap:14px;flex-wrap:wrap;margin:6px 2px 10px;color:var(--tx2)}
+.jmap{position:relative;padding:6px 0 10px}
+.jroad{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:0}
+.jroad .rd0{fill:none;stroke:color-mix(in srgb,var(--tx) 14%,transparent);stroke-width:22;stroke-linecap:round}
+.jroad .rd1{fill:none;stroke:color-mix(in srgb,var(--tx) 35%,transparent);stroke-width:2;stroke-dasharray:8 8}
+.jroad .rd2{fill:none;stroke:var(--acc);stroke-width:8;stroke-linecap:round;opacity:.9}
+.jph{position:relative;z-index:1;text-align:center;margin:14px 0 6px}
+.jph span{display:inline-block;background:var(--pc);color:#fff;font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px;box-shadow:0 4px 12px color-mix(in srgb,var(--pc) 40%,transparent)}
+.jrow{position:relative;z-index:1;display:flex;margin:4px 0}
+.jrow.l{justify-content:flex-start;padding-left:6%}.jrow.r{justify-content:flex-end;padding-right:6%}
+.jn{display:flex;align-items:center;gap:10px;cursor:pointer;max-width:78%}
+.jrow.r .jn{flex-direction:row-reverse;text-align:right}
+.jdot{position:relative;flex:none;width:56px;height:56px;border-radius:50%;background:var(--card);border:3px solid var(--pc);display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:var(--shadow);transition:transform .15s}
+.jn:active .jdot{transform:scale(.94)}
+.jlab{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px;box-shadow:var(--shadow);min-width:0}
+.jlab small{color:var(--tx3);font-weight:800;margin-right:4px}
+.jlab b{font-size:14.5px;line-height:1.25}
+.jlab .jk{display:block;margin-top:4px}
+.jlab em{display:block;font-style:normal;font-size:11.5px;color:var(--ok);margin-top:2px}
+.jn.done .jdot{background:var(--ok);border-color:var(--ok);color:#fff;font-weight:900;font-size:24px}
+.jn.done .jlab{opacity:.8}
+.jn.cur .jdot{border-width:4px;border-color:#d23c3c;animation:jpulse 1.8s infinite}
+.jn.cur .jlab{border-color:#d23c3c;box-shadow:0 0 0 2px color-mix(in srgb,#d23c3c 35%,transparent)}
+.jn.skip .jdot{border-style:dashed}
+@keyframes jpulse{0%{box-shadow:0 0 0 0 rgba(210,60,60,.5)}70%{box-shadow:0 0 0 14px rgba(210,60,60,0)}100%{box-shadow:0 0 0 0 rgba(210,60,60,0)}}
+.jpin{position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-size:22px;animation:bob 1.6s ease-in-out infinite}
+.jfinish{position:relative;z-index:1;text-align:center;margin:18px auto 0;width:max-content;padding:8px 16px;border-radius:999px;background:var(--card2);border:1px dashed var(--line);font-weight:800}
+.jfinish.on{background:var(--ok);color:#fff;border-style:solid}
+.jhead{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.jhead small{color:var(--pc);font-weight:800}
+.jdone{background:color-mix(in srgb,var(--ok) 16%,var(--card));border:1px solid var(--ok);border-radius:12px;padding:8px 12px;font-weight:700;margin:6px 0}
+.jsec{margin:10px 0}.jsec ul{margin:6px 0 0;padding-left:20px;line-height:1.55}.jsec li{margin-bottom:4px}
+.jbtns{display:grid;gap:8px;margin-top:14px}.jbtns .btn{width:100%}
+.jhere{text-align:center;font-weight:800;color:#d23c3c;padding:6px}
+.jlist{padding-left:20px;line-height:1.7}
+@media (min-width:700px){ .jmap{max-width:760px;margin:0 auto} .jn{max-width:60%} .jdot{width:64px;height:64px;font-size:30px} .jlab b{font-size:16px} }

@@ -7,11 +7,12 @@
 <meta name="description" content="Teman Umrah — panduan umrah interaktif offline: langkah demi langkah, doa, checklist, kaunter tawaf & saie, peta, kuiz dan tips jemaah.">
 <title>Teman Umrah</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3b2b'/%3E%3Crect x='18' y='20' width='28' height='28' fill='%23111'/%3E%3Crect x='18' y='26' width='28' height='4' fill='%23d9b45b'/%3E%3C/svg%3E">
-<style>:root{
+<style>@font-face{font-family:'DK IndoPak';src:url(fonts/DigitalKhattIndoPak.woff2) format('woff2');font-display:swap}
+:root{
   --radius:18px; --radius-sm:12px;
   --ar-size:30px;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-ar: "Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic","Geeza Pro","Times New Roman",serif;
+  --font-ar: "DK IndoPak","Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic","Geeza Pro","Times New Roman",serif;
   --safe-b: env(safe-area-inset-bottom, 0px);
 }
 /* ---------- THEMES ---------- */
@@ -596,6 +597,53 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 .pwainst .pi{font-size:30px}
 .steps-ios{padding-left:22px;line-height:1.7;font-size:15px}
 .steps-ios li{margin-bottom:6px}
+
+/* ================= PETA PERJALANAN UMRAH ================= */
+.gseg{margin-top:2px}
+.jtop{margin:6px 0 10px}
+.jseg button.on.live{background:#d23c3c;color:#fff}
+.jstat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:14px}
+.jnow{display:flex;gap:12px;align-items:center;cursor:pointer;border-radius:18px;padding:12px 14px;margin:4px 0 8px;color:#fff;background:linear-gradient(135deg,var(--pc),color-mix(in srgb,var(--pc) 55%,#000));box-shadow:0 8px 20px color-mix(in srgb,var(--pc) 35%,transparent)}
+.jnow small{opacity:.9;display:block}.jnow b{font-size:17px;display:block;margin:2px 0}
+.jbig{font-size:34px;line-height:1}
+.k{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:6px;font-style:normal;font-size:11px;font-weight:900;margin-right:3px;color:#fff;vertical-align:middle}
+.k.rukun{background:#d23c3c}.k.wajib{background:#d98a1f}.k.sunat{background:#2f9a68}
+.jlegend{display:flex;gap:14px;flex-wrap:wrap;margin:6px 2px 10px;color:var(--tx2)}
+.jmap{position:relative;padding:6px 0 10px}
+.jroad{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:0}
+.jroad .rd0{fill:none;stroke:color-mix(in srgb,var(--tx) 14%,transparent);stroke-width:22;stroke-linecap:round}
+.jroad .rd1{fill:none;stroke:color-mix(in srgb,var(--tx) 35%,transparent);stroke-width:2;stroke-dasharray:8 8}
+.jroad .rd2{fill:none;stroke:var(--acc);stroke-width:8;stroke-linecap:round;opacity:.9}
+.jph{position:relative;z-index:1;text-align:center;margin:14px 0 6px}
+.jph span{display:inline-block;background:var(--pc);color:#fff;font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px;box-shadow:0 4px 12px color-mix(in srgb,var(--pc) 40%,transparent)}
+.jrow{position:relative;z-index:1;display:flex;margin:4px 0}
+.jrow.l{justify-content:flex-start;padding-left:6%}.jrow.r{justify-content:flex-end;padding-right:6%}
+.jn{display:flex;align-items:center;gap:10px;cursor:pointer;max-width:78%}
+.jrow.r .jn{flex-direction:row-reverse;text-align:right}
+.jdot{position:relative;flex:none;width:56px;height:56px;border-radius:50%;background:var(--card);border:3px solid var(--pc);display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:var(--shadow);transition:transform .15s}
+.jn:active .jdot{transform:scale(.94)}
+.jlab{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px;box-shadow:var(--shadow);min-width:0}
+.jlab small{color:var(--tx3);font-weight:800;margin-right:4px}
+.jlab b{font-size:14.5px;line-height:1.25}
+.jlab .jk{display:block;margin-top:4px}
+.jlab em{display:block;font-style:normal;font-size:11.5px;color:var(--ok);margin-top:2px}
+.jn.done .jdot{background:var(--ok);border-color:var(--ok);color:#fff;font-weight:900;font-size:24px}
+.jn.done .jlab{opacity:.8}
+.jn.cur .jdot{border-width:4px;border-color:#d23c3c;animation:jpulse 1.8s infinite}
+.jn.cur .jlab{border-color:#d23c3c;box-shadow:0 0 0 2px color-mix(in srgb,#d23c3c 35%,transparent)}
+.jn.skip .jdot{border-style:dashed}
+@keyframes jpulse{0%{box-shadow:0 0 0 0 rgba(210,60,60,.5)}70%{box-shadow:0 0 0 14px rgba(210,60,60,0)}100%{box-shadow:0 0 0 0 rgba(210,60,60,0)}}
+.jpin{position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-size:22px;animation:bob 1.6s ease-in-out infinite}
+.jfinish{position:relative;z-index:1;text-align:center;margin:18px auto 0;width:max-content;padding:8px 16px;border-radius:999px;background:var(--card2);border:1px dashed var(--line);font-weight:800}
+.jfinish.on{background:var(--ok);color:#fff;border-style:solid}
+.jhead{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.jhead small{color:var(--pc);font-weight:800}
+.jdone{background:color-mix(in srgb,var(--ok) 16%,var(--card));border:1px solid var(--ok);border-radius:12px;padding:8px 12px;font-weight:700;margin:6px 0}
+.jsec{margin:10px 0}.jsec ul{margin:6px 0 0;padding-left:20px;line-height:1.55}.jsec li{margin-bottom:4px}
+.jbtns{display:grid;gap:8px;margin-top:14px}.jbtns .btn{width:100%}
+.jhere{text-align:center;font-weight:800;color:#d23c3c;padding:6px}
+.jlist{padding-left:20px;line-height:1.7}
+@media (min-width:700px){ .jmap{max-width:760px;margin:0 auto} .jn{max-width:60%} .jdot{width:64px;height:64px;font-size:30px} .jlab b{font-size:16px} }
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -620,7 +668,7 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 <nav class="bnav" id="bnav"></nav>
 <div class="modal" id="modal"><div class="sheet"><div class="grab"></div><div style="text-align:right"><button class="mini" id="closeSheet">✕</button></div><div id="sheetBody"></div></div></div>
 <div class="toast" id="toast"></div>
-<script>window.APP_BUILD="2.1.f945c6";</script>
+<script>window.APP_BUILD="2.1.74ae6a";</script>
 <script>/* L(bm,en) — teks dwibahasa */
 function L(bm,en){ return {bm, en: en ?? bm}; }
 
@@ -677,13 +725,13 @@ const DOA = [
   rumi:'Usolli sunnatal ihrami rak\'ataini lillahi ta\'ala.',
   m:L('Sahaja aku solat sunat ihram dua rakaat kerana Allah Taala. Rakaat 1: Al-Kafirun, rakaat 2: Al-Ikhlas.','I pray two rakaat Sunnah of ihram for Allah. 1st rakaat: Al-Kafirun, 2nd: Al-Ikhlas.'),
   note:L('Jangan lakukan pada waktu tahrim (selepas Subuh hingga matahari naik, rembang tengah hari, selepas Asar hingga Maghrib). Wanita haid tidak solat.','Not during the prohibited times (after Fajr until sunrise, zenith, after Asr until Maghrib). Menstruating women do not pray.')},
- {id:'niat-umrah', cat:'ihram', audio:'niat-umrah', key:true,
+ {id:'niat-umrah', cat:'ihram', key:true,
   t:L('Niat ihram umrah','Intention of ihram for Umrah'),
   ar:'نَوَيْتُ الْعُمْرَةَ وَأَحْرَمْتُ بِهَا لِلَّهِ تَعَالَى',
   rumi:'Nawaitul \'umrata wa ahramtu biha lillahi ta\'ala.',
   m:L('Sahaja aku berniat umrah dan berihram dengannya kerana Allah Taala. (Ringkas: "Labbaikallahumma \'umratan" — Ya Allah, aku sahut panggilan-Mu untuk umrah.)','I intend Umrah and enter ihram for it for the sake of Allah. (Short form: "Labbaikallahumma \'umratan" — Here I am, O Allah, for Umrah.)'),
   note:L('Berniat di miqat atau sebelum melepasinya. Dari KL: dalam pesawat sebelum melintasi Qarnul Manazil. Dari Madinah: Bir Ali. Dari Makkah: Tan\'im / Ji\'ranah. Umrah untuk orang lain: tambah "\'an (nama)".','Make the intention at or before the miqat. From KL: on the plane before Qarn al-Manazil. From Madinah: Bir Ali. From Makkah: Tan\'im / Ji\'ranah. For someone else, add "\'an (name)".')},
- {id:'niat-bersyarat', cat:'ihram', audio:'niat-bersyarat',
+ {id:'niat-bersyarat', cat:'ihram',
   t:L('Niat ihram bersyarat (isytirat)','Conditional intention (ishtirat)'),
   ar:'اللَّهُمَّ مَحِلِّي حَيْثُ حَبَسْتَنِي',
   rumi:'Allahumma mahilli haithu habastani.',
@@ -698,11 +746,12 @@ const DOA = [
   note:L('Dibaca selepas niat hingga mula tawaf. Lelaki angkat suara sederhana (jangan menjerit), wanita perlahan.','Recited from the intention until you begin tawaf. Men moderately aloud (no shouting), women quietly.')},
 
  /* ---------- MASJIDIL HARAM & TAWAF ---------- */
- {id:'masuk-tanah-haram', cat:'haram', audio:'doa-masuk-tanah-haram',
+ {id:'masuk-tanah-haram', cat:'haram',
   t:L('Doa memasuki Tanah Haram Makkah','Entering the Haram of Makkah'),
-  m:L('Ya Allah, Tanah Haram ini tanah haram-Mu, negeri ini negeri-Mu, keamanan ini keamanan-Mu, hamba ini hamba-Mu. Hamba datang dari negeri yang jauh membawa dosa yang banyak... haramkanlah daging, darah dan tulangku daripada api neraka.',
-      'O Allah, this sanctuary is Your sanctuary, this land is Your land, this security is Your security, and this servant is Your servant, who has come from a distant land bearing many sins... make my flesh, blood and bones forbidden to the Fire.'),
-  note:L('Amalan dalam buku panduan tempatan (maksud diringkaskan). Teks Arab penuh: rujuk buku doa agensi anda.','Practice found in local guidebooks (meaning summarised). Full Arabic: see your agency\'s dua book.')},
+  ar:'اللَّهُمَّ اجْعَلْ لِي بِهَا قَرَارًا، وَارْزُقْنِي فِيهَا رِزْقًا حَلَالًا، اللَّهُمَّ إِنَّ هَذَا الْحَرَمَ حَرَمُكَ، وَالْبَلَدَ بَلَدُكَ، وَالْأَمْنَ أَمْنُكَ، وَالْعَبْدَ عَبْدُكَ، جِئْتُكَ مِنْ بِلَادٍ بَعِيدَةٍ بِذُنُوبٍ كَثِيرَةٍ وَأَعْمَالٍ سَيِّئَةٍ، أَسْأَلُكَ مَسْأَلَةَ الْمُضْطَرِّينَ إِلَيْكَ الْمُشْفِقِينَ مِنْ عَذَابِكَ، أَنْ تَسْتَقْبِلَنِي بِمَحْضِ عَفْوِكَ، وَأَنْ تُدْخِلَنِي فِي فَسِيحِ جَنَّتِكَ جَنَّةِ النَّعِيمِ، اللَّهُمَّ إِنَّ هَذَا حَرَمُكَ فَحَرِّمْ لَحْمِي وَدَمِي وَعَظْمِي عَلَى النَّارِ',
+  rumi:'Allahummaj\'al li biha qararan, warzuqni fiha rizqan halala. Allahumma inna hazal harama haramuk, wal balada baladuk, wal amna amnuk, wal \'abda \'abduk. Ji\'tuka min biladin ba\'idatin bizunubin kathiratin wa a\'malin sayyi\'ah. As\'aluka mas\'alatal mudhtarrina ilaik, al-musyfiqina min \'azabik, an tastaqbilani bimahdhi \'afwik, wa an tudkhilani fi fasihi jannatika jannatin na\'im. Allahumma inna haza haramuka fa harrim lahmi wa dami wa \'azmi \'alan nar.',
+  m:L('Ya Allah, kurniakan aku di sini tempat tinggal yang tetap dan rezeki yang halal. Ya Allah, Tanah Haram ini tanah haram-Mu, negeri ini negeri-Mu, keamanan ini keamanan-Mu dan hamba ini hamba-Mu. Aku datang kepada-Mu dari negeri yang jauh dengan dosa yang banyak dan amalan yang buruk. Aku memohon kepada-Mu seperti permohonan orang yang sangat berhajat kepada-Mu dan takut akan azab-Mu, agar Engkau menerimaku dengan keampunan-Mu yang luas dan memasukkan aku ke dalam syurga-Mu yang luas, Syurga Na\'im. Ya Allah, ini Tanah Haram-Mu, maka haramkanlah daging, darah dan tulangku daripada api neraka.',
+      'O Allah, grant me here a settled abode and lawful provision. O Allah, this sanctuary is Your sanctuary, this land is Your land, this security is Your security and this servant is Your servant. I have come to You from a distant land with many sins and bad deeds. I ask You as one in dire need of You and fearful of Your punishment: receive me with Your pure pardon and admit me into Your spacious Garden, the Garden of Bliss. O Allah, this is Your sanctuary, so forbid my flesh, blood and bones to the Fire.')},
  {id:'masuk-masjid', cat:'haram', audio:'doa-masuk-masjidil-haram', key:true,
   t:L('Doa masuk masjid','Entering the mosque'),
   ar:'بِسْمِ اللَّهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ',
@@ -715,7 +764,7 @@ const DOA = [
   rumi:'Bismillah, wassolatu wassalamu \'ala rasulillah. Allahumma inni as\'aluka min fadhlik.',
   m:L('Dengan nama Allah, selawat dan salam ke atas Rasulullah. Ya Allah, aku memohon kurniaan-Mu.','In the name of Allah, blessings and peace be upon the Messenger of Allah. O Allah, I ask You of Your bounty.'),
   note:L('Keluar dengan kaki kiri.','Exit with the left foot.')},
- {id:'lihat-kaabah', cat:'haram', audio:'doa-melihat-kaabah', key:true,
+ {id:'lihat-kaabah', cat:'haram', key:true,
   t:L('Doa ketika melihat Kaabah','Upon seeing the Kaabah'),
   ar:'اللَّهُمَّ زِدْ هَذَا الْبَيْتَ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَمَهَابَةً، وَزِدْ مَنْ شَرَّفَهُ وَكَرَّمَهُ مِمَّنْ حَجَّهُ أَوِ اعْتَمَرَهُ تَشْرِيفًا وَتَكْرِيمًا وَتَعْظِيمًا وَبِرًّا',
   rumi:'Allahumma zid hazal baita tasyrifan wa ta\'ziman wa takriman wa mahabah, wa zid man syarrafahu wa karramahu mimman hajjahu awi\'tamarahu tasyrifan wa takriman wa ta\'ziman wa birra.',
@@ -728,7 +777,7 @@ const DOA = [
   rumi:'Bismillahi wallahu akbar.',
   m:L('Dengan nama Allah, dan Allah Maha Besar. Hadap Hajar Aswad, angkat tangan kanan (isyarat), kemudian teruskan tawaf.','In the name of Allah, Allah is the Greatest. Face the Black Stone, raise your right hand (gesture), then continue.'),
   note:L('Dalam kesesakan, isyarat dari jauh sudah memadai dan ia juga sunnah.','In crowds, gesturing from afar is enough — and it is also Sunnah.')},
- {id:'niat-tawaf', cat:'haram', audio:'niat-tawaf',
+ {id:'niat-tawaf', cat:'haram',
   t:L('Niat tawaf umrah','Intention of tawaf for Umrah'),
   ar:'نَوَيْتُ طَوَافَ الْعُمْرَةِ لِلَّهِ تَعَالَى',
   rumi:'Nawaitu tawafal \'umrati lillahi ta\'ala.',
@@ -742,7 +791,7 @@ const DOA = [
   m:L('Wahai Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan peliharalah kami daripada azab neraka. (Dan masukkanlah kami ke dalam syurga bersama orang-orang yang berbakti, wahai Yang Maha Perkasa, Maha Pengampun, Tuhan sekalian alam.)',
       'Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire. (And admit us into Paradise with the righteous, O Mighty, O Forgiving, O Lord of the worlds.)'),
   note:L('Di Rukun Yamani: sentuh jika mampu (tanpa kucup) atau teruskan sahaja — jangan berhimpit.','At the Yemeni Corner: touch it if possible (do not kiss) or simply continue — do not push.')},
- {id:'solat-tawaf', cat:'haram', audio:'doa-maqam-ibrahim',
+ {id:'solat-tawaf', cat:'haram',
   t:L('Solat sunat tawaf & Maqam Ibrahim','Prayer after tawaf & Maqam Ibrahim'),
   quran:{img:'q-2-125.png', ref:'Al-Baqarah 2:125'},
   ar:'أُصَلِّي سُنَّةَ الطَّوَافِ رَكْعَتَيْنِ لِلَّهِ تَعَالَى',
@@ -757,7 +806,7 @@ const DOA = [
   m:L('"Wahai Tuhan kami, terimalah daripada kami; sesungguhnya Engkau Maha Mendengar lagi Maha Mengetahui." Buku panduan tempatan menambah: "Ya Allah, Tuhan pemelihara Kaabah ini, bebaskan diri kami, ibu bapa, saudara dan anak-anak kami daripada api neraka..." — berdoalah apa sahaja hajat besar anda.',
       '"Our Lord, accept from us; You are the All-Hearing, the All-Knowing." Local guides add: "O Allah, Lord of this ancient House, free us, our parents, siblings and children from the Fire..." — ask for your greatest needs.'),
   note:L('Multazam = ruang ~2 m antara Hajar Aswad dan pintu Kaabah. Jika berihram, jangan melekap pada dinding/kiswah kerana ia diwangikan. Jika sesak, berdoa menghadapnya dari jauh.','Multazam = ~2 m between the Black Stone and the door. In ihram, do not press against the wall/kiswah as it is perfumed. If crowded, face it from afar.')},
- {id:'zamzam', cat:'haram', audio:'doa-minum-zamzam', key:true,
+ {id:'zamzam', cat:'haram', key:true,
   t:L('Doa minum air zamzam','Drinking Zamzam'),
   ar:'اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا وَاسِعًا، وَشِفَاءً مِنْ كُلِّ دَاءٍ',
   rumi:'Allahumma inni as\'aluka \'ilman nafi\'a, wa rizqan wasi\'a, wa syifa\'an min kulli da\'.',
@@ -765,12 +814,12 @@ const DOA = [
   note:L('Hadap kiblat, baca Bismillah, minum 3 teguk. Niatkan hajat — "air zamzam untuk apa yang diniatkan".','Face the qiblah, say Bismillah, drink in 3 sips. Make an intention — "Zamzam is for whatever it is drunk for".')},
 
  /* ---------- SAIE & TAHALLUL ---------- */
- {id:'niat-saie', cat:'saie', audio:'niat-saie',
+ {id:'niat-saie', cat:'saie',
   t:L('Niat saie','Intention of sa\'i'),
   ar:'نَوَيْتُ السَّعْيَ بَيْنَ الصَّفَا وَالْمَرْوَةِ سَبْعَةَ أَشْوَاطٍ لِلَّهِ تَعَالَى',
   rumi:'Nawaitus sa\'ya bainas Safa wal Marwah sab\'ata asywatin lillahi ta\'ala.',
   m:L('Sahaja aku saie antara Safa dan Marwah tujuh kali kerana Allah Taala.','I intend sa\'i between Safa and Marwah, seven times, for Allah.')},
- {id:'safa', cat:'saie', audio:'doa-safa-marwah', key:true,
+ {id:'safa', cat:'saie', key:true,
   t:L('Bacaan ketika mendaki Safa','On approaching Safa'),
   quran:{img:'q-2-158.png', ref:'Al-Baqarah 2:158'},
   ar:'أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ',
@@ -1480,7 +1529,7 @@ const FOTO_MOD = 'mod-tanah-suci.jpg';
 
 /* Kredit foto (dijana automatik) */
 const FOTO_CREDIT = [["doa-haram.jpg", "Mbasit", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid_al-Haram%2C_Mecca._Inside..jpg"], ["doa-ihram.jpg", "Omar Chatriwala of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Hajj_pilgrims_-_Flickr_-_Al_Jazeera_English.jpg"], ["doa-madinah.jpg", "Aymanzaid2", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Al_Masjid_an_Nabawi_2.jpg"], ["doa-saie.jpg", "Press Information Department", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Prime_Minister_Sheikh_Hasina_performing_Sai_at_Safa_Marwa_during_Umrah_pilgrimage_in_Mecca_Saudi_Arabia_2023-11-06_(PID-0012599).jpg"], ["doa-semua.jpg", "Basil D Soufi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Minarets_in_Makkah_(Mecca).jpg"], ["hero-3-makkah-malam.jpg", "Ariandra 03", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mecca.JPG"], ["hero-4-saie.jpg", "yousefmadari", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Safa_marwa.jpg"], ["step-1-ihram.jpg", "Akbar Ali", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Ehraam.jpg"], ["step-2-miqat.jpg", "Kaliper1", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid-u-Shajarah_courtyard.jpg"], ["step-3-perjalanan.jpg", "عمرو", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Makkah_highway_sign.jpg"], ["step-4-masuk-masjid.jpg", "Indonesiagood", "CC BY 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjidil_Haram_(Umroh_Ramadhan_2023)-11.jpg"], ["step-5-tawaf.jpg", "Muhammad Mahdi Karim at English Wikipedia and edited by MIck", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Kaaba_Mirror_like_(cropped).JPG"], ["step-6-maqam-zamzam.jpg", "Mohammed Adow of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Bottled_Zamzam_water_-_Flickr_-_Al_Jazeera_English.jpg"], ["step-7-saie.jpg", "Imam Khairul Annas", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%B3%D8%B9%D9%8A.jpg"], ["step-8-tahallul.jpg", "Fadi El Benni of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:After_casting_their_stones_the_first_day%2C_pilgrims_trim_(or_shave_if_they_are_men)_their_hair_and_remove_their_ihram_clothes._-_Flickr_-_Al_Jazeera_English.jpg"], ["tempat-baqi.jpg", "Saleh Al Hussain", "CC BY 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Al-Baqi_Cemetery_2021.jpg"], ["tempat-hajar-aswad.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Black_Stone.jpg"], ["tempat-hijr-ismail.jpg", "معتز توفيق اغبارية", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Hajr_Ismail%2C_Makkah.jpg"], ["tempat-jabal-nur.jpg", "King Eliot", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Jabl_e_Noor_2.jpg"], ["tempat-jabal-rahmah.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mount_Arafat3.jpg"], ["tempat-kubah-hijau.jpg", "Mardetanha", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjedolnabi5.JPG"], ["tempat-ladang-kurma.jpg", "Kerina yin", "CC0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Date_palm_with_fruits.jpg"], ["tempat-lampu-hijau.jpg", "Tahir mq", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mas'aa3.jpg"], ["tempat-maqam-ibrahim.jpg", "Ibrahim.ID", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Maqam_Ibrahim_2008.jpg"], ["tempat-marwah.jpg", "Aiman titi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Al-Marwah_2.JPG"], ["tempat-mimbar.jpg", "Bluemangoa2z at ml.wikipedia", "CC BY-SA 2.5", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Madeena_mimber.JPG"], ["tempat-mizab.jpg", "Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Last_call_for_Hajis_-_Flickr_-_Al_Jazeera_English.jpg"], ["tempat-multazam.jpg", "Unknown authorUnknown author", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Clinging_to_the_walls_of_the_Kaaba_in_search_of_an_answer_to_one's_prayers_(2025).jpg"], ["tempat-payung-nabawi.jpg", "King Eliot", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid_e_Nabawi_Courtyard_Umbrellas.jpg"], ["tempat-pintu-kaabah.jpg", "Saudi press Agency (SPA)", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Kaaba_Door%2C_Makkah_(2025).jpg"], ["tempat-qiblatain.jpg", "Muhammad Mahdi Karim at English Wikipedia", "CC BY-SA 2.5", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid_Qiblatain.jpg"], ["tempat-quba.jpg", "Kaliper1", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Quba_Mosque_(2024).jpg"], ["tempat-raudhah.jpg", "Unknown authorUnknown author", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:The_Rawda_in_the_Prophet's_Mosque_(2022)_(1).jpg"], ["tempat-rukun-yamani.jpg", "Benjamin Richter", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Kaaba.jpg"], ["tempat-safa.jpg", "Swerveut (talk)", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mount_Safa_Mecca.jpg"], ["tempat-uhud.jpg", "Bintladen", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Jabal-e-Uhud.jpg"], ["tips-duit.jpg", "Saudi Arabian Monetary Agency", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:1968_Saudi_10_Riyal.jpg"], ["tips-madinah.jpg", "Aymanzaid2", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A_%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81.jpg"], ["tips-makkah.jpg", "Fadi El Benni of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Abraj_Al_Bait_Under_Construction.jpg"], ["doa-harian.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/2HgHr60mWVo"], ["doa-perjalanan.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/rf6ywHVkrlY"], ["hero-1-kaabah.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/WuIroq-Q1hY"], ["hero-2-nabawi.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/rzzS0_pMsD0"], ["hero-5-doa.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/QhzQfD0ihnI"], ["mod-tanah-suci.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/IAwnp88Fz8Y"], ["step-9-selesai.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/OIdpkMcHKtI"], ["tips-hati.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/vCE_K7onxTk"], ["tips-keluarga.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/kPWfbe65lb4"], ["tips-persiapan.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/C-o9HNzQ_rA"], ["tips-semua.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/XykW1VgvTa4"], ["tips-sihat.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/JD7HT21Xlbk"], ["z-abi-qubais.jpg", "Adeeb Atwan", "CC BY 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMount_Abu_Kubais%2C_Ajyad%2C_Mecca_24231%2C_Saudi_Arabia_-_panoramio.jpg"], ["z-abubakar.jpg", "King Eliot", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_al_Haram_Exterior.jpg"], ["z-khadijah.jpg", "Tahir mq", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_al-%E1%B8%A4aram_2.jpg"], ["z-maktabah-makkah.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ASIte_of_the_birthplace_of_the_Prophet_Muhammad%2C_Mecca%2C_Saudi_Arabia_(2).jpg"], ["z-kunci-kaabah.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AKey_of_Kaaba%2C_Mamluk_period%2C_13th-14th_cent.%3B_Museum_of_Islamic_Art%2C_Doha%2C_Qatar.jpg"], ["z-gua-thur.jpg", "Abdul Razzaq Phulpot…", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AJabele_thor_-_panoramio.jpg"], ["z-namirah.jpg", "Ilhamnobi", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_al-Namira.jpg"], ["z-muzdalifah.jpg", "Arisdp", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AFajr_in_Muzdalifah.jpg"], ["z-muhassir.jpg", "Wurzelgnohm", "CC0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMuzdalifahPanorama.jpg"], ["z-mina.jpg", "Seeley International", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AHaji_pilgrimage_mina_tent_city.jpg"], ["z-khaif.jpg", "Bluemangoa2z at Malayalam Wikipedia", "CC BY-SA 2.5", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_khaif_mina.JPG"], ["z-baiah.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ABay'ah_Mosque1.jpg"], ["z-jamarat.jpg", "Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AThe_sprawling_Jamarat_bridge_-_Flickr_-_Al_Jazeera_English.jpg"], ["z-jiranah.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl_-_Jaranah_Mosque.jpg"], ["z-unta.jpg", "Saudi Press Agency (SPA)", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D8%B1%D8%A7%D8%B9_%D9%8A%D9%82%D9%88%D8%AF_%D8%AC%D9%85%D9%84%D9%87.jpg"], ["z-muzium.jpg", "Yasser.Bakhsh", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AThe_Two_Holy_Mosques_Architecture_Exhibition.jpg"], ["z-hudaibiah.jpg", "GusJuned", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AHudaibiyah_Mosque_-_panoramio_(cropped).jpg"], ["z-taif.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl-Hada_mountain_road%2C_al-Taif%2C_Saudi_Arabia_(4).jpg"], ["z-addas.jpg", "Dall2611", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D9%85%D8%B3%D8%AC%D9%80%D8%AF_%D8%B9%D8%AF%D8%A7%D8%B3.jpg"], ["z-qantara.jpg", "Fawaz alsharif", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AThe_Madhoun_Mosque.jpg"], ["z-ros.jpg", "وكالة الأنباء السعودية", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D8%AD%D8%B5%D8%A7%D8%AF_%D8%A7%D9%84%D9%88%D8%B1%D8%AF_%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9_%D8%B3%D9%86%D8%A9_2026%D9%85.jpg"], ["z-sail.jpg", "Abdelrhman 1990", "CC BY 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AQarnu_'l-Man%C4%81zil.jpg"], ["z-saqifah.jpg", "Imam Khairul Annas", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ASaqifah_Bani_Sa'idah_4.jpg"], ["z-ghamamah.jpg", "FaysaLBinDaruL", "CC BY 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMosque_of_Al-Ghamama_2026-05-13.jpg"], ["z-m-abubakar.jpg", "MohmmadRjab", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAbu_Bakr_Al-Siddiq_Mosque_in_Medina.jpg"], ["z-m-bilal.jpg", "Diego Delso", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMezquita_Bilal_bin_Rabbah%2C_Medina%2C_Arabia_Saudita%2C_2025-05-22%2C_DD_04.jpg"], ["z-abuayub.jpg", "Unknown authorUnknown author", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAbu_Ayyub_al-Ansari_house2.jpg"], ["z-kubah-hijau.jpg", "Wadie Al-Houh", "CC0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AGreen_Dome%2C_Masjid_Al_Nabawi.jpg"], ["tempat-makam.jpg", "Aiman titi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMrs_Aisha_room.jpg"], ["z-bababubakar.jpg", "khadim-un-nabi Rao", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AInside_Masjid_Nabawi_-_panoramio.jpg"], ["z-mihrab.jpg", "بلال الدويك", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl-Masjed_Al-Nabawi_Mihrab_2.JPG"], ["z-mimbar.jpg", "Mondephile", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMinbar_in_al-Masjid_al-Nabawi.jpg"], ["z-suffah.jpg", "بلال الدويك", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl-Masjid_Al-Nabawi_5.jpg"], ["z-fath.jpg", "Imam Khairul Annas", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ASab'u_Masajid.jpg"], ["z-kurma.jpg", "Miansari66", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAjwa_dates.JPG"], ["z-qiblatain.jpg", "Aiman titi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_al-Qiblatain.jpg"], ["z-uhud-gua.jpg", "Md iet (talk)", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ARavine_of_Mount_Uhud_.JPG"], ["z-mustarah.jpg", "Ashashyou", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMadina_trip_144.jpg"], ["z-ghars.jpg", "Ayman dhū alghiná", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D8%A8%D8%A6%D8%B1_%D8%BA%D8%B1%D8%B3.jpg"], ["z-iziq.jpg", "Kerina yin", "CC0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ADate_palm_with_fruits.jpg"], ["z-rumah-well.jpg", "Imam Khairul Annas", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D8%A8%D8%A6%D8%B1_%D9%85%D8%B2%D8%B1%D8%B9%D8%A9_%D8%B9%D8%AB%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D9%81%D8%A7%D9%86_%D8%B1%D8%B6%D9%8A_%D8%A7%D9%84%D9%84%D9%87_%D8%B9%D9%86%D9%87.jpg"], ["z-badar.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AGeneral_view_of_the_battlefield_and_burial_ground_of_Badr%2C_Saudi_Arabia%2C_site_of_the_historic_battle_between_the_Prophet_Muhammad_and_the_Quraysh_in_624_(6).jpg"], ["z-hegra.jpg", "Following Hadrian", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A27%2C_Hegra_(Mada'in_Salih)%2C_Saudi_Arabia.jpg"], ["z-khu.jpg", "KELANTAN JOTTINGS", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AOld_Mosque_in_Taif..._(4254883409).jpg"], ["z-manakhah.jpg", "Ashashyou", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMadina_trip_163.jpg"], ["z-tiang.jpg", "بلال الدويك", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl-Masjid_Al-Nabawi_10.jpg"], ["z-dar-arqam.jpg", "King Eliot", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_al_Haraam.jpg"], ["z-ibnabbas.jpg", "Nick Shields", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ATaif_Mountains_3.jpg"]];
-const AUDIO_CREDIT = [["doa-keluar-rumah", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-naik-kenderaan", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-dipermudahkan", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-masuk-masjidil-haram", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-keluar-masjid", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["talbiah", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-rukun-yamani", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-safa-marwah", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["zikir-safa-marwah", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["sayyidul-istighfar", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-dukacita", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-solat-jenazah", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-ziarah-baqi", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-multazam", "Ayat Al-Quran — Mishary Rashid Alafasy", "EveryAyah.com", "https://everyayah.com"], ["salam-syuhada-uhud", "Ayat Al-Quran — Mishary Rashid Alafasy", "EveryAyah.com", "https://everyayah.com"], ["doa-maqam-ibrahim", "Ayat Al-Quran — Mishary Rashid Alafasy", "EveryAyah.com", "https://everyayah.com"], ["doa-melihat-kaabah", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["doa-masuk-madinah", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["doa-masuk-tanah-haram", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["salam-rasulullah", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["niat-umrah", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["doa-antara-safa-marwah", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["doa-tahallul", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"]];
+const AUDIO_CREDIT = [["doa-keluar-rumah", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-naik-kenderaan", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-dipermudahkan", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-masuk-masjidil-haram", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-keluar-masjid", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["talbiah", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-rukun-yamani", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["zikir-safa-marwah", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["sayyidul-istighfar", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-dukacita", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-solat-jenazah", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-ziarah-baqi", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-multazam", "Ayat Al-Quran — Mishary Rashid Alafasy", "EveryAyah.com", "https://everyayah.com"], ["salam-syuhada-uhud", "Ayat Al-Quran — Mishary Rashid Alafasy", "EveryAyah.com", "https://everyayah.com"], ["doa-masuk-madinah", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["salam-rasulullah", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["doa-antara-safa-marwah", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["doa-tahallul", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"]];
 const DOA_YT = {"talbiah": ["glEOGjlC3zw", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "naik-kenderaan": ["8GVZF0hXj0I", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "niat-tawaf": ["qUd0apj5dZM", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "niat-saie": ["dOaxca9JIXo", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "istilam": ["aUS26n8Vif8", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "masuk-masjid": ["XRXjjyuRvTc", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "lihat-kaabah": ["VFEcSX9erh4", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "masuk-tanah-haram": ["J4k2pVe0U7s", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "safa": ["TpEeohB8WEQ", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "lampu-hijau": ["VDWD78NBcPU", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "zamzam": ["29kbaJwjX8M", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "tahallul": ["lIkiHCd3paw", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "solat-tawaf": ["RbbByyJ3zvI", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "niat-umrah": ["t2OXz-gQoGk", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "multazam": ["GzZovAMcLjw", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "niat-solat-ihram": ["uNYrslhotn4", "Simply Umrah TV"], "niat-bersyarat": ["T619950tRlQ", "DrYahya Channel"], "wada-madinah": ["i1qsLtP2P5I", "SIAR"]};
 
 /* ============ ZIARAH & SIRAH — DATA (Bahagian 1: kawasan, kumpulan, Makkah) ============ */
@@ -2490,8 +2539,7 @@ const VIEWS = {};
 
 /* ---------- HOME ---------- */
 VIEWS.home = () => {
-  const cs=checkStats(), ss=stepStats();
-  const qb = S.quizBest==null ? '–' : S.quizBest+'%';
+  const cs=checkStats();
   let cd = `<div class="small" style="margin-top:12px;opacity:.9">${u('noDate')}</div>`;
   if(S.depart){
     const ms = new Date(S.depart+'T00:00:00') - Date.now();
@@ -2523,17 +2571,8 @@ VIEWS.home = () => {
     </div>
   </div>
 
-  <div class="h2">📊 ${u('progress')}</div>
-  <div class="card"><div class="prog">
-    ${ring(ss.done/ss.total, u('steps'), ss.done+'/'+ss.total, 'guide')}
-    ${ring(cs.total?cs.done/cs.total:0, u('checklist'), Math.round(cs.total?cs.done/cs.total*100:0)+'%', 'check')}
-    ${ring((S.quizBest||0)/100, u('quiz'), qb, 'quiz')}
-  </div></div>
-
-  <div class="h2">💡 ${u('tipDay')} <span class="sub"><button class="mini" id="nextTip">↻ ${u('another')}</button></span></div>
-  <div class="tipbox pop">${esc(T(tip.t))}</div>
-
   <div class="h2">🧭 ${u('explore')}</div>
+  ${typeof ziarahHomeTile==='function'?ziarahHomeTile():''}
   <div class="grid2 stag">
     ${ptile('guide',FOTO_STEP.s5,'🧭',u('guide'),L('Ihram hingga tahallul, langkah demi langkah','Ihram to tahallul, step by step'))}
     ${ptile('doa',FOTO_DOA.all,'📿',u('doa'),L('Arab, rumi & maksud + audio','Arabic, transliteration & meaning + audio'))}
@@ -2544,6 +2583,12 @@ VIEWS.home = () => {
     ${ptile('news',FOTO_HERO[2].f,'🆕',u('news'),L('Untuk yang lama tak pergi','For returning pilgrims'))}
     ${ptile('quiz',FOTO_HERO[4].f,'🎯',u('quiz'),L('Uji kefahaman anda','Test your understanding'))}
   </div>
+  <div class="h2">💡 ${u('tipDay')} <span class="sub"><button class="mini" id="nextTip">↻ ${u('another')}</button></span></div>
+  <div class="tipbox pop">${esc(T(tip.t))}</div>
+
+  <div class="card hcl" data-go="check"><div class="row"><b>✅ ${T(L('Senarai persiapan','Preparation checklist'))}</b><div class="spacer"></div><b class="small">${cs.done}/${cs.total}</b><span class="chev">›</span></div>
+   <div class="bar" style="margin-top:8px"><i style="width:${cs.total?cs.done/cs.total*100:0}%"></i></div>
+   <div class="small muted" style="margin-top:6px">${cs.total&&cs.done===cs.total?T(L('🎉 Semua siap! Semoga dipermudahkan.','🎉 All done! May it be made easy.')):T(L('Tekan untuk tanda dokumen, pakaian, ubat & lain-lain.','Tap to tick documents, clothing, medicine & more.'))}</div></div>
   ${footer()}`;
 };
 function ptile(go,f,ic,b,s){ return `<div class="tile ptile" data-go="${go}">${photo(f,ic,'thumb')}<div class="pt"><b>${tx(b)}</b><small>${tx(s)}</small></div></div>`; }
@@ -3126,7 +3171,7 @@ VIEWS.settings = () => {
    ${QURAN_IMAGES.map(q=>`<div class="numrow"><span>${MEDIA.img[q.file]?'✅':'⬜'}</span><span class="kbd">${q.file}</span><span class="muted">${q.ref} — ${T(q.use)}</span></div>`).join('')}
    <b style="display:block;margin-top:10px">${T(L('Audio','Audio'))}</b>
    ${aKeys.map(k=>`<div class="numrow" style="padding:6px 0"><span>${MEDIA.audio[k]?'✅':'⬜'}</span><span class="kbd">${k}.mp3</span></div>`).join('')}
-   ${typeof AUDIO_CREDIT!=='undefined'?`<details><summary>🔊 ${T(L('Sumber audio','Audio sources'))}</summary><div class="muted" style="margin:6px 0">${T(L('Sebahagian audio berlesen CC BY-NC-ND 4.0 — app ini percuma dan tidak boleh dijual.','Some audio is licensed CC BY-NC-ND 4.0 — this app is free and may not be sold.'))}</div>${[...new Map(AUDIO_CREDIT.map(c=>[c[1],c])).values()].map(c=>`<div class="numrow" style="padding:5px 0;align-items:flex-start"><span class="muted">${esc(c[1])} · ${c[2]} · <a href="${c[3]}" target="_blank" rel="noopener" style="color:var(--acc)">${c[3].replace('https://','')}</a></span></div>`).join('')}</details>`:''}
+   ${typeof AUDIO_CREDIT!=='undefined'?`<div class="small muted" style="margin:6px 0">✍️ ${T(L('Tulisan Arab','Arabic font'))}: DigitalKhatt IndoPak — Amine Anane & Tarteel Inc. · SIL Open Font License 1.1</div><details><summary>🔊 ${T(L('Sumber audio','Audio sources'))}</summary><div class="muted" style="margin:6px 0">${T(L('Sebahagian audio berlesen CC BY-NC-ND 4.0 — app ini percuma dan tidak boleh dijual.','Some audio is licensed CC BY-NC-ND 4.0 — this app is free and may not be sold.'))}</div>${[...new Map(AUDIO_CREDIT.map(c=>[c[1],c])).values()].map(c=>`<div class="numrow" style="padding:5px 0;align-items:flex-start"><span class="muted">${esc(c[1])} · ${c[2]} · <a href="${c[3]}" target="_blank" rel="noopener" style="color:var(--acc)">${c[3].replace('https://','')}</a></span></div>`).join('')}</details>`:''}
   </div>
   <div class="h2">🖼️ ${T(L('Foto','Photos'))} <span class="sub">${nF}/${fl.length}</span></div>
   <div class="card small"><p style="margin-top:0">${T(L('Letak foto JPG dalam folder','Put JPG photos in the folder'))} <span class="kbd">foto/</span> ${T(L('di sebelah fail HTML. Tanpa foto, ilustrasi warna dipaparkan.','next to the HTML file. Without them, colour illustrations are shown.'))}</p>
@@ -3394,23 +3439,236 @@ VIEWS.learn = (r) => {
   return html.slice(0,i) + learnNewTiles() + `<div class="h2">📚 ${T(L('Topik lain','More topics'))}</div>` + html.slice(i);
 };
 
-/* ============ SENARAI DI UTAMA ============ */
-function homeChecklist(){
-  const st=checkStats(); const pend=[...checkVisible(),...S.custom].filter(c=>!S.check[c.id]).slice(0,3);
-  return `<div class="h2">✅ ${T(L('Senarai persiapan','Preparation checklist'))} <span class="sub"><button class="mini" data-go="check">${T(L('Buka semua','Open all'))} ›</button></span></div>
-   <div class="card hcl"><div class="row" style="margin-bottom:6px"><div class="bar" style="flex:1"><i style="width:${st.total?st.done/st.total*100:0}%"></i></div><b class="small">${st.done}/${st.total}</b></div>
-   ${pend.length?pend.map(c=>`<div class="ci" data-chk="${c.id}"><div class="box"></div><div class="txt" style="flex:1">${esc(T(c.t))}</div></div>`).join(''):`<div class="small">🎉 ${T(L('Semua siap! Semoga dipermudahkan.','All done! May it be made easy.'))}</div>`}
-   <div class="chips" style="margin-top:8px">${CHECK_CATS.map(c=>`<button class="chip" data-go="check/${c.id}">${c.icon} ${T(c.t)}</button>`).join('')}</div></div>`;
+/* ============ JUBIN ZIARAH DI UTAMA ============ */
+function ziarahHomeTile(){
+  return `<div class="zhome" data-go="ziarah">${photo('tempat-jabal-nur.jpg','🐪','fill','')}<div class="bshade"></div><div class="btxt"><b>🐪 ${T(L('Ziarah & Sirah','Ziarah & Sirah'))}</b><small>${T(L(`${ZIARAH.length} tempat · Makkah, Taif, Hijrah, Madinah, Badar & Al-'Ula`,`${ZIARAH.length} places · Makkah, Taif, Hijrah, Madinah, Badr & Al-'Ula`))}</small></div><span class="chev">›</span></div>`;
 }
-const _homeOrig = VIEWS.home;
-VIEWS.home = (r) => {
-  let h=_homeOrig(r);
-  const k=h.indexOf('<div class="h2">💡');
-  h = h.slice(0,k) + homeChecklist() + h.slice(k);
-  const g=h.indexOf('<div class="grid2 stag">');
-  const zt = `<div class="zhome" data-go="ziarah">${photo('tempat-jabal-nur.jpg','🐪','fill','')}<div class="bshade"></div><div class="btxt"><b>🐪 ${T(L('Ziarah & Sirah','Ziarah & Sirah'))}</b><small>${T(L(`${ZIARAH.length} tempat · Makkah, Taif, Hijrah, Madinah, Badar & Al-'Ula`,`${ZIARAH.length} places · Makkah, Taif, Hijrah, Madinah, Badr & Al-'Ula`))}</small></div><span class="chev">›</span></div>`;
-  return h.slice(0,g) + zt + h.slice(g);
+
+/* ============================================================
+   PETA PERJALANAN UMRAH (mod dalam tab Panduan)
+   - Mod Belajar: teroka setiap hentian, apa yang rukun / wajib / sunat
+   - Mod Live: tanda di mana anda sekarang & apa yang sudah siap
+   - Langkau dengan pengesahan, mula semula, umrah kedua
+   Fiqh: mazhab Syafie (rukun umrah 5, wajib umrah 2).
+   ============================================================ */
+const JPHASE = {
+  pre:   {e:'🧳', t:L('Sebelum berangkat','Before departure'), c:'#3b7fd1'},
+  ihram: {e:'🤍', t:L('Ihram','Ihram'), c:'#2f9a68'},
+  haram: {e:'🕋', t:L('Di Masjidil Haram','At Masjid al-Haram'), c:'#c99a2e'},
+  end:   {e:'✂️', t:L('Tahallul & selesai','Tahallul & completion'), c:'#7a5bc4'}
 };
+const JNODES = [
+ {id:'j1', ph:'pre', e:'🏠', step:null, t:L('Persediaan di rumah','Preparing at home'),
+  where:L('Di rumah, sebelum bertolak','At home, before leaving'),
+  wajib:[L('Niat yang ikhlas kerana Allah, dan belanja daripada harta yang halal.','A sincere intention for Allah, funded by lawful wealth.'),
+         L('Bawa dokumen: pasport, visa/permit, tiket, dan aplikasi Nusuk.','Carry documents: passport, visa/permit, tickets and the Nusuk app.')],
+  sunat:[L('Belajar manasik umrah dan hafal doa-doa ringkas.','Learn the umrah rites and memorise short duas.'),
+         L('Bermaafan dengan keluarga dan jiran; selesaikan hutang atau wasiat.','Seek forgiveness from family and neighbours; settle debts or make a will.'),
+         L('Solat sunat musafir 2 rakaat sebelum keluar rumah.','Pray 2 rakaat of travel before leaving home.')],
+  doa:['keluar-rumah'], go:'check', goT:L('Buka senarai persiapan','Open checklist'), skip2:true},
+ {id:'j2', ph:'pre', e:'✈️', step:null, t:L('Perjalanan ke Tanah Suci','Travelling to the Holy Land'),
+  where:L('Lapangan terbang & dalam pesawat','Airport & on the plane'),
+  wajib:[L('Jaga solat fardu dalam perjalanan — boleh jamak & qasar jika cukup syarat.','Keep the obligatory prayers while travelling — combine & shorten if conditions are met.')],
+  sunat:[L('Baca doa naik kenderaan.','Recite the travel dua.'),
+         L('Jika terus ke Makkah: bersiap ihram di rumah atau KLIA (lihat hentian seterusnya).','If going straight to Makkah: prepare ihram at home or KLIA (see the next stop).')],
+  doa:['naik-kenderaan'], go:'learn/jq', goT:L('Panduan jamak & qasar','Jama\' & qasr guide'), skip2:true},
+ {id:'j3', ph:'ihram', e:'🚿', step:'s1', t:L('Bersiap untuk ihram','Getting ready for ihram'),
+  where:L('Rumah / KLIA / hotel Madinah — sebelum miqat','Home / KLIA / Madinah hotel — before the miqat'),
+  wajib:[L('Lelaki: tanggalkan pakaian berjahit dan penutup kepala sebelum melepasi miqat.','Men: remove stitched clothing and head covering before passing the miqat.')],
+  sunat:[L('Potong kuku, kemaskan rambut dan bulu badan.','Trim nails, tidy hair and body hair.'),
+         L('Mandi sunat ihram.','Take the Sunnah bath of ihram.'),
+         L('Lelaki: sapu wangian pada badan sahaja (bukan kain ihram).','Men: apply fragrance to the body only (not the ihram cloth).'),
+         L('Pakai 2 helai kain ihram putih (lelaki).','Wear the two white ihram sheets (men).'),
+         L('Solat sunat ihram 2 rakaat.','Pray 2 rakaat Sunnah of ihram.')],
+  doa:['niat-mandi','niat-solat-ihram']},
+ {id:'j4', ph:'ihram', e:'🤍', step:'s2', t:L('Niat ihram di miqat','Intention of ihram at the miqat'),
+  where:L('Miqat: dalam pesawat (Qarnul Manazil) atau Bir Ali dari Madinah','Miqat: on the plane (Qarn al-Manazil) or Bir Ali from Madinah'),
+  rukun:[L('Niat ihram umrah — rukun pertama.','Intention of ihram for umrah — the first pillar.')],
+  wajib:[L('Berniat ihram di miqat atau sebelumnya. Melepasi miqat tanpa ihram dikenakan dam.','Enter ihram at or before the miqat. Passing it without ihram incurs dam.'),
+         L('Mulai sekarang tinggalkan semua larangan ihram.','From now on avoid all ihram prohibitions.')],
+  sunat:[L('Mulakan talbiah sejurus selepas niat dan banyakkan membacanya.','Begin the talbiyah right after the intention and recite it often.'),
+         L('Niat bersyarat (isytirat) jika bimbang ada halangan, contohnya sakit atau haid.','A conditional intention (ishtirat) if you fear an obstacle, e.g. illness or menses.')],
+  doa:['niat-umrah','niat-bersyarat','talbiah'], second:L('Umrah kedua dari Makkah: keluar ke miqat terdekat di luar Tanah Haram, contohnya Tan\'im atau Ji\'ranah, kemudian berniat di sana.','Second umrah from Makkah: go out to a miqat outside the Haram, e.g. Tan\'im or Ji\'ranah, and make the intention there.')},
+ {id:'j5', ph:'ihram', e:'🚌', step:'s3', t:L('Perjalanan ke Makkah','Travelling to Makkah'),
+  where:L('Dalam bas / kenderaan menuju Makkah','On the bus to Makkah'),
+  wajib:[L('Jaga larangan ihram: tidak memakai wangian, tidak memotong rambut atau kuku, tidak bertengkar.','Observe the ihram rules: no perfume, no cutting hair or nails, no quarrelling.')],
+  sunat:[L('Banyakkan talbiah sepanjang perjalanan.','Recite the talbiyah often on the way.'),
+         L('Baca doa ketika memasuki Tanah Haram Makkah.','Recite the dua on entering the Haram of Makkah.'),
+         L('Rehat dan letak beg di hotel dahulu jika perlu.','Rest and drop bags at the hotel first if needed.')],
+  doa:['talbiah','masuk-tanah-haram']},
+ {id:'j6', ph:'haram', e:'🚪', step:'s4', t:L('Masuk Masjidil Haram','Entering Masjid al-Haram'),
+  where:L('Pintu Masjidil Haram','The gates of Masjid al-Haram'),
+  wajib:[L('Dalam keadaan suci (berwuduk) sebelum tawaf.','Be in a state of purity (wudu) before tawaf.')],
+  sunat:[L('Masuk dengan kaki kanan dan baca doa masuk masjid.','Enter with the right foot and recite the mosque entry dua.'),
+         L('Berdoa ketika pertama kali melihat Kaabah.','Make dua on first seeing the Kaabah.'),
+         L('Ingat nombor pintu dan tempat berkumpul dengan rombongan.','Remember the gate number and your group\'s meeting point.')],
+  doa:['masuk-masjid','lihat-kaabah']},
+ {id:'j7', ph:'haram', e:'🕋', step:'s5', t:L('Tawaf 7 pusingan','Tawaf, 7 rounds'),
+  where:L('Mataf — sekeliling Kaabah','The mataf — around the Kaabah'),
+  rukun:[L('Tawaf umrah 7 pusingan lengkap.','Tawaf of umrah, 7 complete rounds.')],
+  wajib:[L('Syarat sah: suci daripada hadas dan najis, serta menutup aurat.','Conditions: free of ritual impurity and filth, with awrah covered.'),
+         L('Mula dan tamat di garisan Hajar Aswad; Kaabah di sebelah kiri.','Start and end at the Black Stone line; Kaabah on your left.'),
+         L('Di dalam masjid dan di luar Hijr Ismail.','Inside the mosque and outside the Hijr Ismail.')],
+  sunat:[L('Lelaki: idtiba\' (bahu kanan terbuka) sepanjang tawaf.','Men: idtiba\' (right shoulder bare) throughout tawaf.'),
+         L('Lelaki: ramal (jalan cepat) pada 3 pusingan pertama jika mudah.','Men: ramal (brisk walk) in the first 3 rounds if easy.'),
+         L('Istilam di Hajar Aswad setiap pusingan.','Istilam at the Black Stone each round.'),
+         L('Baca "Rabbana atina" antara Rukun Yamani dan Hajar Aswad.','Recite "Rabbana atina" between the Yemeni Corner and the Black Stone.'),
+         L('Berhenti talbiah apabila mula tawaf.','Stop the talbiyah when tawaf begins.')],
+  doa:['niat-tawaf','istilam','rukun-yamani'], tool:'mod/tawaf', toolT:L('Buka kaunter tawaf','Open tawaf counter')},
+ {id:'j8', ph:'haram', e:'🤲', step:'s6', t:L('Selepas tawaf','After tawaf'),
+  where:L('Belakang Maqam Ibrahim, Multazam & tempat air zamzam','Behind Maqam Ibrahim, the Multazam & zamzam points'),
+  sunat:[L('Solat sunat tawaf 2 rakaat, di belakang Maqam Ibrahim jika mudah.','Pray 2 rakaat after tawaf, behind Maqam Ibrahim if easy.'),
+         L('Berdoa di Multazam jika tidak sesak.','Make dua at the Multazam if not crowded.'),
+         L('Minum air zamzam sambil berdoa.','Drink zamzam while making dua.'),
+         L('Lelaki: tutup semula bahu kanan.','Men: cover the right shoulder again.')],
+  doa:['solat-tawaf','multazam','zamzam']},
+ {id:'j9', ph:'haram', e:'⛰️', step:'s7', t:L('Saie 7 kali','Sa\'i, 7 laps'),
+  where:L('Mas\'a — antara Bukit Safa dan Marwah','The Mas\'a — between Safa and Marwah'),
+  rukun:[L('Saie 7 kali antara Safa dan Marwah.','Sa\'i, 7 laps between Safa and Marwah.')],
+  wajib:[L('Syarat sah: dibuat selepas tawaf yang sah.','Condition: done after a valid tawaf.'),
+         L('Mula di Safa dan tamat di Marwah (Safa→Marwah dikira 1).','Start at Safa and end at Marwah (Safa→Marwah counts as 1).'),
+         L('Cukup 7 kali, di dalam kawasan mas\'a.','Complete all 7, within the mas\'a.')],
+  sunat:[L('Dalam keadaan suci (bukan syarat).','Be in a state of purity (not a condition).'),
+         L('Naik Safa, menghadap Kaabah dan baca ayat serta zikir.','Climb Safa, face the Kaabah and recite the verse and dhikr.'),
+         L('Lelaki: lari-lari anak di antara lampu hijau.','Men: jog between the green lights.')],
+  doa:['niat-saie','safa','zikir-safa','lampu-hijau'], tool:'mod/saie', toolT:L('Buka kaunter saie','Open sa\'i counter')},
+ {id:'j10', ph:'end', e:'✂️', step:'s8', t:L('Tahallul','Tahallul'),
+  where:L('Di Marwah atau kedai gunting berhampiran','At Marwah or a nearby barber'),
+  rukun:[L('Bergunting atau bercukur — sekurang-kurangnya 3 helai rambut.','Cut or shave — at least 3 hairs.')],
+  sunat:[L('Lelaki: bercukur kepala (lebih afdal) atau bergunting.','Men: shave the head (better) or trim.'),
+         L('Wanita: potong hujung rambut kira-kira seruas jari.','Women: cut about a fingertip\'s length from the ends.'),
+         L('Mulakan dari sebelah kanan dan menghadap kiblat.','Start from the right side, facing the qiblah.')],
+  doa:['tahallul']},
+ {id:'j11', ph:'end', e:'🌟', step:'s9', t:L('Tertib — umrah selesai','In order — umrah complete'),
+  where:L('Alhamdulillah!','Alhamdulillah!'),
+  rukun:[L('Tertib: semua rukun dibuat mengikut urutan — ihram, tawaf, saie, tahallul.','In order: all pillars done in sequence — ihram, tawaf, sa\'i, tahallul.')],
+  sunat:[L('Bersyukur dan berdoa; semua larangan ihram kini terangkat.','Give thanks and make dua; all ihram prohibitions are now lifted.'),
+         L('Tawaf wada\' sebelum meninggalkan Makkah.','Farewell tawaf before leaving Makkah.')],
+  doa:['multazam'], go:'guide/repeat', goT:L('Umrah kedua & tawaf wada\'','Repeat umrah & farewell tawaf')}
+];
+
+function jr(){ if(!S.jr) S.jr={run:1,cur:'j1',done:{},start:null,hist:[]}; return S.jr; }
+const jIdx = id => JNODES.findIndex(n=>n.id===id);
+const jTime = ts => ts ? new Date(ts).toLocaleString(S.lang==='en'?'en-GB':'ms-MY',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}) : '';
+function jMarkDone(id, on=true){
+  const R=jr(); if(on){ R.done[id]=Date.now(); if(!R.start) R.start=Date.now(); } else delete R.done[id];
+  const n=JNODES[jIdx(id)]; if(n.step){ S.done[n.step]=on; }
+  if(on){ const nx=JNODES.slice(jIdx(id)+1).find(x=>!R.done[x.id]); if(nx && jIdx(R.cur)<=jIdx(id)) R.cur=nx.id; }
+  save();
+  if(on && JNODES.every(x=>R.done[x.id])){ setTimeout(()=>{ confetti(); vib([80,60,80,60,200]); toast('🌟 '+T(L('Umrah selesai! Alhamdulillah','Umrah complete! Alhamdulillah'))); },150); }
+}
+function jSetHere(id){
+  const R=jr(); const i=jIdx(id);
+  const before=JNODES.slice(0,i).filter(x=>!R.done[x.id]);
+  if(S.jMode==='live' && before.length){
+    openSheet(`<div class="h2" style="margin-top:0">📍 ${T(L('Anda di','You are at'))}: ${esc(T(JNODES[i].t))}</div>
+      <p>${T(L(`Ada ${before.length} langkah sebelum ini yang belum ditanda siap:`,`${before.length} earlier step(s) are not marked done:`))}</p>
+      <ul class="jlist">${before.map(x=>`<li>${x.e} ${esc(T(x.t))}</li>`).join('')}</ul>
+      <p class="small muted">${T(L('Tandakan semuanya sebagai siap?','Mark them all as done?'))}</p>
+      <div class="row" style="gap:8px"><button class="btn" id="jYes">✓ ${T(L('Ya, tandakan siap','Yes, mark done'))}</button><button class="btn ghost" id="jNo">${T(L('Tidak','No'))}</button></div>`);
+    $('#jYes').onclick=()=>{ before.forEach(x=>jMarkDone(x.id,true)); R.cur=id; save(); closeSheet(); render(); jOpen(id); };
+    $('#jNo').onclick=()=>{ R.cur=id; save(); closeSheet(); render(); jOpen(id); };
+    return;
+  }
+  R.cur=id; if(S.jMode==='live' && !R.start) R.start=Date.now(); save(); render(); toast('📍 '+T(JNODES[i].t));
+}
+function jOpen(id){
+  const R=jr(), i=jIdx(id), n=JNODES[i], done=R.done[id], live=S.jMode==='live', isCur=R.cur===id;
+  const sec=(cls,lbl,arr)=>arr&&arr.length?`<div class="jsec ${cls}"><span class="tag ${cls}">${lbl}</span><ul>${arr.map(x=>`<li>${esc(T(x))}</li>`).join('')}</ul></div>`:'';
+  openSheet(`<div class="jhead" style="--pc:${JPHASE[n.ph].c}"><span class="jbig">${n.e}</span><div><small>${T(L('Hentian','Stop'))} ${i+1}/${JNODES.length} · ${T(JPHASE[n.ph].t)}</small><div class="h2" style="margin:2px 0 0">${esc(T(n.t))}</div><div class="small muted">📍 ${esc(T(n.where))}</div></div></div>
+    ${done?`<div class="jdone">✅ ${T(L('Siap','Done'))} · ${jTime(done)}</div>`:''}
+    ${jr().run>1&&n.second?`<div class="tipbox small">🔁 ${esc(T(n.second))}</div>`:''}
+    ${sec('rukun',T(L('Rukun — mesti','Pillar — must')),n.rukun)}
+    ${sec('wajib',T(L('Wajib / syarat sah','Obligatory / conditions')),n.wajib)}
+    ${sec('sunat',T(L('Sunat — digalakkan','Sunnah — encouraged')),n.sunat)}
+    ${n.doa?.length?`<div class="small muted" style="margin:10px 0 4px">📿 ${u('doaRel')}</div>${n.doa.map(doaChip).join('')}`:''}
+    <div class="jbtns">
+      ${!isCur?`<button class="btn" id="jHere">📍 ${T(L('Saya di sini sekarang','I am here now'))}</button>`:`<div class="jhere">📍 ${T(L('Anda di sini','You are here'))}</div>`}
+      ${live?`<button class="btn ${done?'ghost':''}" id="jDone">${done?T(L('↺ Batal tanda siap','↺ Unmark')):T(L('✓ Tandakan siap','✓ Mark done'))}</button>`:''}
+      ${n.tool?`<button class="btn ghost" data-go="${n.tool}" id="jTool">${T(n.toolT)}</button>`:''}
+      ${n.step?`<button class="btn ghost" data-go="guide/${n.step}" id="jFull">📖 ${T(L('Panduan penuh','Full guide'))}</button>`:''}
+      ${n.go?`<button class="btn ghost" data-go="${n.go}" id="jGo">${T(n.goT)}</button>`:''}
+    </div>`);
+  const h=$('#jHere'); if(h) h.onclick=()=>{ closeSheet(); jSetHere(id); };
+  const d=$('#jDone'); if(d) d.onclick=()=>{ const on=!jr().done[id]; jMarkDone(id,on); if(on) vib(40); closeSheet(); render(); if(on){ const R=jr(); const nx=JNODES[jIdx(R.cur)]; if(nx && nx.id!==id && !R.done[nx.id]) toast('➡️ '+T(L('Seterusnya','Next'))+': '+T(nx.t)); } };
+  ['jTool','jFull','jGo'].forEach(k=>{ const b=$('#'+k); if(b) b.addEventListener('click',()=>closeSheet()); });
+}
+function jResetSheet(){
+  const R=jr(); const nd=JNODES.filter(x=>R.done[x.id]).length;
+  openSheet(`<div class="h2" style="margin-top:0">🔁 ${T(L('Mula semula','Start again'))}</div>
+   <div class="jbtns">
+    <button class="btn" id="jAgain">➕ ${T(L(`Mula umrah ke-${R.run+1}`,`Start umrah #${R.run+1}`))}</button>
+    <div class="small muted">${T(L('Rekod umrah ini disimpan dalam sejarah. Persediaan rumah & penerbangan ditanda siap secara automatik.','This umrah is saved to history. Home prep & flight are marked done automatically.'))}</div>
+    <button class="btn ghost" id="jReset">↺ ${T(L('Kosongkan umrah ini','Clear this umrah'))}</button>
+    <div class="small muted">${T(L(`Padam ${nd} tanda siap untuk umrah ke-${R.run}. Tidak boleh dibatalkan.`,`Erase ${nd} done marks for umrah #${R.run}. Cannot be undone.`))}</div>
+   </div>`);
+  $('#jAgain').onclick=()=>{ R.hist.push({run:R.run,start:R.start,end:Math.max(0,...Object.values(R.done)),n:nd}); R.run++; R.done={}; R.start=Date.now();
+    JNODES.filter(x=>x.skip2).forEach(x=>R.done[x.id]=Date.now()); R.cur=JNODES.find(x=>!R.done[x.id]).id; save(); closeSheet(); render(); toast('➕ '+T(L(`Umrah ke-${R.run} dimulakan`,`Umrah #${R.run} started`))); };
+  $('#jReset').onclick=()=>{ R.done={}; R.start=null; R.cur='j1'; save(); closeSheet(); render(); toast('↺ '+T(L('Dikosongkan','Cleared'))); };
+}
+
+function guideModeSwitch(){
+  const m=S.guideMode||'map';
+  return `<div class="seg gseg"><button class="${m==='map'?'on':''}" data-gmode="map">🗺️ ${T(L('Peta perjalanan','Journey map'))}</button><button class="${m==='list'?'on':''}" data-gmode="list">📋 ${T(L('Senarai langkah','Step list'))}</button></div>`;
+}
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-gmode]'); if(b){ S.guideMode=b.dataset.gmode; save(); render(); } });
+
+function journeyView(){
+  const R=jr(), live=S.jMode==='live';
+  const nd=JNODES.filter(x=>R.done[x.id]).length, ci=jIdx(R.cur);
+  after(()=>{
+    $$('.jn').forEach(el=>el.onclick=()=>jOpen(el.dataset.j));
+    $$('[data-jmode]').forEach(b=>b.onclick=()=>{ S.jMode=b.dataset.jmode; save(); render(); });
+    const rs=$('#jRs'); if(rs) rs.onclick=jResetSheet;
+    const nx=$('#jNext'); if(nx) nx.onclick=()=>jOpen(R.cur);
+    jDrawRoad();
+    if(S._jScroll!==false){ const c=$('.jn.cur'); if(c && live) setTimeout(()=>c.scrollIntoView({block:'center',behavior:'smooth'}),150); }
+  });
+  let lastPh='';
+  const rows=JNODES.map((n,i)=>{
+    const ph = n.ph!==lastPh ? (lastPh=n.ph, `<div class="jph" style="--pc:${JPHASE[n.ph].c}"><span>${JPHASE[n.ph].e} ${T(JPHASE[n.ph].t)}</span></div>`) : '';
+    const st = R.done[n.id]?'done':(R.cur===n.id?'cur':(i<ci?'skip':''));
+    const kinds=[n.rukun?.length?'<i class="k rukun">R</i>':'', n.wajib?.length?'<i class="k wajib">W</i>':'', n.sunat?.length?'<i class="k sunat">S</i>':''].join('');
+    return ph+`<div class="jrow ${i%2?'r':'l'}"><div class="jn ${st}" data-j="${n.id}" style="--pc:${JPHASE[n.ph].c}">
+      <div class="jdot">${R.done[n.id]?'✓':n.e}${R.cur===n.id?'<span class="jpin">📍</span>':''}</div>
+      <div class="jlab"><small>${i+1}</small><b>${esc(T(n.t))}</b><span class="jk">${kinds}</span>${R.done[n.id]&&live?`<em>${jTime(R.done[n.id])}</em>`:''}</div></div></div>`;
+  }).join('');
+  const cur=JNODES[ci];
+  return `${guideModeSwitch()}
+  <div class="jtop">
+    <div class="seg jseg"><button class="${!live?'on':''}" data-jmode="learn">📖 ${T(L('Belajar','Learn'))}</button><button class="${live?'on live':''}" data-jmode="live">🔴 ${T(L('Live','Live'))}</button></div>
+    ${live?`<div class="jstat"><b>${T(L(`Umrah ke-${R.run}`,`Umrah #${R.run}`))}</b> · ${nd}/${JNODES.length} ${T(L('siap','done'))}${R.start?` · ${T(L('mula','started'))} ${jTime(R.start)}`:''}<div class="bar" style="margin-top:6px"><i style="width:${nd/JNODES.length*100}%"></i></div></div>`
+      :`<div class="small muted">${T(L('Tekan mana-mana hentian untuk lihat apa yang rukun, wajib dan sunat. Tukar ke mod Live semasa mengerjakan umrah.','Tap any stop to see what is a pillar, obligatory or sunnah. Switch to Live while performing umrah.'))}</div>`}
+  </div>
+  <div class="jnow" id="jNext" style="--pc:${JPHASE[cur.ph].c}"><span class="jbig">${cur.e}</span><div style="flex:1"><small>📍 ${live?T(L('Anda di sini','You are here')):T(L('Hentian dipilih','Selected stop'))}</small><b>${esc(T(cur.t))}</b><div class="small">${(cur.rukun||[]).length?`<i class="k rukun">R</i>`:''}${(cur.wajib||[]).length?`<i class="k wajib">W</i>`:''}${(cur.sunat||[]).length?`<i class="k sunat">S</i>`:''} ${T(L('Lihat apa perlu dibuat','See what to do'))} ›</div></div></div>
+  <div class="jlegend small"><span><i class="k rukun">R</i> ${T(L('Rukun','Pillar'))}</span><span><i class="k wajib">W</i> ${T(L('Wajib','Obligatory'))}</span><span><i class="k sunat">S</i> ${T(L('Sunat','Sunnah'))}</span></div>
+  <div class="jmap" id="jmap"><svg class="jroad" id="jroad"></svg>${rows}
+    <div class="jfinish ${nd===JNODES.length?'on':''}">🏁 ${nd===JNODES.length?T(L('Umrah selesai — Alhamdulillah!','Umrah complete — Alhamdulillah!')):T(L('Tamat tahallul','End of tahallul'))}</div></div>
+  ${live?`<div class="row" style="margin-top:12px"><button class="btn ghost" id="jRs">🔁 ${T(L('Mula semula / umrah kedua','Restart / second umrah'))}</button></div>`:''}
+  ${R.hist.length?`<div class="h2">🗂️ ${T(L('Sejarah umrah','Umrah history'))}</div><div class="card list">${R.hist.map(h=>`<div class="li"><span class="ic">🕋</span><div><b>${T(L(`Umrah ke-${h.run}`,`Umrah #${h.run}`))}</b><span class="muted">${jTime(h.start)}${h.end?' → '+jTime(h.end):''} · ${h.n}/${JNODES.length}</span></div></div>`).join('')}</div>`:''}
+  <div class="warnbox small">${T(L('Mengikut mazhab Syafie: rukun umrah 5 (niat ihram, tawaf, saie, bergunting, tertib) dan wajib umrah 2 (ihram dari miqat, meninggalkan larangan ihram). Untuk hukum terperinci, rujuk ustaz atau mutawwif.','Shafi\'i school: 5 pillars (ihram, tawaf, sa\'i, hair-cutting, order) and 2 obligations (ihram from the miqat, avoiding ihram prohibitions). For detailed rulings, ask an ustaz or mutawwif.'))}</div>`;
+}
+function jDrawRoad(){
+  const map=$('#jmap'), svg=$('#jroad'); if(!map||!svg) return;
+  const mb=map.getBoundingClientRect(); const pts=$$('.jn .jdot').map(d=>{ const r=d.getBoundingClientRect(); return [r.left-mb.left+r.width/2, r.top-mb.top+r.height/2]; });
+  const fin=$('.jfinish'); if(fin){ const r=fin.getBoundingClientRect(); pts.push([r.left-mb.left+r.width/2, r.top-mb.top+8]); }
+  if(pts.length<2) return;
+  svg.setAttribute('viewBox',`0 0 ${mb.width} ${map.scrollHeight}`); svg.style.height=map.scrollHeight+'px';
+  let d=`M${pts[0][0]} ${pts[0][1]}`; for(let i=1;i<pts.length;i++){ const [x0,y0]=pts[i-1],[x1,y1]=pts[i], my=(y0+y1)/2; d+=` C${x0} ${my} ${x1} ${my} ${x1} ${y1}`; }
+  const R=jr(); const lastDone=Math.max(-1,...JNODES.map((n,i)=>R.done[n.id]?i:-1)); const ci=jIdx(R.cur); const upto=Math.max(lastDone,ci);
+  let dp=''; if(upto>0){ dp=`M${pts[0][0]} ${pts[0][1]}`; for(let i=1;i<=upto;i++){ const [x0,y0]=pts[i-1],[x1,y1]=pts[i], my=(y0+y1)/2; dp+=` C${x0} ${my} ${x1} ${my} ${x1} ${y1}`; } }
+  svg.innerHTML=`<path d="${d}" class="rd0"/><path d="${d}" class="rd1"/>${dp?`<path d="${dp}" class="rd2"/>`:''}`;
+}
+window.addEventListener('resize',()=>{ if(route().v==='guide' && !route().a) jDrawRoad(); });
+
+(function(){
+  const _guide=VIEWS.guide;
+  VIEWS.guide=(r)=>{
+    if(r.a) return _guide(r);
+    if((S.guideMode||'map')==='map') return journeyView();
+    return guideModeSwitch()+_guide(r);
+  };
+})();
 
 /* ============================================================
    PWA: service worker, muat turun offline (dengan bar kemajuan),
@@ -3425,6 +3683,10 @@ const PWA = {
 };
 const PL = (bm,en) => S.lang==='en' ? en : bm;
 function fmtMB(b){ return (b/1048576).toFixed(b>10485760?0:1)+' MB'; }
+
+/* Muat turun automatik hanya bila app DIPASANG (dibuka dari skrin utama),
+   atau pengguna pernah mula muat turun sendiri. */
+function pwaAutoOK(){ return isStandalone() || localStorage.getItem('temanUmrah.dlOptIn')==='1'; }
 
 /* ---- bar status (atas skrin) ---- */
 function pwaBar(html, pct, cls=''){
@@ -3488,7 +3750,7 @@ async function pwaDownload(force=false){
   else { pwaBar(`✅ <b>${PL('Siap! App boleh digunakan tanpa internet.','Done! The app now works offline.')}</b>`,100,'ok'); setTimeout(()=>pwaBar(null),4000); if(typeof probeMedia==='function'){ probeMedia(); } }
   if(route().v==='settings') render();
 }
-window.addEventListener('online',()=>{ pwaStatus().then(s=>{ if(s && s.need.length) pwaDownload(); }); });
+window.addEventListener('online',()=>{ if(!pwaAutoOK()) return; pwaStatus().then(s=>{ if(s && s.need.length) pwaDownload(); }); });
 
 /* ---- kemas kini versi ---- */
 function pwaShowUpdate(){
@@ -3512,7 +3774,7 @@ async function pwaCheckUpdate(manual){
       if(v.build && v.build!==PWA.build){ pwaShowUpdate(); return; } }catch(e){}
     toast('✓ '+PL('Anda sudah guna versi terkini','You have the latest version'));
   }
-  const st=await pwaStatus(); if(st && st.need.length) pwaDownload();
+  if(pwaAutoOK()){ const st=await pwaStatus(); if(st && st.need.length) pwaDownload(); }
 }
 async function pwaHardRefresh(){
   // paksa: buang cache teras & daftar semula, kekalkan data pengguna & foto/audio
@@ -3526,7 +3788,7 @@ async function pwaHardRefresh(){
 const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
 const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone===true;
 window.addEventListener('beforeinstallprompt',e=>{ e.preventDefault(); PWA.deferredInstall=e; if(['home','settings'].includes(route().v)) render(); });
-window.addEventListener('appinstalled',()=>{ PWA.deferredInstall=null; toast('✅ '+PL('App dipasang','App installed')); render(); });
+window.addEventListener('appinstalled',()=>{ PWA.deferredInstall=null; localStorage.setItem('temanUmrah.dlOptIn','1'); toast('✅ '+PL('App dipasang — foto & audio sedang disimpan','App installed — saving photos & audio')); render(); pwaDownload(); });
 function pwaInstall(){
   if(PWA.deferredInstall){ PWA.deferredInstall.prompt(); PWA.deferredInstall.userChoice.finally(()=>{ PWA.deferredInstall=null; render(); }); return; }
   openSheet(`<div class="h2" style="margin-top:0">📲 ${PL('Pasang ke skrin utama','Add to Home Screen')}</div>
@@ -3536,7 +3798,7 @@ function pwaInstall(){
 }
 function pwaInstallCard(){
   if(!PWA.on || isStandalone() || S.pwaHideInstall) return '';
-  return `<div class="card pwainst"><span class="pi">📲</span><div style="flex:1"><b>${PL('Pasang Teman Umrah di telefon','Install Teman Umrah on your phone')}</b><div class="small muted">${PL('Buka terus dari skrin utama, guna tanpa internet.','Open from your home screen, use without internet.')}</div></div>
+  return `<div class="card pwainst"><span class="pi">📲</span><div style="flex:1"><b>${PL('Pasang Teman Umrah di telefon','Install Teman Umrah on your phone')}</b><div class="small muted">${PL('Selepas dipasang, semua foto & audio (~16 MB) disimpan supaya app boleh digunakan tanpa internet.','Once installed, all photos & audio (~16 MB) are saved so the app works without internet.')}</div></div>
    <button class="btn sm" id="pwaInst">${PL('Pasang','Install')}</button><button class="mini" id="pwaInstX" aria-label="Tutup">✕</button></div>`;
 }
 
@@ -3560,7 +3822,7 @@ async function pwaRefreshPanel(){
    </div>
    <div class="small muted" style="margin-top:6px">${PL('"Paksa kemas kini" memuat semula app dari internet. Senarai, cop pasport dan tetapan anda tidak terjejas.','"Force update" reloads the app from the internet. Your checklist, stamps and settings are kept.')}</div>`;
   const on=(id,f)=>{ const b=document.getElementById(id); if(b) b.onclick=f; };
-  on('pwaChk',()=>pwaCheckUpdate(true)); on('pwaUpd2',pwaApplyUpdate); on('pwaDl',()=>pwaDownload(ok)); on('pwaHard',pwaHardRefresh); on('pwaInst2',pwaInstall);
+  on('pwaChk',()=>pwaCheckUpdate(true)); on('pwaUpd2',pwaApplyUpdate); on('pwaDl',()=>{ localStorage.setItem('temanUmrah.dlOptIn','1'); pwaDownload(ok); }); on('pwaHard',pwaHardRefresh); on('pwaInst2',pwaInstall);
 }
 
 /* ---- sambung ke paparan sedia ada ---- */
@@ -3584,8 +3846,8 @@ if(PWA.on){
       PWA.reg.addEventListener('updatefound',()=>{ const nw=PWA.reg.installing; nw && nw.addEventListener('statechange',()=>{ if(nw.state==='installed' && navigator.serviceWorker.controller) pwaShowUpdate(); }); });
       let reloaded=false;
       navigator.serviceWorker.addEventListener('controllerchange',()=>{ if(reloaded) return; reloaded=true; location.reload(); });
-      // muat turun automatik pada kali pertama / bila ada fail baru
-      const st=await pwaStatus(); if(st && st.need.length) pwaDownload();
+      // muat turun automatik hanya bila app dibuka sebagai app yang dipasang
+      if(pwaAutoOK()){ const st=await pwaStatus(); if(st && st.need.length) pwaDownload(); }
       // semak versi baru setiap kali app dibuka semula
       document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') pwaCheckUpdate(false); });
     }catch(e){ console.warn('SW', e); }

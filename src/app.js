@@ -153,8 +153,7 @@ const VIEWS = {};
 
 /* ---------- HOME ---------- */
 VIEWS.home = () => {
-  const cs=checkStats(), ss=stepStats();
-  const qb = S.quizBest==null ? '–' : S.quizBest+'%';
+  const cs=checkStats();
   let cd = `<div class="small" style="margin-top:12px;opacity:.9">${u('noDate')}</div>`;
   if(S.depart){
     const ms = new Date(S.depart+'T00:00:00') - Date.now();
@@ -186,17 +185,8 @@ VIEWS.home = () => {
     </div>
   </div>
 
-  <div class="h2">📊 ${u('progress')}</div>
-  <div class="card"><div class="prog">
-    ${ring(ss.done/ss.total, u('steps'), ss.done+'/'+ss.total, 'guide')}
-    ${ring(cs.total?cs.done/cs.total:0, u('checklist'), Math.round(cs.total?cs.done/cs.total*100:0)+'%', 'check')}
-    ${ring((S.quizBest||0)/100, u('quiz'), qb, 'quiz')}
-  </div></div>
-
-  <div class="h2">💡 ${u('tipDay')} <span class="sub"><button class="mini" id="nextTip">↻ ${u('another')}</button></span></div>
-  <div class="tipbox pop">${esc(T(tip.t))}</div>
-
   <div class="h2">🧭 ${u('explore')}</div>
+  ${typeof ziarahHomeTile==='function'?ziarahHomeTile():''}
   <div class="grid2 stag">
     ${ptile('guide',FOTO_STEP.s5,'🧭',u('guide'),L('Ihram hingga tahallul, langkah demi langkah','Ihram to tahallul, step by step'))}
     ${ptile('doa',FOTO_DOA.all,'📿',u('doa'),L('Arab, rumi & maksud + audio','Arabic, transliteration & meaning + audio'))}
@@ -207,6 +197,12 @@ VIEWS.home = () => {
     ${ptile('news',FOTO_HERO[2].f,'🆕',u('news'),L('Untuk yang lama tak pergi','For returning pilgrims'))}
     ${ptile('quiz',FOTO_HERO[4].f,'🎯',u('quiz'),L('Uji kefahaman anda','Test your understanding'))}
   </div>
+  <div class="h2">💡 ${u('tipDay')} <span class="sub"><button class="mini" id="nextTip">↻ ${u('another')}</button></span></div>
+  <div class="tipbox pop">${esc(T(tip.t))}</div>
+
+  <div class="card hcl" data-go="check"><div class="row"><b>✅ ${T(L('Senarai persiapan','Preparation checklist'))}</b><div class="spacer"></div><b class="small">${cs.done}/${cs.total}</b><span class="chev">›</span></div>
+   <div class="bar" style="margin-top:8px"><i style="width:${cs.total?cs.done/cs.total*100:0}%"></i></div>
+   <div class="small muted" style="margin-top:6px">${cs.total&&cs.done===cs.total?T(L('🎉 Semua siap! Semoga dipermudahkan.','🎉 All done! May it be made easy.')):T(L('Tekan untuk tanda dokumen, pakaian, ubat & lain-lain.','Tap to tick documents, clothing, medicine & more.'))}</div></div>
   ${footer()}`;
 };
 function ptile(go,f,ic,b,s){ return `<div class="tile ptile" data-go="${go}">${photo(f,ic,'thumb')}<div class="pt"><b>${tx(b)}</b><small>${tx(s)}</small></div></div>`; }
@@ -789,7 +785,7 @@ VIEWS.settings = () => {
    ${QURAN_IMAGES.map(q=>`<div class="numrow"><span>${MEDIA.img[q.file]?'✅':'⬜'}</span><span class="kbd">${q.file}</span><span class="muted">${q.ref} — ${T(q.use)}</span></div>`).join('')}
    <b style="display:block;margin-top:10px">${T(L('Audio','Audio'))}</b>
    ${aKeys.map(k=>`<div class="numrow" style="padding:6px 0"><span>${MEDIA.audio[k]?'✅':'⬜'}</span><span class="kbd">${k}.mp3</span></div>`).join('')}
-   ${typeof AUDIO_CREDIT!=='undefined'?`<details><summary>🔊 ${T(L('Sumber audio','Audio sources'))}</summary><div class="muted" style="margin:6px 0">${T(L('Sebahagian audio berlesen CC BY-NC-ND 4.0 — app ini percuma dan tidak boleh dijual.','Some audio is licensed CC BY-NC-ND 4.0 — this app is free and may not be sold.'))}</div>${[...new Map(AUDIO_CREDIT.map(c=>[c[1],c])).values()].map(c=>`<div class="numrow" style="padding:5px 0;align-items:flex-start"><span class="muted">${esc(c[1])} · ${c[2]} · <a href="${c[3]}" target="_blank" rel="noopener" style="color:var(--acc)">${c[3].replace('https://','')}</a></span></div>`).join('')}</details>`:''}
+   ${typeof AUDIO_CREDIT!=='undefined'?`<div class="small muted" style="margin:6px 0">✍️ ${T(L('Tulisan Arab','Arabic font'))}: DigitalKhatt IndoPak — Amine Anane & Tarteel Inc. · SIL Open Font License 1.1</div><details><summary>🔊 ${T(L('Sumber audio','Audio sources'))}</summary><div class="muted" style="margin:6px 0">${T(L('Sebahagian audio berlesen CC BY-NC-ND 4.0 — app ini percuma dan tidak boleh dijual.','Some audio is licensed CC BY-NC-ND 4.0 — this app is free and may not be sold.'))}</div>${[...new Map(AUDIO_CREDIT.map(c=>[c[1],c])).values()].map(c=>`<div class="numrow" style="padding:5px 0;align-items:flex-start"><span class="muted">${esc(c[1])} · ${c[2]} · <a href="${c[3]}" target="_blank" rel="noopener" style="color:var(--acc)">${c[3].replace('https://','')}</a></span></div>`).join('')}</details>`:''}
   </div>
   <div class="h2">🖼️ ${T(L('Foto','Photos'))} <span class="sub">${nF}/${fl.length}</span></div>
   <div class="card small"><p style="margin-top:0">${T(L('Letak foto JPG dalam folder','Put JPG photos in the folder'))} <span class="kbd">foto/</span> ${T(L('di sebelah fail HTML. Tanpa foto, ilustrasi warna dipaparkan.','next to the HTML file. Without them, colour illustrations are shown.'))}</p>

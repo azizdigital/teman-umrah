@@ -1,7 +1,7 @@
 /* Teman Umrah service worker — dijana oleh build_pwa.py */
-const BUILD='2.1.f945c6';
+const BUILD='2.1.74ae6a';
 const CORE_CACHE='tu-core-'+BUILD, MEDIA_CACHE='tu-media';
-const CORE=["./", "index.html", "manifest.webmanifest", "assets.json", "version.json", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"];
+const CORE=["./", "index.html", "fonts/DigitalKhattIndoPak.woff2", "manifest.webmanifest", "assets.json", "version.json", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"];
 self.addEventListener('install',e=>{ e.waitUntil(caches.open(CORE_CACHE).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'}))))); });
 self.addEventListener('activate',e=>{ e.waitUntil((async()=>{ for(const k of await caches.keys()) if(k.startsWith('tu-core-') && k!==CORE_CACHE) await caches.delete(k); await self.clients.claim(); })()); });
 self.addEventListener('message',e=>{ if(e.data==='SKIP_WAITING') self.skipWaiting(); });

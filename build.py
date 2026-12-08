@@ -3,7 +3,7 @@
 import base64, json, os, sys
 R=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(R,'src')
 rd=lambda f: open(os.path.join(S,f),encoding='utf-8').read()
-js='\n'.join(rd(f) for f in ['prelude.js','data_doa.js','data_steps.js','data_check.js','data_tips.js','data_quiz.js','data_foto.js','data_kredit.js','data_ziarah1.js','data_ziarah2.js','data_ziarah3.js','data_belajar.js','app.js','app_ziarah.js','pwa.js'])
+js='\n'.join(rd(f) for f in ['prelude.js','data_doa.js','data_steps.js','data_check.js','data_tips.js','data_quiz.js','data_foto.js','data_kredit.js','data_ziarah1.js','data_ziarah2.js','data_ziarah3.js','data_belajar.js','app.js','app_ziarah.js','app_jalan.js','pwa.js'])
 emb={'audio':{},'img':{},'foto':{}}
 if '--embed' in sys.argv:
   for k,d,mime in [('audio','media/audio','audio/mpeg'),('img','media/img','image/png')]:
@@ -25,6 +25,9 @@ if '--embed' in sys.argv:
       if im.width>mw: im=im.resize((mw,round(im.height*mw/im.width)),Image.LANCZOS)
       b=io.BytesIO(); im.save(b,'JPEG',quality=70 if f.startswith('z-') else 75,optimize=True,progressive=True)
       emb['foto'][f.rsplit('.',1)[0]+'.jpg']='data:image/jpeg;base64,'+base64.b64encode(b.getvalue()).decode()
-html=rd('index.html').replace('/*__CSS__*/',rd('style.css')).replace('/*__EMBED__*/','window.EMBED='+json.dumps(emb)+';').replace('/*__JS__*/',js)
+css=rd('style.css')
+fpath=os.path.join(R,'media/font/DigitalKhattIndoPak.woff2')
+if os.path.exists(fpath): css=css.replace('/*__FONTFACE__*/',"@font-face{font-family:'DK IndoPak';src:url(data:font/woff2;base64,"+base64.b64encode(open(fpath,'rb').read()).decode()+") format('woff2');font-display:swap}")
+html=rd('index.html').replace('/*__CSS__*/',css).replace('/*__EMBED__*/','window.EMBED='+json.dumps(emb)+';').replace('/*__JS__*/',js)
 os.makedirs(os.path.join(R,'dist'),exist_ok=True); out=os.path.join(R,'dist','Teman_Umrah.html'); open(out,'w',encoding='utf-8').write(html)
 print(out, round(len(html.encode())/1024,1),'KB', 'embedded:',len(emb['audio']),'audio',len(emb['img']),'img',len(emb['foto']),'foto')

@@ -223,20 +223,7 @@ VIEWS.learn = (r) => {
   return html.slice(0,i) + learnNewTiles() + `<div class="h2">📚 ${T(L('Topik lain','More topics'))}</div>` + html.slice(i);
 };
 
-/* ============ SENARAI DI UTAMA ============ */
-function homeChecklist(){
-  const st=checkStats(); const pend=[...checkVisible(),...S.custom].filter(c=>!S.check[c.id]).slice(0,3);
-  return `<div class="h2">✅ ${T(L('Senarai persiapan','Preparation checklist'))} <span class="sub"><button class="mini" data-go="check">${T(L('Buka semua','Open all'))} ›</button></span></div>
-   <div class="card hcl"><div class="row" style="margin-bottom:6px"><div class="bar" style="flex:1"><i style="width:${st.total?st.done/st.total*100:0}%"></i></div><b class="small">${st.done}/${st.total}</b></div>
-   ${pend.length?pend.map(c=>`<div class="ci" data-chk="${c.id}"><div class="box"></div><div class="txt" style="flex:1">${esc(T(c.t))}</div></div>`).join(''):`<div class="small">🎉 ${T(L('Semua siap! Semoga dipermudahkan.','All done! May it be made easy.'))}</div>`}
-   <div class="chips" style="margin-top:8px">${CHECK_CATS.map(c=>`<button class="chip" data-go="check/${c.id}">${c.icon} ${T(c.t)}</button>`).join('')}</div></div>`;
+/* ============ JUBIN ZIARAH DI UTAMA ============ */
+function ziarahHomeTile(){
+  return `<div class="zhome" data-go="ziarah">${photo('tempat-jabal-nur.jpg','🐪','fill','')}<div class="bshade"></div><div class="btxt"><b>🐪 ${T(L('Ziarah & Sirah','Ziarah & Sirah'))}</b><small>${T(L(`${ZIARAH.length} tempat · Makkah, Taif, Hijrah, Madinah, Badar & Al-'Ula`,`${ZIARAH.length} places · Makkah, Taif, Hijrah, Madinah, Badr & Al-'Ula`))}</small></div><span class="chev">›</span></div>`;
 }
-const _homeOrig = VIEWS.home;
-VIEWS.home = (r) => {
-  let h=_homeOrig(r);
-  const k=h.indexOf('<div class="h2">💡');
-  h = h.slice(0,k) + homeChecklist() + h.slice(k);
-  const g=h.indexOf('<div class="grid2 stag">');
-  const zt = `<div class="zhome" data-go="ziarah">${photo('tempat-jabal-nur.jpg','🐪','fill','')}<div class="bshade"></div><div class="btxt"><b>🐪 ${T(L('Ziarah & Sirah','Ziarah & Sirah'))}</b><small>${T(L(`${ZIARAH.length} tempat · Makkah, Taif, Hijrah, Madinah, Badar & Al-'Ula`,`${ZIARAH.length} places · Makkah, Taif, Hijrah, Madinah, Badr & Al-'Ula`))}</small></div><span class="chev">›</span></div>`;
-  return h.slice(0,g) + zt + h.slice(g);
-};

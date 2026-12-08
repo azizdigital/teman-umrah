@@ -12,6 +12,10 @@ const PWA = {
 const PL = (bm,en) => S.lang==='en' ? en : bm;
 function fmtMB(b){ return (b/1048576).toFixed(b>10485760?0:1)+' MB'; }
 
+/* Muat turun automatik hanya bila app DIPASANG (dibuka dari skrin utama),
+   atau pengguna pernah mula muat turun sendiri. */
+function pwaAutoOK(){ return isStandalone() || localStorage.getItem('temanUmrah.dlOptIn')==='1'; }
+
 /* ---- bar status (atas skrin) ---- */
 function pwaBar(html, pct, cls=''){
   let b=document.getElementById('pwabar');
@@ -74,7 +78,7 @@ async function pwaDownload(force=false){
   else { pwaBar(`✅ <b>${PL('Siap! App boleh digunakan tanpa internet.','Done! The app now works offline.')}</b>`,100,'ok'); setTimeout(()=>pwaBar(null),4000); if(typeof probeMedia==='function'){ probeMedia(); } }
   if(route().v==='settings') render();
 }
-window.addEventListener('online',()=>{ pwaStatus().then(s=>{ if(s && s.need.length) pwaDownload(); }); });
+window.addEventListener('online',()=>{ if(!pwaAutoOK()) return; pwaStatus().then(s=>{ if(s && s.need.length) pwaDownload(); }); });
 
 /* ---- kemas kini versi ---- */
 function pwaShowUpdate(){
@@ -98,7 +102,7 @@ async function pwaCheckUpdate(manual){
       if(v.build && v.build!==PWA.build){ pwaShowUpdate(); return; } }catch(e){}
     toast('✓ '+PL('Anda sudah guna versi terkini','You have the latest version'));
   }
-  const st=await pwaStatus(); if(st && st.need.length) pwaDownload();
+  if(pwaAutoOK()){ const st=await pwaStatus(); if(st && st.need.length) pwaDownload(); }
 }
 async function pwaHardRefresh(){
   // paksa: buang cache teras & daftar semula, kekalkan data pengguna & foto/audio
@@ -112,7 +116,7 @@ async function pwaHardRefresh(){
 const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
 const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone===true;
 window.addEventListener('beforeinstallprompt',e=>{ e.preventDefault(); PWA.deferredInstall=e; if(['home','settings'].includes(route().v)) render(); });
-window.addEventListener('appinstalled',()=>{ PWA.deferredInstall=null; toast('✅ '+PL('App dipasang','App installed')); render(); });
+window.addEventListener('appinstalled',()=>{ PWA.deferredInstall=null; localStorage.setItem('temanUmrah.dlOptIn','1'); toast('✅ '+PL('App dipasang — foto & audio sedang disimpan','App installed — saving photos & audio')); render(); pwaDownload(); });
 function pwaInstall(){
   if(PWA.deferredInstall){ PWA.deferredInstall.prompt(); PWA.deferredInstall.userChoice.finally(()=>{ PWA.deferredInstall=null; render(); }); return; }
   openSheet(`<div class="h2" style="margin-top:0">📲 ${PL('Pasang ke skrin utama','Add to Home Screen')}</div>
@@ -122,7 +126,7 @@ function pwaInstall(){
 }
 function pwaInstallCard(){
   if(!PWA.on || isStandalone() || S.pwaHideInstall) return '';
-  return `<div class="card pwainst"><span class="pi">📲</span><div style="flex:1"><b>${PL('Pasang Teman Umrah di telefon','Install Teman Umrah on your phone')}</b><div class="small muted">${PL('Buka terus dari skrin utama, guna tanpa internet.','Open from your home screen, use without internet.')}</div></div>
+  return `<div class="card pwainst"><span class="pi">📲</span><div style="flex:1"><b>${PL('Pasang Teman Umrah di telefon','Install Teman Umrah on your phone')}</b><div class="small muted">${PL('Selepas dipasang, semua foto & audio (~16 MB) disimpan supaya app boleh digunakan tanpa internet.','Once installed, all photos & audio (~16 MB) are saved so the app works without internet.')}</div></div>
    <button class="btn sm" id="pwaInst">${PL('Pasang','Install')}</button><button class="mini" id="pwaInstX" aria-label="Tutup">✕</button></div>`;
 }
 
@@ -146,7 +150,7 @@ async function pwaRefreshPanel(){
    </div>
    <div class="small muted" style="margin-top:6px">${PL('"Paksa kemas kini" memuat semula app dari internet. Senarai, cop pasport dan tetapan anda tidak terjejas.','"Force update" reloads the app from the internet. Your checklist, stamps and settings are kept.')}</div>`;
   const on=(id,f)=>{ const b=document.getElementById(id); if(b) b.onclick=f; };
-  on('pwaChk',()=>pwaCheckUpdate(true)); on('pwaUpd2',pwaApplyUpdate); on('pwaDl',()=>pwaDownload(ok)); on('pwaHard',pwaHardRefresh); on('pwaInst2',pwaInstall);
+  on('pwaChk',()=>pwaCheckUpdate(true)); on('pwaUpd2',pwaApplyUpdate); on('pwaDl',()=>{ localStorage.setItem('temanUmrah.dlOptIn','1'); pwaDownload(ok); }); on('pwaHard',pwaHardRefresh); on('pwaInst2',pwaInstall);
 }
 
 /* ---- sambung ke paparan sedia ada ---- */
@@ -170,8 +174,8 @@ if(PWA.on){
       PWA.reg.addEventListener('updatefound',()=>{ const nw=PWA.reg.installing; nw && nw.addEventListener('statechange',()=>{ if(nw.state==='installed' && navigator.serviceWorker.controller) pwaShowUpdate(); }); });
       let reloaded=false;
       navigator.serviceWorker.addEventListener('controllerchange',()=>{ if(reloaded) return; reloaded=true; location.reload(); });
-      // muat turun automatik pada kali pertama / bila ada fail baru
-      const st=await pwaStatus(); if(st && st.need.length) pwaDownload();
+      // muat turun automatik hanya bila app dibuka sebagai app yang dipasang
+      if(pwaAutoOK()){ const st=await pwaStatus(); if(st && st.need.length) pwaDownload(); }
       // semak versi baru setiap kali app dibuka semula
       document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') pwaCheckUpdate(false); });
     }catch(e){ console.warn('SW', e); }
