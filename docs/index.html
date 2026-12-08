@@ -606,8 +606,16 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 .jnow{display:flex;gap:12px;align-items:center;cursor:pointer;border-radius:18px;padding:12px 14px;margin:4px 0 8px;color:#fff;background:linear-gradient(135deg,var(--pc),color-mix(in srgb,var(--pc) 55%,#000));box-shadow:0 8px 20px color-mix(in srgb,var(--pc) 35%,transparent)}
 .jnow small{opacity:.9;display:block}.jnow b{font-size:17px;display:block;margin:2px 0}
 .jbig{font-size:34px;line-height:1}
-.k{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:6px;font-style:normal;font-size:11px;font-weight:900;margin-right:3px;color:#fff;vertical-align:middle}
-.k.rukun{background:#d23c3c}.k.wajib{background:#d98a1f}.k.sunat{background:#2f9a68}
+.k{display:inline-flex;width:22px;height:22px;margin-right:4px;vertical-align:middle;font-style:normal}
+.k svg{width:100%;height:100%}
+.k.rukun{color:var(--k-r)}.k.wajib{color:var(--k-w)}.k.sunat{color:var(--k-s)}
+:root{--k-r:#ff8b8b;--k-w:#ffc46b;--k-s:#6be3aa}
+[data-theme=light]{--k-r:#c93636;--k-w:#b86e0c;--k-s:#1f7d52}
+.jnow .k{color:#fff}
+.jlegend .k{width:20px;height:20px}
+.ktag{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.3px;padding:3px 10px 3px 6px;border-radius:999px;border:1px solid currentColor}
+.ktag.rukun{color:var(--k-r)}.ktag.wajib{color:var(--k-w)}.ktag.sunat{color:var(--k-s)}
+.ktag .k{width:18px;height:18px;margin:0;color:inherit}
 .jlegend{display:flex;gap:14px;flex-wrap:wrap;margin:6px 2px 10px;color:var(--tx2)}
 .jmap{position:relative;padding:6px 0 10px}
 .jroad{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:0}
@@ -668,7 +676,7 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 <nav class="bnav" id="bnav"></nav>
 <div class="modal" id="modal"><div class="sheet"><div class="grab"></div><div style="text-align:right"><button class="mini" id="closeSheet">✕</button></div><div id="sheetBody"></div></div></div>
 <div class="toast" id="toast"></div>
-<script>window.APP_BUILD="2.1.74ae6a";</script>
+<script>window.APP_BUILD="2.1.b85b4c";</script>
 <script>/* L(bm,en) — teks dwibahasa */
 function L(bm,en){ return {bm, en: en ?? bm}; }
 
@@ -3547,6 +3555,14 @@ const JNODES = [
   doa:['multazam'], go:'guide/repeat', goT:L('Umrah kedua & tawaf wada\'','Repeat umrah & farewell tawaf')}
 ];
 
+const KSVG={
+ rukun:'<path d="M5 5h14M6 5l1-2h10l1 2M8 5v13M12 5v13M16 5v13M5 18h14M4 21h16"/>',
+ wajib:'<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+ sunat:'<path d="M12 2l2.6 3.4 4.2-.6-.6 4.2L21.6 12l-3.4 2.6.6 4.2-4.2-.6L12 21.6l-2.6-3.4-4.2.6.6-4.2L2.4 12l3.4-2.6-.6-4.2 4.2.6z"/><circle cx="12" cy="12" r="3.2" fill="currentColor" stroke="none"/>'
+};
+const KNAME={rukun:L('Rukun','Pillar'),wajib:L('Wajib','Obligatory'),sunat:L('Sunat','Sunnah')};
+function kIcon(k){ return `<i class="k ${k}" title="${T(KNAME[k])}" aria-label="${T(KNAME[k])}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${KSVG[k]}</svg></i>`; }
+function kIcons(n){ return ['rukun','wajib','sunat'].filter(k=>(n[k]||[]).length).map(kIcon).join(''); }
 function jr(){ if(!S.jr) S.jr={run:1,cur:'j1',done:{},start:null,hist:[]}; return S.jr; }
 const jIdx = id => JNODES.findIndex(n=>n.id===id);
 const jTime = ts => ts ? new Date(ts).toLocaleString(S.lang==='en'?'en-GB':'ms-MY',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}) : '';
@@ -3574,7 +3590,7 @@ function jSetHere(id){
 }
 function jOpen(id){
   const R=jr(), i=jIdx(id), n=JNODES[i], done=R.done[id], live=S.jMode==='live', isCur=R.cur===id;
-  const sec=(cls,lbl,arr)=>arr&&arr.length?`<div class="jsec ${cls}"><span class="tag ${cls}">${lbl}</span><ul>${arr.map(x=>`<li>${esc(T(x))}</li>`).join('')}</ul></div>`:'';
+  const sec=(cls,lbl,arr)=>arr&&arr.length?`<div class="jsec ${cls}"><span class="ktag ${cls}">${kIcon(cls)} ${lbl}</span><ul>${arr.map(x=>`<li>${esc(T(x))}</li>`).join('')}</ul></div>`:'';
   openSheet(`<div class="jhead" style="--pc:${JPHASE[n.ph].c}"><span class="jbig">${n.e}</span><div><small>${T(L('Hentian','Stop'))} ${i+1}/${JNODES.length} · ${T(JPHASE[n.ph].t)}</small><div class="h2" style="margin:2px 0 0">${esc(T(n.t))}</div><div class="small muted">📍 ${esc(T(n.where))}</div></div></div>
     ${done?`<div class="jdone">✅ ${T(L('Siap','Done'))} · ${jTime(done)}</div>`:''}
     ${jr().run>1&&n.second?`<div class="tipbox small">🔁 ${esc(T(n.second))}</div>`:''}
@@ -3628,7 +3644,7 @@ function journeyView(){
   const rows=JNODES.map((n,i)=>{
     const ph = n.ph!==lastPh ? (lastPh=n.ph, `<div class="jph" style="--pc:${JPHASE[n.ph].c}"><span>${JPHASE[n.ph].e} ${T(JPHASE[n.ph].t)}</span></div>`) : '';
     const st = R.done[n.id]?'done':(R.cur===n.id?'cur':(i<ci?'skip':''));
-    const kinds=[n.rukun?.length?'<i class="k rukun">R</i>':'', n.wajib?.length?'<i class="k wajib">W</i>':'', n.sunat?.length?'<i class="k sunat">S</i>':''].join('');
+    const kinds=kIcons(n);
     return ph+`<div class="jrow ${i%2?'r':'l'}"><div class="jn ${st}" data-j="${n.id}" style="--pc:${JPHASE[n.ph].c}">
       <div class="jdot">${R.done[n.id]?'✓':n.e}${R.cur===n.id?'<span class="jpin">📍</span>':''}</div>
       <div class="jlab"><small>${i+1}</small><b>${esc(T(n.t))}</b><span class="jk">${kinds}</span>${R.done[n.id]&&live?`<em>${jTime(R.done[n.id])}</em>`:''}</div></div></div>`;
@@ -3640,8 +3656,8 @@ function journeyView(){
     ${live?`<div class="jstat"><b>${T(L(`Umrah ke-${R.run}`,`Umrah #${R.run}`))}</b> · ${nd}/${JNODES.length} ${T(L('siap','done'))}${R.start?` · ${T(L('mula','started'))} ${jTime(R.start)}`:''}<div class="bar" style="margin-top:6px"><i style="width:${nd/JNODES.length*100}%"></i></div></div>`
       :`<div class="small muted">${T(L('Tekan mana-mana hentian untuk lihat apa yang rukun, wajib dan sunat. Tukar ke mod Live semasa mengerjakan umrah.','Tap any stop to see what is a pillar, obligatory or sunnah. Switch to Live while performing umrah.'))}</div>`}
   </div>
-  <div class="jnow" id="jNext" style="--pc:${JPHASE[cur.ph].c}"><span class="jbig">${cur.e}</span><div style="flex:1"><small>📍 ${live?T(L('Anda di sini','You are here')):T(L('Hentian dipilih','Selected stop'))}</small><b>${esc(T(cur.t))}</b><div class="small">${(cur.rukun||[]).length?`<i class="k rukun">R</i>`:''}${(cur.wajib||[]).length?`<i class="k wajib">W</i>`:''}${(cur.sunat||[]).length?`<i class="k sunat">S</i>`:''} ${T(L('Lihat apa perlu dibuat','See what to do'))} ›</div></div></div>
-  <div class="jlegend small"><span><i class="k rukun">R</i> ${T(L('Rukun','Pillar'))}</span><span><i class="k wajib">W</i> ${T(L('Wajib','Obligatory'))}</span><span><i class="k sunat">S</i> ${T(L('Sunat','Sunnah'))}</span></div>
+  <div class="jnow" id="jNext" style="--pc:${JPHASE[cur.ph].c}"><span class="jbig">${cur.e}</span><div style="flex:1"><small>📍 ${live?T(L('Anda di sini','You are here')):T(L('Hentian dipilih','Selected stop'))}</small><b>${esc(T(cur.t))}</b><div class="small">${kIcons(cur)} ${T(L('Lihat apa perlu dibuat','See what to do'))} ›</div></div></div>
+  <div class="jlegend small">${['rukun','wajib','sunat'].map(k=>`<span>${kIcon(k)} ${T(KNAME[k])}</span>`).join('')}</div>
   <div class="jmap" id="jmap"><svg class="jroad" id="jroad"></svg>${rows}
     <div class="jfinish ${nd===JNODES.length?'on':''}">🏁 ${nd===JNODES.length?T(L('Umrah selesai — Alhamdulillah!','Umrah complete — Alhamdulillah!')):T(L('Tamat tahallul','End of tahallul'))}</div></div>
   ${live?`<div class="row" style="margin-top:12px"><button class="btn ghost" id="jRs">🔁 ${T(L('Mula semula / umrah kedua','Restart / second umrah'))}</button></div>`:''}
