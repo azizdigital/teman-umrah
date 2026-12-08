@@ -731,13 +731,12 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
   .topbar .ttl b{font-size:16px}
 }
 @media (max-width:370px){ .topbar .iconbtn{min-width:33px;height:34px;padding:0 5px;font-size:12px} .topbar .ttl b{font-size:15px} }
-.ihc{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.ihc::-webkit-scrollbar{display:none}
-.ihcard{position:relative;flex:0 0 72%;max-width:300px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ihc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ihcard{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .ph.ihp{width:100%;aspect-ratio:3/4;border-radius:0;background:#fff}
 .ph.ihp img{object-fit:contain;background:#fff}
-.ihn{position:absolute;top:8px;left:8px;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--acc-ink);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px}
-.ihcap{padding:10px 12px 12px;font-size:14.5px;line-height:1.45}
-.ihdots{justify-content:center;margin-top:6px}
-@media (min-width:700px){.ihcard{flex-basis:31%}}
-.ihdots i{background:var(--line)}.ihdots i.on{background:var(--acc)}
+.ihn{position:absolute;top:8px;left:8px;width:28px;height:28px;border-radius:50%;background:var(--acc);color:var(--acc-ink);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.ihcap{padding:9px 10px 11px;font-size:13.5px;line-height:1.45}
+@media (min-width:700px){.ihc{grid-template-columns:repeat(4,minmax(0,1fr))}.ihcap{font-size:14px}}
+.jside .ihc{grid-template-columns:repeat(2,minmax(0,1fr))}
+

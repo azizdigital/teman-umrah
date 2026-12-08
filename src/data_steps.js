@@ -144,7 +144,7 @@ const STEPS = [
 
  {id:'s8', icon:'✂️', tag:'rukun', t:L('Tahallul: bergunting / bercukur','Tahallul: trim or shave'),
   sum:L('Rukun keempat. Menamatkan ihram.','The fourth pillar. It ends your ihram.'),
-  doa:['tahallul'],
+  doa:['tahallul-sebelum','tahallul'],
   blocks:[
    {h:L('Cara','How'), li:[
      L('Sekurang-kurangnya 3 helai rambut kepala.','At least 3 strands of head hair.'),
@@ -181,7 +181,7 @@ const IHRAM_RULES = [
  {who:'m', t:L('Menutup kepala (kopiah, serban, kain).','Covering the head (cap, turban, cloth).'),
   ok:L('Dibenarkan: payung, berteduh di bangunan/kenderaan, meletak tangan di kepala.','Allowed: umbrella, shade of buildings/vehicles, placing a hand on the head.')},
  {who:'f', t:L('Menutup muka (niqab) & memakai sarung tangan.','Covering the face (niqab) & wearing gloves.'),
-  ok:L('Tangan boleh disorok dalam telekung. Menutup hidung dengan tangan dari habuk dibenarkan. Pakai mask kerana keperluan: tidak berdosa tetapi menurut buku panduan tempatan dikenakan dam.','Hands may be tucked inside the telekung. Covering the nose with a hand against dust is allowed. Wearing a mask for need: no sin, but local guides say dam applies.')},
+  ok:L('Tangan boleh disorok dalam telekung. Menutup hidung dengan tangan dari habuk dibenarkan. Pelitup muka (face mask): asalnya dilarang, tetapi harus tanpa dam jika ada keperluan kesihatan, risiko penularan penyakit atau arahan pihak berkuasa.','Hands may be tucked inside the telekung. Covering the nose with a hand against dust is allowed. Face mask: forbidden in principle, but permissible without dam for a health need, risk of infection or an instruction from the authorities.')},
  {who:'a', t:L('Memakai / menghidu wangian pada badan, pakaian, makanan.','Applying/smelling perfume on body, clothes, food.'),
   ok:L('Dibenarkan (niat kebersihan): ubat gigi, sabun, syampu biasa, minyak angin. Pilih produk tanpa wangian bila boleh — semak label: "parfum/fragrance".','Allowed (for hygiene): toothpaste, regular soap, shampoo, ointment. Prefer fragrance-free — check labels for "parfum/fragrance".')},
  {who:'a', t:L('Memakai minyak pada rambut kepala / janggut.','Applying oil to head hair / beard.'),

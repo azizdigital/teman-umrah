@@ -14,8 +14,8 @@ const FIELD = {
    a:L('Rambut yang gugur sendiri tanpa sengaja dicabut: tiada dam. Elak menggosok atau menyikat dengan kuat. Mencabut atau memotong (walaupun lupa): dam.','Hair that falls by itself: no dam. Avoid rubbing or combing hard. Pulling out or cutting (even forgetfully): dam.')},
   {ic:'🩸', q:L('Haid sebelum sampai miqat','Menstruation before the miqat'),
    a:L('Tetap mandi sunat dan berniat ihram di miqat. Tidak solat sunat ihram. Kekal dalam ihram hingga suci, kemudian mandi wajib dan tawaf.','Still bathe and make the intention at the miqat. No ihram prayer. Stay in ihram until pure, then bathe and do tawaf.')},
-  {ic:'😷', q:L('Perlu pakai pelitup muka (wanita)','Need to wear a face mask (women)'),
-   a:L('Jika perlu kerana kesihatan, boleh — tidak berdosa. Menurut buku panduan tempatan dikenakan dam takhyir (kambing / sedekah 6 fakir miskin / puasa 3 hari). Tanya mutawwif.','If needed for health, it is allowed — no sin. Local guidebooks say dam takhyir applies (sheep / feed 6 poor / fast 3 days). Ask your mutawwif.')}
+  {ic:'😷', q:L('Hukum memakai pelitup muka (wanita)','Ruling on wearing a face mask (women)'),
+   a:L('Hukum asal wanita memakai pelitup muka (face mask) ketika dalam ihram umrah adalah dilarang kerana termasuk dalam larangan menutup muka, namun harus dipakai tanpa dikenakan dam jika ada keperluan kesihatan, risiko penularan penyakit, atau arahan pihak berkuasa.','The basic ruling is that a woman may not wear a face mask while in ihram for Umrah, as it falls under the prohibition of covering the face; however, it is permissible without dam if there is a health need, a risk of disease transmission, or an instruction from the authorities.')}
  ]},
  tawaf:{t:L('Kalau berlaku semasa tawaf','If it happens during tawaf'), li:[
   {ic:'💧', q:L('Wuduk terbatal','Wudu is broken'),

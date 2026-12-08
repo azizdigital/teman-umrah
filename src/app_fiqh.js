@@ -9,11 +9,10 @@ function fieldCard(kind, open){
 
 /* Langkah Panduan: tambah kad + butang laluan */
 const _stepViewF = stepView;
-function ihramWearCard(){
-  return `<div class="h2">👳 ${T(L('Cara pakai ihram (lelaki)','How to wear ihram (men)'))}</div>
-  <div class="small muted" style="margin:-4px 2px 8px">${T(L('Leret ke kiri untuk langkah seterusnya · tekan gambar untuk besarkan','Swipe for the next step · tap a picture to enlarge'))}</div>
-  <div class="ihc" id="ihc">${IHRAM_WEAR.map((x,i)=>`<div class="ihcard">${photo(x.f,'🧍','ihp',`${i+1}. ${T(x.c)}`)}<span class="ihn">${i+1}</span><div class="ihcap">${esc(T(x.c))}</div></div>`).join('')}</div>
-  <div class="dots ihdots" id="ihdots">${IHRAM_WEAR.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>
+function ihramWearCard(head){
+  return `<div class="h2">${head||'👳 '+T(L('Cara pakai ihram (lelaki)','How to wear ihram (men)'))}</div>
+  ${head?`<div class="small muted" style="margin:-4px 2px 8px">👳 ${T(L('Cara pakai ihram (lelaki) · tekan gambar untuk besarkan','How to wear ihram (men) · tap a picture to enlarge'))}</div>`:`<div class="small muted" style="margin:-4px 2px 8px">${T(L('Tekan gambar untuk besarkan','Tap a picture to enlarge'))}</div>`}
+  <div class="ihc">${IHRAM_WEAR.map((x,i)=>`<div class="ihcard">${photo(x.f,'🧍','ihp',`${i+1}. ${T(x.c)}`)}<span class="ihn">${i+1}</span><div class="ihcap">${esc(T(x.c))}</div></div>`).join('')}</div>
   <div class="card block" style="margin-top:10px"><h4>${T(L('Ingat','Remember'))}</h4><ul>${IHRAM_WEAR_NOTE.map(x=>`<li>${esc(T(x))}</li>`).join('')}</ul></div>
   <div class="h2">🧕 ${T(L('Pakaian ihram wanita','Women\'s ihram clothing'))}</div>
   <div class="card block"><ul>${IHRAM_WOMEN.map(x=>`<li>${esc(T(x))}</li>`).join('')}</ul></div>`;
@@ -21,7 +20,6 @@ function ihramWearCard(){
 stepView = function(id){
   let html=_stepViewF(id); const k=FIELD_STEP[id];
   if(id==='s1'){
-    after(()=>{ const c=$('#ihc'); if(!c) return; c.addEventListener('scroll',()=>{ const w=c.firstElementChild.getBoundingClientRect().width+10; const n=Math.round(c.scrollLeft/w); $$('#ihdots i').forEach((d,i)=>d.classList.toggle('on',i===n)); },{passive:true}); });
     const at=html.indexOf('<div class="h2">📿'); const card=ihramWearCard();
     html = at<0 ? html+card : html.slice(0,at)+card+html.slice(at);
   }
@@ -35,7 +33,9 @@ stepView = function(id){
 /* Peta perjalanan: kad dalam butiran hentian */
 if(typeof jDetail==='function'){
   const _jDetailF = jDetail;
-  jDetail = function(id,inPanel){ const h=_jDetailF(id,inPanel); const k=FIELD_NODE[id]; return k? h+fieldCard(k) : h; };
+  jDetail = function(id,inPanel){ let h=_jDetailF(id,inPanel); const k=FIELD_NODE[id];
+    if(id==='j1') h+=ihramWearCard('📚 '+T(L('Belajar dulu sebelum pergi','Learn before you go')));
+    return k? h+fieldCard(k) : h; };
 }
 
 /* Dam: guna jadual baharu */

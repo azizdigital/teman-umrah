@@ -92,7 +92,7 @@ const JNODES = [
   sunat:[L('Lelaki: bercukur kepala (lebih afdal) atau bergunting.','Men: shave the head (better) or trim.'),
          L('Wanita: potong hujung rambut kira-kira seruas jari.','Women: cut about a fingertip\'s length from the ends.'),
          L('Mulakan dari sebelah kanan dan menghadap kiblat.','Start from the right side, facing the qiblah.')],
-  doa:['tahallul']},
+  doa:['tahallul-sebelum','tahallul']},
  {id:'j11', ph:'end', e:'🌟', step:'s9', t:L('Tertib — umrah selesai','In order — umrah complete'),
   where:L('Alhamdulillah!','Alhamdulillah!'),
   rukun:[L('Tertib: semua rukun dibuat mengikut urutan — ihram, tawaf, saie, tahallul.','In order: all pillars done in sequence — ihram, tawaf, sa\'i, tahallul.')],
