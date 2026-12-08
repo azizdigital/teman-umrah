@@ -137,14 +137,15 @@ const DOA = [
   ar:'اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا وَاسِعًا، وَشِفَاءً مِنْ كُلِّ دَاءٍ',
   rumi:'Allahumma inni as\'aluka \'ilman nafi\'a, wa rizqan wasi\'a, wa syifa\'an min kulli da\'.',
   m:L('Ya Allah, aku memohon kepada-Mu ilmu yang bermanfaat, rezeki yang luas dan penyembuhan daripada segala penyakit.','O Allah, I ask You for beneficial knowledge, abundant provision and a cure for every illness.'),
-  note:L('Hadap kiblat, baca Bismillah, minum 3 teguk. Niatkan hajat — "air zamzam untuk apa yang diniatkan".','Face the qiblah, say Bismillah, drink in 3 sips. Make an intention — "Zamzam is for whatever it is drunk for".')},
+  note:L('Hadap kiblat, baca Bismillah, minum 3 teguk. Niatkan hajat — "air zamzam untuk apa yang diniatkan". Doa ini athar Ibnu Abbas RA (al-Daraqutni) — sanadnya lemah tetapi maknanya baik.','Face the qiblah, say Bismillah, drink in 3 sips. Make an intention — "Zamzam is for whatever it is drunk for". This dua is a report from Ibn Abbas (al-Daraqutni) — weak chain, sound meaning.')},
 
  /* ---------- SAIE & TAHALLUL ---------- */
  {id:'niat-saie', cat:'saie',
   t:L('Niat saie','Intention of sa\'i'),
   ar:'نَوَيْتُ السَّعْيَ بَيْنَ الصَّفَا وَالْمَرْوَةِ سَبْعَةَ أَشْوَاطٍ لِلَّهِ تَعَالَى',
   rumi:'Nawaitus sa\'ya bainas Safa wal Marwah sab\'ata asywatin lillahi ta\'ala.',
-  m:L('Sahaja aku saie antara Safa dan Marwah tujuh kali kerana Allah Taala.','I intend sa\'i between Safa and Marwah, seven times, for Allah.')},
+  m:L('Sahaja aku saie antara Safa dan Marwah tujuh kali kerana Allah Taala.','I intend sa\'i between Safa and Marwah, seven times, for Allah.'),
+  note:L('Mazhab Syafi\'i: saie tidak memerlukan niat khusus kerana sudah termasuk dalam niat umrah — melafazkan niat ini sunat sahaja.','Shafi\'i school: sa\'i needs no separate intention as it is covered by the Umrah intention — saying this is only Sunnah.')},
  {id:'safa', cat:'saie', key:true,
   t:L('Bacaan ketika mendaki Safa','On approaching Safa'),
   quran:{img:'q-2-158.png', ref:'Al-Baqarah 2:158'},

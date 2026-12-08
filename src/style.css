@@ -684,3 +684,50 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
   .lm{width:110px}.lm .e{width:56px;height:56px;font-size:28px}.lm.cur .e{width:66px;height:66px;font-size:32px}.lm .t{font-size:13px}
   .imap .deco{font-size:24px}
 }
+
+/* ===== Fiqh, glosari, kad lapangan, carian ===== */
+.fxl{display:flex;flex-direction:column;gap:8px}
+.fx{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.fx summary{list-style:none;display:flex;align-items:center;gap:10px;padding:12px;cursor:pointer;font-size:15px}
+.fx summary::-webkit-details-marker{display:none}
+.fx summary .i{font-size:20px;width:26px;text-align:center;flex:none}
+.fx summary em{margin-left:auto;font-style:normal;color:var(--tx3);transition:transform .15s}
+.fx[open]{border-color:var(--warn)}
+.fx[open] summary em{transform:rotate(90deg)}
+.fx .bd{padding:0 14px 14px 48px;font-size:14.5px;color:var(--tx2);line-height:1.55}
+.gl{border-bottom:2px dotted var(--acc);color:inherit;font-weight:700;cursor:pointer}
+.glb{position:relative;display:block;background:var(--card2);border:1px solid var(--acc);border-radius:14px;padding:10px 12px;margin:8px 0 4px;font-size:14px;font-weight:400;color:var(--tx);box-shadow:var(--shadow);text-align:left}
+.glb .row{justify-content:space-between}.glb b{color:var(--acc)}
+.glb .a,.gent .a{font-family:var(--font-ar);font-size:20px;color:var(--tx2);direction:rtl}
+.glmore{margin-top:6px;color:var(--acc);font-size:13px;cursor:pointer}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ftile{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px;cursor:pointer;font-size:14px;line-height:1.3}
+.ftile .i{font-size:22px;flex:none}.ftile small{display:block;color:var(--tx2);font-size:12px;margin-top:2px}
+.ftile.wide{grid-column:1/-1}.ftile .chev{margin-left:auto;color:var(--tx3)}
+@media (min-width:700px){.fgrid{grid-template-columns:repeat(3,1fr)}}
+.gent{padding:11px 2px;border-bottom:1px solid var(--line);font-size:14.5px;scroll-margin-top:90px}
+.gent b{color:var(--acc);display:block}.gent .a{float:right;margin-left:8px}
+.gent.hl{background:color-mix(in srgb,var(--acc) 14%,transparent);border-radius:10px;padding:11px 8px}
+.rcards{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.rcard .rh{display:block;margin-bottom:6px}
+.rcard .rc{display:grid;grid-template-columns:92px 1fr;gap:8px;font-size:14px;padding:4px 0;border-top:1px dashed var(--line)}
+.rcard .rc>span{color:var(--tx3);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;padding-top:2px}
+.srbar{display:flex;gap:8px;align-items:center}
+.srbar input{font-size:17px}
+#sres .grp{font-size:12px;font-weight:800;color:var(--tx3);letter-spacing:.06em;text-transform:uppercase;margin:16px 2px 2px;display:flex;justify-content:space-between}
+#sres .res{display:flex;gap:10px;padding:11px 2px;border-bottom:1px solid var(--line);cursor:pointer}
+#sres .res .ri{font-size:18px;flex:none;width:24px;text-align:center}
+#sres .res b{display:block;font-size:15px}#sres .res small{display:block;color:var(--tx2);font-size:13px;margin-top:2px}
+#sres mark{background:color-mix(in srgb,var(--acc) 40%,transparent);color:inherit;border-radius:4px;padding:0 2px}
+.srmore{display:block;width:100%;margin:6px 0;border:1px dashed var(--line);background:none;color:var(--acc);border-radius:12px;padding:9px;font-weight:700;cursor:pointer}
+.srhint{color:var(--tx2);font-size:14px;padding:12px 2px}
+#sgrp{display:flex;gap:6px;flex-wrap:wrap}
+.topbar .ttl b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:430px){
+  .topbar{gap:7px;padding:10px 10px}
+  .topbar .iconbtn{min-width:36px;height:36px;padding:0 7px}
+  .topbar .logo{width:34px;height:34px}
+  .topbar .ttl b{font-size:16px}
+}
+@media (max-width:370px){ .topbar .iconbtn{min-width:33px;height:34px;padding:0 5px;font-size:12px} .topbar .ttl b{font-size:15px} }
