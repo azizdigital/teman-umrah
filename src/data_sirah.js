@@ -309,7 +309,7 @@ const SIRAH = [
  t:L('Khutbah Wada\' di Arafah','The Farewell Sermon at Arafah'),
  d:L('Di Wadi Uranah, baginda berkhutbah tentang kehormatan darah dan harta, hak wanita, dan berpegang kepada al-Quran. Ayat "Pada hari ini telah Aku sempurnakan agamamu" turun di Arafah.','At Wadi \'Uranah he spoke on the sanctity of life and property, the rights of women, and holding to the Qur\'an. "This day I have perfected your religion" was revealed at Arafah.'),
  src:[SR_MS+' (hadis Jabir RA)',SR_BK,'Surah al-Ma\'idah 3'], z:['namirah','jabal-rahmah']},
-{id:'wafat', a:63, ce:'632M', h:'Rabiulawal 11H', ph:'md', c:'kel', e:'💚',
+{id:'wafat', a:63, ce:'632M', h:'Rabiulawal 11H', ph:'md', c:'kel', e:'💔',
  t:L('Rasulullah ﷺ wafat','The passing of the Prophet ﷺ'),
  d:L('Baginda wafat pada hari Isnin di bilik Aisyah RA, dengan kepala di pangkuannya, dan dimakamkan di bilik itu. Kata-kata terakhir baginda: "Ar-Rafiq al-A\'la" (Teman Yang Maha Tinggi).','He died on a Monday in Aishah\'s room, his head in her lap, and was buried there. His last words: "the Highest Companion".'),
  kh:L('Tarikh masyhur 12 Rabiulawal; ada pendapat 1 atau 2 Rabiulawal.','Commonly 12 Rabi\' al-Awwal; some say the 1st or 2nd.'),
