@@ -887,3 +887,37 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 .srs-src{display:flex;flex-wrap:wrap;gap:6px}
 .srs-src span{font-size:12.5px;padding:5px 10px;border-radius:99px;background:var(--card2);border:1px solid var(--line)}
 @media (min-width:760px){ .srv::before{left:85px} .sri{grid-template-columns:64px 44px 1fr} .src p{-webkit-line-clamp:3} }
+
+/* ============ BAB PETA (Arab Saudi · Makkah · Madinah) ============ */
+.pkm .pkland{fill:#efdcae;stroke:#6b4a2a;stroke-width:.35;stroke-dasharray:1.4 .9}
+.pkm .pklava{fill:#5b4a3a;opacity:.18}
+.pkm .pkp{cursor:pointer}
+.pkm .pkp circle,.pkm .pkp rect{fill:#7a2e1d;stroke:#f3e2b8;stroke-width:.5}
+.pkm .pkp.city circle{fill:#5a3d22}
+.pkm .pkp.kaabah circle{fill:#1d1d1d;stroke:#d9b45b;stroke-width:.7}
+.pkm .pkp.miqat rect{fill:#2f6f8f}
+.pkm .pkp.sel circle,.pkm .pkp.sel rect{fill:#b3261e;stroke:#fff;stroke-width:.7}
+.pkm .pkn{fill:#f3e2b8;font-weight:800;text-anchor:middle;pointer-events:none;font-family:system-ui,sans-serif}
+.pkm .pkl{font-size:2.7px;font-family:Georgia,"Times New Roman",serif;font-style:italic;fill:#3b2412;paint-order:stroke;stroke:#f1deb0;stroke-width:.6px}
+.pkm .pkl.city,.pkm .pkl.kaabah{font-size:3.2px;font-weight:700;font-style:normal}
+.pkm .pkl.miqat{fill:#1f4f66;font-size:2.4px}
+.pkm .pkcty{font-size:2.6px;font-family:Georgia,serif;letter-spacing:.4px;fill:#6b4a2a;opacity:.85}
+.pkm .pkreg{font-size:3.2px;font-family:Georgia,serif;font-style:italic;fill:#6b4a2a;opacity:.75}
+.pkm .pksea{font-size:3.6px;font-family:Georgia,serif;font-style:italic;fill:#3d5a66}
+.pkm .pkroute{fill:none;stroke:#7a2e1d;stroke-width:.6;stroke-dasharray:1.6 1.1;stroke-linecap:round;opacity:.8}
+.pkm .pkroute.kh{stroke:#5a3d22;stroke-width:.9;stroke-dasharray:.6 .6}
+.pkm.mini .pkroute{stroke-width:1}
+.pkgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:700px){.pkgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pkcd{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:transform .15s}
+.pkcd:active{transform:scale(.98)}
+.pkth{height:118px;overflow:hidden;background:#d9b97f;display:flex;align-items:center;justify-content:center}
+.pkth svg{width:100%;height:100%;object-fit:cover}
+.pkcd .at{padding:8px 10px 10px;border-top:3px solid #e07b2a}.pkcd .at b{display:block;font-size:13.5px;line-height:1.25}.pkcd .at small{color:var(--tx3);font-size:12px}
+.pkz{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:10px}
+.pkz .btn{grid-column:1/-1}
+.pklist .pkli{cursor:pointer;border-radius:10px;transition:background .15s}
+.pklist .pkli.on{background:color-mix(in srgb,var(--acc) 16%,transparent)}
+.pklist .pkli.miqat .tln{background:#2f6f8f}
+.pkcta{display:flex;align-items:center;gap:12px;cursor:pointer;border-color:color-mix(in srgb,var(--acc) 50%,var(--line))}.pkcta>span:first-child{font-size:26px}.pkcta>div{flex:1}
+.pkm .pkrl{font-size:2.4px;font-family:Georgia,serif;font-style:italic;fill:#7a2e1d;paint-order:stroke;stroke:#f1deb0;stroke-width:.5px}

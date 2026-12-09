@@ -47,6 +47,25 @@ Z({id:'ros-taif', grp:'tf', e:'🌹', f:'z-ros.jpg', t:L('Ladang Bunga Ros Taif'
  lesson:[L('Bandar yang pernah menolak Nabi ﷺ kini harum dengan mawar — Allah mengubah keadaan.','The city that once rejected the Prophet ﷺ is now fragrant with roses — Allah changes all things.')],
  tip:L('Bandingkan harga dan tanya "asli atau campuran". Minyak ros tulen sangat mahal.','Compare prices and ask whether it is pure or blended. Pure rose oil is very expensive.')});
 
+Z({id:'pasar-hada', grp:'tf', e:'🍑', f:'z-pasar-hada.jpg', t:L('Pasar Buah-buahan al-Hada','Al-Hada Fruit Market'), q:'Al Hada fruit market Taif',
+ lead:L('Gerai buah-buahan dan madu di sepanjang Jalan al-Hada, laluan gunung berliku antara Makkah dan Taif. Sesuai untuk singgah semasa ziarah Taif.','Fruit and honey stalls along the winding al-Hada mountain road between Makkah and Taif — a favourite stop on the Taif trip.'),
+ quick:[['📍',L('Lokasi','Location'),L('Puncak Jalan al-Hada, ±20 km sebelum bandar Taif','Top of the al-Hada road, ~20 km before Taif city')],['⛰️',L('Altitud','Altitude'),L('±2,000 m dari aras laut','~2,000 m above sea level')]],
+ story:[L('Iklim tanah tinggi al-Hada yang sejuk sesuai untuk buah-buahan seperti delima, tin, anggur, buah kaktus (tin syawki), pic dan aprikot, selain madu dan produk mawar Taif.','The cool highland climate suits pomegranates, figs, grapes, prickly pears, peaches and apricots, alongside honey and Taif rose products.'),
+  L('Jalan al-Hada sendiri terkenal dengan selekoh tajam dan pemandangan lembah yang indah, terutamanya ketika matahari terbenam.','The al-Hada road itself is famous for its hairpin bends and valley views, especially at sunset.')],
+ fact:L('Musim buah utama ialah sekitar musim panas. Di luar musim, pilihan buah lebih sedikit tetapi madu dan produk mawar dijual sepanjang tahun.','The main fruit season is around summer; out of season there is less fruit, but honey and rose products are sold year-round.'),
+ lesson:[L('Kota yang dahulu menolak Rasulullah ﷺ kini terkenal dengan buah-buahan yang diberkati. Allah memberi rezeki kepada siapa yang dikehendaki-Nya.','The land that once rejected the Prophet ﷺ is now known for its blessed fruit — Allah provides for whom He wills.')],
+ tip:L('Bawa wang tunai kecil dan tawar harga. Jangan beri makan babun di tepi jalan, kerana ia boleh menjadi agresif.','Bring small cash and bargain. Do not feed the roadside baboons; they can become aggressive.')});
+
+Z({id:'kereta-kabel', grp:'tf', e:'🚡', f:'z-kereta-kabel.jpg', t:L('Kereta Kabel al-Hada (Telefrik)','Al-Hada Cable Car (Teleferic)'), q:'Al Kar cable car Taif',
+ lead:L('Kereta kabel yang menuruni cerun gunung al-Hada ke perkampungan pelancongan Al-Kar di lembah. Dari kabin, kelihatan jalan berliku dan pergunungan Sarawat.','A cable car descending the al-Hada escarpment to the Al-Kar tourist village in the valley, with views over the winding road and the Sarawat mountains.'),
+ quick:[['📍',L('Lokasi','Location'),L('Al-Hada → Al-Kar, Taif','Al-Hada → Al-Kar, Taif')],['⏱️',L('Tempoh','Duration'),L('±20 minit sehala (anggaran)','~20 minutes one way (approx.)')]],
+ story:[L('Ia antara kereta kabel terpanjang di rantau ini dan menjadi tarikan utama keluarga yang menziarahi Taif.','It is among the longest cable cars in the region and a top family attraction in Taif.'),
+  L('Di bawah, Al-Kar mempunyai taman permainan, restoran dan kawasan rehat.','At the bottom, Al-Kar has rides, restaurants and rest areas.')],
+ fact:L('Waktu operasi, harga tiket dan penutupan untuk penyelenggaraan sering berubah. Semak dahulu dengan mutawwif atau di lokasi.','Hours, ticket prices and maintenance closures change often — check with your mutawwif or on site.'),
+ lesson:[L('Bertebaranlah di muka bumi dan lihatlah ciptaan Allah, sambil tetap menjaga waktu solat.','Travel the earth and behold Allah\'s creation, while keeping your prayer times.')],
+ tip:L('Elakkan jika takut tinggi atau ketika angin kencang. Bawa jaket kerana al-Hada sejuk, terutamanya pada waktu petang.','Skip it if you fear heights or in strong wind. Bring a jacket; al-Hada gets cold, especially in the evening.')});
+
+
 Z({id:'qarnul-manazil', grp:'tf', e:'⚪', f:'z-sail.jpg', t:L('Masjid Al-Sail Al-Kabir (Qarnul Manazil)','Al-Sayl al-Kabir Mosque (Qarn al-Manazil)'), q:'Miqat Qarn al-Manazil',
  lead:L('Miqat bagi jemaah dari arah Najd dan Taif — juga miqat yang dilalui ramai jemaah Malaysia jika ke Makkah melalui Taif.','The miqat for those coming from Najd and Taif — also used by many Malaysian pilgrims travelling via Taif.'),
  story:[L('Rasulullah ﷺ menetapkan Qarnul Manazil sebagai miqat untuk penduduk Najd (Sahih al-Bukhari & Muslim, hadis Ibnu Abbas).','The Prophet ﷺ fixed Qarn al-Manazil as the miqat for the people of Najd (Bukhari & Muslim, hadith of Ibn Abbas).'),

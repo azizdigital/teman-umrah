@@ -1,6 +1,17 @@
 /* ============ ZIARAH & SIRAH — DATA (Bahagian 3: Madinah, Badar, Al-'Ula) ============ */
 
 /* ---------------- MADINAH: ZIARAH DALAM 1 ---------------- */
+Z({id:'madinah-intro', grp:'md-dalam1', e:'🌴', f:'hero-2-nabawi.jpg', t:L('Kota Madinah — sejarah ringkas & lokasi','The City of Madinah — brief history & location'), q:'Masjid an-Nabawi Madinah', go:'ziarah/peta/madinah',
+ lead:L('Kota Rasulullah ﷺ, dahulu dikenali sebagai Yathrib. Ia terletak di tanah tinggi utara Hijaz, dikelilingi kawasan lava hitam (harrah) dan bukit-bukau.','The City of the Prophet ﷺ, once called Yathrib, on the northern Hijaz plateau, ringed by black lava fields (harrah) and hills.'),
+ quick:[['📍',L('Lokasi','Location'),L('±450 km ke utara Makkah; ±420 km dari Jeddah','~450 km north of Makkah; ~420 km from Jeddah')],['⛰️',L('Altitud','Altitude'),L('±600 m dari aras laut','~600 m above sea level')],['🏷️',L('Nama lain','Other names'),L('Taibah, Tabah, al-Madinah al-Munawwarah','Taybah, Tabah, al-Madinah al-Munawwarah')]],
+ story:[L('Sebelum Islam, Yathrib didiami kabilah Arab Aus dan Khazraj serta beberapa kabilah Yahudi, dan terkenal dengan ladang kurma.','Before Islam, Yathrib was home to the Arab tribes of Aws and Khazraj and several Jewish tribes, and famed for its date groves.'),
+  L('Selepas Bai\'ah \'Aqabah, Rasulullah ﷺ berhijrah ke sini pada tahun 622M. Kota ini diberi nama Madinah an-Nabi (Kota Nabi).','After the \'Aqabah pledges the Prophet ﷺ migrated here in 622 CE, and it became Madinat an-Nabi, the City of the Prophet.'),
+  L('Madinah menjadi pusat negara Islam pertama: Masjid Nabawi dibina, Piagam Madinah dimeterai, dan dari sinilah Islam tersebar ke seluruh Semenanjung Arab.','Madinah became the centre of the first Islamic state: the Prophet\'s Mosque was built, the Charter of Madinah agreed, and from here Islam spread across Arabia.'),
+  L('Rasulullah ﷺ wafat dan dimakamkan di Madinah. Masjid Nabawi kini diperluas berkali-kali dan menampung lebih sejuta jemaah.','The Prophet ﷺ died and was buried in Madinah; his mosque has been expanded many times and now holds over a million worshippers.')],
+ fact:L('Rasulullah ﷺ berdoa agar Madinah diberkati dua kali ganda daripada Makkah (Sahih al-Bukhari & Muslim).','The Prophet ﷺ prayed for Madinah to have double the blessing of Makkah (Bukhari & Muslim).'),
+ lesson:[L('Kota yang menerima Rasulullah ﷺ dengan kasih sayang dimuliakan Allah hingga ke hari ini.','The city that welcomed the Prophet ﷺ with love is honoured by Allah to this day.')],
+ tip:L('Lihat Peta Kota Madinah dalam bab Peta & Hijrah untuk kedudukan Masjid Nabawi, Quba\', Uhud, Qiblatain dan tempat lain.','See the Madinah City Map in the Maps & Hijrah chapter for the Prophet\'s Mosque, Quba\', Uhud, Qiblatain and more.')});
+
 Z({id:'saqifah', grp:'md-dalam1', e:'🏛️', f:'z-saqifah.jpg', t:L("Saqifah Bani Sa'idah","Saqifah of Bani Sa'idah"), q:'Saqifah Bani Saidah',
  lead:L('Taman kecil di barat Masjid Nabawi — tempat Abu Bakar RA dibai\'ah sebagai khalifah pertama.','A small garden west of the Prophet\'s Mosque — where Abu Bakr RA was pledged as the first caliph.'),
  story:[L('Selepas kewafatan Rasulullah ﷺ (11H), golongan Muhajirin dan Ansar berkumpul di sini untuk memilih pemimpin.','After the Prophet\'s passing (11 AH), the Muhajirin and Ansar gathered here to choose a leader.'),
