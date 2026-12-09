@@ -921,3 +921,32 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 .pklist .pkli.miqat .tln{background:#2f6f8f}
 .pkcta{display:flex;align-items:center;gap:12px;cursor:pointer;border-color:color-mix(in srgb,var(--acc) 50%,var(--line))}.pkcta>span:first-child{font-size:26px}.pkcta>div{flex:1}
 .pkm .pkrl{font-size:2.4px;font-family:Georgia,serif;font-style:italic;fill:#7a2e1d;paint-order:stroke;stroke:#f1deb0;stroke-width:.5px}
+/* ---------- Peta gaya atlas (Peta & Hijrah) ---------- */
+.amlay{display:flex;gap:6px;flex-wrap:wrap;max-width:620px;margin:0 auto 8px}
+.amlay button{padding:6px 11px;border-radius:99px;border:1px solid var(--line);background:var(--card2);color:var(--tx);font-weight:700;font-size:12.5px;cursor:pointer;opacity:.55}
+.amlay button.on{opacity:1;border-color:var(--acc)}
+.amap{position:relative;max-width:620px;margin:0 auto;border:3px double #6b4a2a;border-radius:12px;overflow:hidden;background:#e9dcb6;box-shadow:var(--shadow);user-select:none;-webkit-user-select:none}
+.amap img{display:block;width:100%;height:auto}
+.amap svg{position:absolute;inset:0;width:100%;height:100%}
+.amap .amp{cursor:pointer}
+.amap .amlb{font-family:Fell,Georgia,"Times New Roman",serif;font-style:italic;fill:#2b1a0e;stroke:rgba(244,234,204,.95);stroke-width:10px;paint-order:stroke;stroke-linejoin:round;pointer-events:none}
+.amap .amlb.city,.amap .amlb.kaabah{font-style:normal;font-variant:small-caps;letter-spacing:.04em}
+.amap .amlb.miqat{fill:#1f4f66}.amap .amlb.sel{font-weight:700}
+.amap .amrl{fill:#9b2a1a;stroke-width:9px}
+.amap .amar{font-family:Fell,Georgia,serif;fill:rgba(60,38,20,.85);stroke:rgba(244,234,204,.7);stroke-width:8px;paint-order:stroke;letter-spacing:.3em;pointer-events:none}
+.amap .amar.sea{fill:rgba(40,70,95,.8);font-style:italic;letter-spacing:.35em}.amap .amar.reg{font-style:italic;letter-spacing:.25em}
+.amap .amar.town{font-style:italic;letter-spacing:.03em;fill:#2b1a0e;stroke-width:9px}.amap .amdot{fill:#2b1a0e}
+.amap .amr0{fill:none;stroke:rgba(244,234,204,.85);stroke-width:20;stroke-linecap:round;stroke-linejoin:round}
+.amap .amr{fill:none;stroke:#9b2a1a;stroke-width:8;stroke-dasharray:28 16;stroke-linecap:round;stroke-linejoin:round}
+.amap .amc{fill:#f4eacc;stroke:#2b1a0e;stroke-width:5}.amap .amring{fill:none;stroke:#2b1a0e;stroke-width:4}.amap .amring.thin{stroke-width:3.5}
+.amap .amkb{fill:#2b1a0e}.amap .ammq{fill:#f4eacc;stroke:#1f4f66;stroke-width:5}
+.amap .amn{font-family:Georgia,"Times New Roman",serif;font-weight:700;fill:#2b1a0e;text-anchor:middle;pointer-events:none}
+.amap .amn.inv{fill:#f4eacc}.amap .amn.mq{fill:#1f4f66}
+.amap .amhalo{fill:rgba(155,42,26,.2);stroke:#9b2a1a;stroke-width:6}
+.amap .amtt{fill:rgba(244,234,204,.88);stroke:#6b4a2a;stroke-width:3}.amap .amttx{font-family:Fell,Georgia,serif;fill:#2b1a0e;letter-spacing:2px}
+.amap .amcp{fill:rgba(244,234,204,.9);stroke:#2b1a0e;stroke-width:3}
+.amap #amcam{pointer-events:none}
+.pkli.dim{opacity:.5}
+.pkth.amth{position:relative;display:block;background:#e9dcb6}
+.pkth.amth img{width:100%;height:100%;object-fit:cover;display:block}
+.pkth.amth span{position:absolute;left:4px;right:4px;bottom:6px;text-align:center;font-family:Fell,Georgia,serif;font-style:italic;color:#2b1a0e;font-size:14px;text-shadow:0 0 4px #f4eacc,0 0 6px #f4eacc,0 0 8px #f4eacc}

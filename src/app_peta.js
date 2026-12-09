@@ -1,4 +1,4 @@
-/* ============ BAB PETA & HIJRAH: Arab Saudi · Kota Makkah · Kota Madinah (gaya kitab lama) ============
+/* ============ BAB PETA & HIJRAH: Arab Saudi · Kota Makkah · Kota Madinah · Jalan Hijrah (gaya atlas lama) ============
    Kedudukan ikut longitud/latitud sebenar (anggaran). Pin bernombor → kad butiran → tempat ziarah. */
 const PK_KM = (a,b)=>{ const R=6371, r=x=>x*Math.PI/180, dLa=r(b[1]-a[1]), dLo=r(b[0]-a[0]); const h=Math.sin(dLa/2)**2+Math.cos(r(a[1]))*Math.cos(r(b[1]))*Math.sin(dLo/2)**2; return 2*R*Math.asin(Math.sqrt(h)); };
 const PETA = {
@@ -74,70 +74,121 @@ const PETA = {
 };
 const PETA_ORDER=['saudi','makkah','madinah'];
 
-function pkGeo(M){ const [lo0,lo1,la0,la1]=M.box; const c=Math.cos(((la0+la1)/2)*Math.PI/180); const W=100, H=+(100*(la1-la0)/((lo1-lo0)*c)).toFixed(1);
-  return {W,H,p:(lo,la)=>[ (lo-lo0)/(lo1-lo0)*W, (la1-la)/(la1-la0)*H ], kmU: W/((lo1-lo0)*111.32*c)}; }
-const f1=v=>v.toFixed(1);
-function kitabMap(id, sel, mini){
-  const M=PETA[id], G=pkGeo(M), {W,H}=G, P=(a)=>G.p(a[0],a[1]);
-  const poly=pts=>'M'+pts.map(a=>P(a).map(f1).join(' ')).join(' L')+' Z';
-  const line=pts=>'M'+pts.map(a=>P(a).map(f1).join(' ')).join(' L');
-  const fs=mini?0:1, sc=Math.max(H,W)/100;
-  const pins=M.pins.map((q,i)=>{ const [x,y]=G.p(q.lo,q.la); const r=(q.k==='city'||q.k==='kaabah'?2.1:1.7)*sc; const isSel=i===sel;
-    const lab = !mini && q.lab ? (()=>{ const dx=q.ldx??{r:r+1.2,l:-(r+1.2),t:0,b:0}[q.lab], dy={r:1,l:1,t:-(r+1.4),b:r+3.2}[q.lab], an={r:'start',l:'end',t:'middle',b:'middle'}[q.lab];
-       return `<text x="${f1(x+dx)}" y="${f1(y+dy)}" class="pkl ${q.k}" text-anchor="${an}">${esc(T(q.n))}</text>`; })() : '';
-    const mark = q.k==='miqat' ? `<rect x="${f1(x-r*.85)}" y="${f1(y-r*.85)}" width="${f1(r*1.7)}" height="${f1(r*1.7)}" transform="rotate(45 ${f1(x)} ${f1(y)})"/>` : `<circle cx="${f1(x)}" cy="${f1(y)}" r="${f1(r)}"/>`;
-    return `<g class="pkp ${q.k} ${isSel?'sel':''}" data-pk="${i}">${mark}${mini?'':`<text x="${f1(x)}" y="${f1(y+r*.42)}" class="pkn" style="font-size:${f1(r*1.15)}px">${i+1}</text>`}</g>${lab}`; }).join('');
-  const sea=(M.seas||[]).map(s=>`<path d="${poly(s.p)}" fill="#a9c2c0" opacity=".6"/><path d="${poly(s.p)}" fill="url(#pkwv)"/>`).join('');
-  const seaTx=mini?'':(M.seas||[]).map(s=>{ const [x,y]=P(s.at); return `<text x="${f1(x)}" y="${f1(y)}" class="pksea" transform="rotate(${s.rot} ${f1(x)} ${f1(y)})" text-anchor="middle">${esc(T(s.l))}</text>`; }).join('');
-  const land=M.land?`<path d="${poly(M.land)}" class="pkland"/>`:'';
-  const lava=(M.lava||[]).map(([lo,la,rx,ry])=>{ const [x,y]=G.p(lo,la); return `<ellipse cx="${f1(x)}" cy="${f1(y)}" rx="${rx}" ry="${ry}" class="pklava"/>`; }).join('');
-  const mts=(M.mts||[]).map(a=>{ const [x,y]=P(a), s=2.2*sc; return `<path d="M${f1(x-s)} ${f1(y+s*.7)} L${f1(x)} ${f1(y-s)} L${f1(x+s)} ${f1(y+s*.7)}" class="hjmt"/><path d="M${f1(x)} ${f1(y-s)} L${f1(x+s*.35)} ${f1(y+s*.7)}" class="hjmt2"/>`; }).join('');
-  const tx=mini?'':(M.tx||[]).map(([t,lo,la,it])=>{ const [x,y]=G.p(lo,la); return `<text x="${f1(x)}" y="${f1(y)}" class="${it?'pkreg':'pkcty'}" text-anchor="middle">${esc(T(t))}</text>`; }).join('');
-  const rt=M.route?`<path d="${line(M.route.p)}" class="pkroute ${M.route.cls||''}"/>`+(!mini&&M.route.lp?(()=>{ const [x,y]=G.p(...M.route.lp); return `<text x="${f1(x)}" y="${f1(y)}" class="pkrl" text-anchor="middle">${esc(T(M.route.l))}</text>`; })():''):'';
-  const barW=M.km*G.kmU;
-  return `<svg class="hjk pkm ${mini?'mini':''}" viewBox="0 0 ${W} ${f1(H)}" aria-label="${esc(T(M.t))}">
-   <defs><radialGradient id="pkpar" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#f4e4bc"/><stop offset=".7" stop-color="#e8cf98"/><stop offset="1" stop-color="#c9a466"/></radialGradient>
-   <pattern id="pkwv" width="8" height="5" patternUnits="userSpaceOnUse"><path d="M0 3 Q2 1 4 3 T8 3" fill="none" stroke="#5a7a8a" stroke-width=".35" opacity=".6"/></pattern></defs>
-   <rect width="${W}" height="${f1(H)}" fill="url(#pkpar)"/>${land}${sea}${lava}${seaTx}
-   <g class="hjdots">${Array.from({length:Math.round(60*H/100)},(_,i)=>`<circle cx="${f1((i*37)%95+3)}" cy="${f1(((i*53)%Math.max(10,H-8))+4)}" r=".33"/>`).join('')}</g>
-   ${mts}${tx}${rt}${pins}
-   ${mini?'':`<g transform="translate(${W-9} 11)"><circle r="5.5" fill="none" stroke="#5a3d22" stroke-width=".4"/><path d="M0 -6.5 L1.1 0 L0 6.5 L-1.1 0 Z" fill="#5a3d22"/><text y="-7.4" class="hjl" text-anchor="middle" style="font-style:normal">U</text></g>
-   <g transform="translate(5 ${f1(H-5)})"><rect width="${f1(barW)}" height="1.2" fill="#3b2412"/><text y="-1.3" class="hjs2">0</text><text x="${f1(barW)}" y="-1.3" class="hjs2" text-anchor="end">${M.km} km</text></g>
-   <text x="${W/2}" y="7" class="hjtt" text-anchor="middle">${esc(T(M.tt))}</text>`}
-   <rect x="1" y="1" width="${W-2}" height="${f1(H-2)}" fill="none" stroke="#6b4a2a" stroke-width="1.2"/><rect x="2.5" y="2.5" width="${W-5}" height="${f1(H-5)}" fill="none" stroke="#6b4a2a" stroke-width=".3"/>
-  </svg>`;
+/* ---------- Peta gaya atlas (gambar bukit sebenar + lapisan SVG). Tanpa zum; kawasan padat dibesarkan, bukan skala tepat. ---------- */
+const AM_LAY={ziarah:1,miqat:1,laluan:1};
+const AM_DIR=[L('utara','north'),L('timur laut','north-east'),L('timur','east'),L('tenggara','south-east'),L('selatan','south'),L('barat daya','south-west'),L('barat','west'),L('barat laut','north-west')];
+function amDir(a,b){ const dx=(b[0]-a[0])*Math.cos((a[1]+b[1])/2*Math.PI/180), dy=b[1]-a[1]; return T(AM_DIR[Math.round(((Math.atan2(dx,dy)*180/Math.PI+360)%360)/45)%8]); }
+const amKm=k=>k<10?k.toFixed(1):String(Math.round(k));
+function amDist(from,to,name){ const km=PK_KM(from,to); return S.lang==='en' ? `±${amKm(km)} km ${amDir(from,to)} of ${name}` : `±${amKm(km)} km arah ${amDir(from,to)} dari ${name}`; }
+const HJ_LL=[[39.826,21.4225],[39.8497,21.377],[39.10,21.78],[39.06,22.30],[39.28,22.78],[39.6173,24.4393],[39.6046,24.4566],[39.6112,24.4672]];
+function amKind(id,i){ return id==='hijrah' ? (i===0||i===7?'city':'site') : PETA[id].pins[i].k; }
+function amLayer(id,i){ return amKind(id,i)==='miqat'?'miqat':'ziarah'; }
+function amTitle(id){ return id==='hijrah' ? T(L('Jalan Hijrah · 622M','The Hijrah Route · 622 CE')) : T(PETA[id].tt); }
+function amMap(id){
+  const Q=PETA_LAY[id], hasM=id!=='hijrah'&&PETA[id].pins.some(p=>p.k==='miqat');
+  const b=(l,t)=>`<button data-aml="${l}" class="${AM_LAY[l]?'on':''}">${t}</button>`;
+  return `<div class="amlay">${b('ziarah',id==='hijrah'?'📍 '+T(L('Hentian','Stops')):'📍 '+T(L('Ziarah','Places')))}${hasM?b('miqat','🔷 Miqat'):''}${Q.route?b('laluan','〰️ '+T(L('Laluan','Route'))):''}</div>
+   <div class="amap" id="amap"><img src="${fotoSrc(Q.img)}" width="${Q.W}" height="${Q.H}" alt="${esc(amTitle(id))}"><svg id="amov" viewBox="0 0 ${Q.W} ${Q.H}" role="img" aria-label="${esc(amTitle(id))}"></svg></div>`;
 }
+function amDraw(id, sel, cam){
+  const Q=PETA_LAY[id], W=Q.W, H=Q.H, en=S.lang==='en'?1:0, svg=$('#amov'); if(!svg) return; let h='';
+  if(Q.route&&AM_LAY.laluan){ const d='M'+Q.route.map(p=>p.join(' ')).join(' L');
+    h+=`<path d="${d}" class="amr0"/><path d="${d}" class="amr"/>`;
+    if(Q.rl) h+=`<text class="amlb amrl" x="${Q.rl[2]}" y="${Q.rl[3]}" text-anchor="middle" font-size="32">${esc(Q.rl[en])}</text>`; }
+  Q.areas.forEach(a=>{ const [tb,te,x,y,rot,c,fs,dx,dy]=a, t=en?te:tb;
+    h+= c==='town' ? `<circle cx="${dx}" cy="${dy}" r="7" class="amdot"/><text class="amar town" x="${x+14}" y="${y+12}" font-size="${fs}">${esc(t)}</text>`
+      : `<text class="amar ${c}" x="${x}" y="${y}" text-anchor="middle" font-size="${fs}"${rot?` transform="rotate(${rot} ${x} ${y})"`:''}>${esc(t)}</text>`; });
+  let pH='', lH='';
+  Q.pins.forEach((p,i)=>{ if(i!==sel && !AM_LAY[amLayer(id,i)]) return; const [x,y]=p, k=amKind(id,i), s=i===sel, n=i+1;
+    const r=k==='city'||k==='kaabah'?30:27, fs=+(r*1.1).toFixed(1); let mk='';
+    if(k==='kaabah') mk=`<circle cx="${x}" cy="${y}" r="${r+10}" class="amring"/><rect x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" class="amkb"/><text class="amn inv" x="${x}" y="${y+fs*.36}" font-size="${fs}">${n}</text>`;
+    else if(k==='miqat') mk=`<rect x="${x-r*.82}" y="${y-r*.82}" width="${(r*1.64).toFixed(1)}" height="${(r*1.64).toFixed(1)}" transform="rotate(45 ${x} ${y})" class="ammq"/><text class="amn mq" x="${x}" y="${y+fs*.34}" font-size="${(fs*.92).toFixed(1)}">${n}</text>`;
+    else mk=`${k==='city'?`<circle cx="${x}" cy="${y}" r="${r+9}" class="amring thin"/>`:''}<circle cx="${x}" cy="${y}" r="${r}" class="amc"/><text class="amn" x="${x}" y="${y+fs*.36}" font-size="${fs}">${n}</text>`;
+    pH+=`<g class="amp${s?' sel':''}" data-am="${i}">${s?`<circle cx="${x}" cy="${y}" r="${r+22}" class="amhalo"/>`:''}${mk}<circle cx="${x}" cy="${y}" r="${r+24}" fill="transparent"/></g>`;
+    const lb=p[4+en]; lH+=`<text class="amlb ${k}${s?' sel':''}" x="${lb[0]}" y="${lb[1]}" text-anchor="${({s:'start',e:'end',m:'middle'})[lb[2]]}" font-size="${lb[3]}">${esc(p[2+en])}</text>`; });
+  const tt=amTitle(id);
+  h+=pH+lH+`<rect x="${W/2-290}" y="16" width="580" height="66" class="amtt"/><text x="${W/2}" y="62" class="amttx" text-anchor="middle" font-size="40">${esc(tt)}</text>`
+   +`<g transform="translate(72 ${H-80})"><circle r="40" class="amcp"/><path d="M0 -34 L9 0 L0 34 L-9 0Z" fill="#2b1a0e"/><path d="M0 -34 L9 0 L-9 0Z" fill="#9b2a1a"/><text y="-50" text-anchor="middle" class="amlb" font-size="34">${en?'N':'U'}</text></g>`
+   +(cam?`<text id="amcam" font-size="76" text-anchor="middle" transform="translate(${cam[0].toFixed(1)} ${(cam[1]-40).toFixed(1)})">🐪</text>`:'');
+  svg.innerHTML=h;
+}
+function amBindLayers(redraw, onList){ $$('[data-aml]').forEach(b=>b.onclick=()=>{ const l=b.dataset.aml; AM_LAY[l]=AM_LAY[l]?0:1; b.classList.toggle('on',!!AM_LAY[l]); onList&&onList(); redraw(); }); }
+function amThumb(id){ return `<div class="pkth amth"><img src="${fotoSrc(PETA_LAY[id].img)}" alt="" loading="lazy"><span>${esc(amTitle(id))}</span></div>`; }
 
 function pkCard(id,i){
   const M=PETA[id], q=M.pins[i]; if(!q) return '';
   const km=PK_KM(M.o,[q.lo,q.la]); const zs=(q.zs||[]).map(zById).filter(Boolean);
-  const dist = km<0.3 ? '' : `<span class="chip">📏 ±${km<10?km.toFixed(1):Math.round(km)} km ${T(L('dari','from'))} ${esc(T(M.oName))} <small class="muted">(${T(L('garis lurus','straight line'))})</small></span>`;
+  const dist = km<0.3 ? '' : `<span class="chip">📏 ${amDist(M.o,[q.lo,q.la],esc(T(M.oName)))} <small class="muted">(${T(L('garis lurus','straight line'))})</small></span>`;
+  const moved = PETA_LAY[id].pins[i][6] ? `<div class="small muted" style="margin-top:6px">ℹ️ ${T(L('Di peta, nombor ini dianjak sedikit supaya tidak bertindih dengan tempat lain.','On the map this number is shifted slightly so it does not overlap other places.'))}</div>` : '';
   return `<div class="row" style="gap:8px;flex-wrap:wrap"><span class="chip on">${i+1}</span><b>${esc(T(q.n))}</b>${q.k==='miqat'?`<span class="chip">🔷 ${T(L('Miqat / Tanah Halal','Miqat / outside Haram'))}</span>`:''}</div>
    ${q.d?`<div class="small" style="margin-top:6px">${esc(T(q.d))}</div>`:zs[0]?`<div class="small" style="margin-top:6px">${esc(T(zs[0].lead))}</div>`:''}
-   <div style="margin-top:8px">${dist}</div>
-   ${(zs.length||q.go)?`<div class="pkz">${q.go?`<button class="btn sm" data-go="${q.go}">${q.go.includes('peta/')?'🗺️':'›'} ${T(L('Buka','Open'))} ${esc(T(q.n))}</button>`:''}${zs.map(z=>`<div class="srz" data-go="ziarah/p/${z.id}"><div class="srzp">${photo(z.f,z.e,'fill','')}</div><b>${esc(T(z.t))}</b></div>`).join('')}</div>`:''}`;
+   <div style="margin-top:8px">${dist}</div>${moved}
+   ${(zs.length||q.go)?`<div class="pkz">${q.go?`<button class="btn sm" data-go="${q.go}">${q.go.includes('peta/')?'🗺️':'›'} ${T(L('Buka','Open'))} ${esc(T(q.go.includes('peta/')?PETA[q.go.split('/').pop()].t:q.n))}</button>`:''}${zs.map(z=>`<div class="srz" data-go="ziarah/p/${z.id}"><div class="srzp">${photo(z.f,z.e,'fill','')}</div><b>${esc(T(z.t))}</b></div>`).join('')}</div>`:''}`;
 }
 
 function petaView(id){
   const M=PETA[id]; if(!M) return petaHome(); const R=ZREG.find(x=>x.id==='hijrah');
-  const key='_pk_'+id; const sel=S[key]??0;
-  after(()=>{ const setSel=i=>{ S[key]=i; $$('.pkp').forEach((g,j)=>g.classList.toggle('sel',i===j)); $$('.pkli').forEach((x,j)=>x.classList.toggle('on',i===j)); const c=$('#pkcard'); if(c) c.innerHTML=pkCard(id,i); };
-    $$('.pkp').forEach(g=>g.onclick=()=>setSel(+g.dataset.pk));
-    $$('.pkli').forEach((x,i)=>x.onclick=()=>{ setSel(i); $('#pkmap').scrollIntoView({behavior:'smooth',block:'nearest'}); });
-    setSel(sel); });
+  const key='_pk_'+id; const sel=Math.min(S[key]??0, M.pins.length-1);
+  after(()=>{ let cur=sel;
+    const dim=()=>$$('.pkli').forEach((x,j)=>x.classList.toggle('dim',!AM_LAY[amLayer(id,j)]));
+    const setSel=i=>{ cur=i; S[key]=i; amDraw(id,i); $$('.pkli').forEach((x,j)=>x.classList.toggle('on',i===j)); const c=$('#pkcard'); if(c) c.innerHTML=pkCard(id,i); bindAmPins(); };
+    const bindAmPins=()=>$$('#amov .amp').forEach(g=>g.onclick=()=>setSel(+g.dataset.am));
+    $$('.pkli').forEach((x,i)=>x.onclick=()=>{ setSel(i); $('#amap').scrollIntoView({behavior:'smooth',block:'nearest'}); });
+    amBindLayers(()=>setSel(cur),dim); dim(); setSel(sel); });
   const others=PETA_ORDER.filter(x=>x!==id);
   return `${zBar(R)}<div class="h1" style="margin:4px 0 8px">${M.e} ${esc(T(M.t))}</div>
-   <div class="hwrap2"><div class="hjcol"><div class="hjframe" id="pkmap">${kitabMap(id,sel,false)}</div>
+   <div class="hwrap2"><div class="hjcol">${amMap(id)}
      <div class="card" id="pkcard" style="border-color:var(--acc);margin-top:10px"></div>
-     <div class="small muted" style="text-align:center;margin-top:6px">${T(L('Kedudukan ikut koordinat sebenar (anggaran). Tekan nombor pada peta atau senarai.','Positions follow real coordinates (approximate). Tap a number on the map or in the list.'))}</div></div>
+     <div class="small muted" style="text-align:center;margin-top:6px">${T(L('Peta ikut arah sebenar, bukan skala tepat. Jarak sebenar ada dalam kad. Tekan nombor pada peta atau senarai.','The map follows real directions but is not to scale; real distances are in the card. Tap a number on the map or in the list.'))}</div></div>
    <div><div class="tipbox">${esc(T(M.d))}</div>
     <div class="tl stag pklist">${M.pins.map((q,i)=>`<div class="pkli tli ${q.k}"><span class="tln">${i+1}</span><div><b>${esc(T(q.n))}</b>${q.k==='miqat'?` <span class="small muted">🔷 ${T(L('miqat','miqat'))}</span>`:''}</div></div>`).join('')}</div></div></div>
    <div class="h2">🗺️ ${T(L('Peta lain','Other maps'))}</div><div class="pkgrid">${others.map(petaCard).join('')}${petaHijrahCard()}</div>`;
 }
-function petaCard(id){ const M=PETA[id]; return `<div class="pkcd" data-go="ziarah/peta/${id}"><div class="pkth">${kitabMap(id,-1,true)}</div><div class="at"><b>${M.e} ${esc(T(M.t))}</b><small>${M.pins.length} ${T(L('tempat','places'))}</small></div></div>`; }
-function petaHijrahCard(){ return `<div class="pkcd" data-go="ziarah/hijrah"><div class="pkth">${hijrahKitab(-1,true)}</div><div class="at"><b>🐪 ${T(L('Jalan Hijrah 622M','The Hijrah route, 622 CE'))}</b><small>${T(L('8 hentian · ±450 km','8 stops · ~450 km'))}</small></div></div>`; }
+function petaCard(id){ const M=PETA[id]; return `<div class="pkcd" data-go="ziarah/peta/${id}">${amThumb(id)}<div class="at"><b>${M.e} ${esc(T(M.t))}</b><small>${M.pins.length} ${T(L('tempat','places'))}</small></div></div>`; }
+function petaHijrahCard(){ return `<div class="pkcd" data-go="ziarah/hijrah">${amThumb('hijrah')}<div class="at"><b>🐪 ${T(L('Jalan Hijrah 622M','The Hijrah route, 622 CE'))}</b><small>${T(L('8 hentian · ±450 km','8 stops · ~450 km'))}</small></div></div>`; }
 function petaTeaser(){ return `<div class="pkgrid">${PETA_ORDER.map(petaCard).join('')}${petaHijrahCard()}</div>`; }
 function petaHome(){ const R=ZREG.find(x=>x.id==='hijrah'); return `${zBar(R)}<div class="h1" style="margin:4px 0 8px">🗺️ ${T(L('Peta & Hijrah','Maps & Hijrah'))}</div><div class="pkgrid">${PETA_ORDER.map(petaCard).join('')}${petaHijrahCard()}</div>`; }
+
+/* Hijrah: peta atlas baharu + unta (menggantikan hijrahView2 lama) */
+hijrahView2 = function(){
+  const Q=PETA_LAY.hijrah, N=HIJRAH.steps.length; const sel=Math.min(S._hj??0,N-1);
+  after(()=>{ let cur=sel, anim=null, cam=[...Q.pins[sel]];
+    const draw=()=>{ amDraw('hijrah',cur,cam); $$('#amov .amp').forEach(g=>g.onclick=()=>{ stop(); setSel(+g.dataset.am); }); };
+    const card=i=>{ const s=HIJRAH.steps[i]; const c=$('#hjcard'); if(!c) return;
+      const chips = i ? `<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap"><span class="chip">📏 ${amDist(HJ_LL[0],HJ_LL[i],'Makkah')}</span><span class="chip">↔ ±${amKm(PK_KM(HJ_LL[i-1],HJ_LL[i]))} km ${T(L('dari hentian','from stop'))} ${i}</span></div>` : '';
+      const mv = Q.pins[i][6] ? `<div class="small muted" style="margin-top:6px">ℹ️ ${T(L('Di peta, nombor ini dianjak sedikit supaya tidak bertindih.','On the map this number is shifted slightly to avoid overlap.'))}</div>` : '';
+      c.innerHTML=`<div class="row"><span class="chip on">${i+1}</span><b>${s.e} ${esc(T(s.t))}</b></div><div class="small" style="margin-top:6px">${esc(T(s.d))}</div>${chips}${mv}`; };
+    const setSel=(i,moveCam=true)=>{ cur=i; S._hj=i; if(moveCam) cam=[...Q.pins[i]]; $$('.hstep').forEach((x,j)=>x.classList.toggle('on',i===j)); card(i); draw(); };
+    const playTxt=()=>'▶ '+T(L('Perjalanan penuh','Full journey'));
+    const stop=()=>{ if(anim){ cancelAnimationFrame(anim); anim=null; const b=$('#hjPlay'); if(b) b.textContent=playTxt(); } };
+    $$('.hstep').forEach((x,i)=>x.onclick=()=>{ stop(); setSel(i); $('#amap').scrollIntoView({behavior:'smooth',block:'nearest'}); });
+    $('#hjPrev').onclick=()=>{ stop(); setSel(Math.max(0,cur-1)); };
+    $('#hjNext').onclick=()=>{ stop(); setSel(Math.min(N-1,cur+1)); };
+    amBindLayers(draw);
+    $('#hjPlay').onclick=()=>{ if(anim){ stop(); return; }
+      const pts=Q.route, seg=[0]; for(let i=1;i<pts.length;i++) seg.push(seg[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1])); const len=seg[seg.length-1];
+      const at=l=>{ let i=1; while(i<seg.length-1&&seg[i]<l) i++; const t=(l-seg[i-1])/((seg[i]-seg[i-1])||1); return [pts[i-1][0]+(pts[i][0]-pts[i-1][0])*t, pts[i-1][1]+(pts[i][1]-pts[i-1][1])*t]; };
+      const stopL=Q.pins.map(p=>{ let best=0,bd=1e18; for(let l=0;l<=len;l+=2){ const q=at(l), d=(q[0]-p[0])**2+(q[1]-p[1])**2; if(d<bd){bd=d;best=l;} } return best; });
+      const dur=15000, t0=performance.now(); $('#hjPlay').textContent='⏸ '+T(L('Berhenti','Stop')); setSel(0);
+      const step=t=>{ if(!$('#amov')){ anim=null; return; } const k=Math.min(1,(t-t0)/dur), l=k*len; cam=at(l); let c=0; stopL.forEach((s,i)=>{ if(l>=s-2) c=i; });
+        if(c!==cur) setSel(c,false); const e=$('#amcam'); if(e) e.setAttribute('transform',`translate(${cam[0].toFixed(1)} ${(cam[1]-40).toFixed(1)})`);
+        if(k<1) anim=requestAnimationFrame(step); else { anim=null; $('#hjPlay').textContent=playTxt(); } };
+      anim=requestAnimationFrame(step); };
+    setSel(sel);
+  });
+  const R=ZREG.find(x=>x.id==='hijrah');
+  return `${zBar(R)}<div class="h1" style="margin:4px 0 8px">🐪 ${T(L('Hijrah Rasulullah ﷺ','The Hijrah of the Prophet ﷺ'))}</div>
+   <div class="hwrap2"><div class="hjcol">${amMap('hijrah')}
+     <div class="segx hjbtn"><button id="hjPrev">◀ ${T(L('Sebelum','Prev'))}</button><button class="on" id="hjPlay">▶ ${T(L('Perjalanan penuh','Full journey'))}</button><button id="hjNext">${T(L('Seterus','Next'))} ▶</button></div>
+     <div class="card" id="hjcard" style="border-color:var(--acc)"></div>
+     <div class="small muted" style="text-align:center;margin-top:6px">${T(L('Peta ikut arah sebenar, bukan skala tepat; laluan tepat ialah anggaran ahli sirah.','The map follows real directions but is not to scale; the exact route is the sirah historians\' estimate.'))}</div></div>
+   <div><div class="tipbox">${esc(T(HIJRAH.intro))}</div>
+   <div class="tl stag">${HIJRAH.steps.map((s,i)=>`<div class="hstep tli"><span class="tln">${i+1}</span><div><b>${s.e} ${esc(T(s.t))}</b><div class="small">${esc(T(s.d))}</div></div></div>`).join('')}</div></div></div>
+   <div class="h2">🌱 ${T(L('Pengajaran','Lessons'))}</div><div class="card list">${HIJRAH.lesson.map(x=>`<div class="li"><span class="ic">✨</span><div>${esc(T(x))}</div></div>`).join('')}</div>
+   <div class="h2">📍 ${T(L('Tempat berkaitan','Related places'))}</div>
+   <div class="zrow">${['thur','quba','jumuah','abu-ayub','iziq'].map(zById).filter(Boolean).map(zCard).join('')}</div>
+   <div class="h2">🗺️ ${T(L('Peta lain','Other maps'))}</div><div class="pkgrid">${PETA_ORDER.map(petaCard).join('')}</div>`;
+};
 
 /* sambung laluan: #ziarah/peta, #ziarah/peta/<id> */
 const _ziarahV3 = VIEWS.ziarah;

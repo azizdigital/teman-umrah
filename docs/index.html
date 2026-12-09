@@ -7,7 +7,7 @@
 <meta name="description" content="Teman Umrah — panduan umrah interaktif offline: langkah demi langkah, doa, checklist, kaunter tawaf & saie, peta, kuiz dan tips jemaah.">
 <title>Teman Umrah</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3b2b'/%3E%3Crect x='18' y='20' width='28' height='28' fill='%23111'/%3E%3Crect x='18' y='26' width='28' height='4' fill='%23d9b45b'/%3E%3C/svg%3E">
-<style>@font-face{font-family:'DK IndoPak';src:url(fonts/DigitalKhattIndoPak.woff2) format('woff2');font-display:swap}
+<style>@font-face{font-family:'DK IndoPak';src:url(fonts/DigitalKhattIndoPak.woff2) format('woff2');font-display:swap}@font-face{font-family:'Fell';font-style:normal;src:url(fonts/IMFellEnglish-Regular.woff2) format('woff2');font-display:swap}@font-face{font-family:'Fell';font-style:italic;src:url(fonts/IMFellEnglish-Italic.woff2) format('woff2');font-display:swap}
 :root{
   --radius:18px; --radius-sm:12px;
   --ar-size:30px;
@@ -831,6 +831,134 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 .zbar .v3c{margin-left:auto;flex:none;border:1px solid var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--card));color:var(--tx);border-radius:999px;padding:7px 12px;font-weight:800;font-size:13px;cursor:pointer}
 .v3front{display:flex;gap:12px;align-items:center}
 .bt3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+
+/* ============ GARIS MASA KEHIDUPAN RASULULLAH ﷺ ============ */
+.srteaser{cursor:pointer;margin-top:12px;border:1px solid color-mix(in srgb,var(--acc) 45%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 14%,var(--card)),var(--card))}
+.srt-h{display:flex;align-items:center;gap:12px}.srt-h>div{flex:1}.srt-ic{font-size:30px}
+.srt-strip{display:flex;align-items:center;margin-top:12px}
+.srt-strip>b{flex:1;height:4px;background:var(--line);border-radius:4px}
+.srt-strip span{display:flex;flex-direction:column;align-items:center;gap:2px}
+.srt-strip i{font-style:normal;font-weight:800;font-size:13px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--pc);color:#fff;box-shadow:0 0 0 3px color-mix(in srgb,var(--pc) 30%,transparent)}
+.srt-strip small{font-size:13px;line-height:1}
+.srhero{margin:2px 0 4px}
+.srseg button{font-size:13.5px;padding:10px 6px}
+.srleg{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--tx2);margin:4px 0 12px}
+.srleg span{display:inline-flex;align-items:center;gap:5px}.srleg i{width:11px;height:11px;border-radius:50%;display:inline-block}
+/* paparan menegak */
+.srph{margin:0 0 18px}
+.srph-h{position:sticky;top:112px;z-index:4;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:color-mix(in srgb,var(--pc) 22%,var(--card));border:1px solid color-mix(in srgb,var(--pc) 55%,var(--line));margin-bottom:8px}
+.srph-h b{display:block;font-size:16px}.srph-h small{color:var(--tx2);font-size:12px}.srph-e{font-size:24px}
+.srv{position:relative}
+.srv::before{content:'';position:absolute;left:69px;top:0;bottom:0;width:4px;border-radius:4px;background:linear-gradient(var(--pc),color-mix(in srgb,var(--pc) 35%,transparent))}
+.sri{display:grid;grid-template-columns:48px 44px 1fr;align-items:start;cursor:pointer;padding:4px 0}
+.sra{text-align:right;padding-top:12px}.sra b{display:block;font-size:22px;line-height:1;color:var(--pc)}.sra small{font-size:10px;color:var(--tx3);text-transform:uppercase;letter-spacing:.5px}
+.sra.same b{opacity:.35}.sra.same small{visibility:hidden}
+.srdot{position:relative;z-index:1;justify-self:center;margin-top:8px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:16px;background:var(--card);border:3px solid var(--pc)}
+.src{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:2px 0 6px;transition:transform .15s,border-color .15s}
+.sri:hover .src,.sri:active .src{border-color:var(--pc);transform:translateX(2px)}
+.srm{font-size:11.5px;color:var(--tx3);font-weight:700}.srm span{font-weight:600}
+.src b{display:block;font-size:15px;margin:2px 0}
+.src p{margin:0;font-size:13px;color:var(--tx2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.srb{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.srb span{font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:99px;background:var(--card2);border:1px solid var(--line)}
+.srb .kh{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 50%,var(--line))}
+/* paparan ular */
+.snk{--r:52px;padding:6px calc(var(--r) / 2 + 4px) 4px;margin-bottom:12px}
+.snr{position:relative;display:grid;grid-template-columns:repeat(var(--n),1fr);height:118px}
+.snr.rev{direction:rtl}.snr.rev>*{direction:ltr}
+.snr::before{content:'';position:absolute;top:31px;height:6px;left:calc(50% / var(--n));right:calc(50% / var(--n));background:var(--line);border-radius:6px}
+.snr.last::before{right:auto;width:calc((var(--k) - 1) * 100% / var(--n))}
+.snr.last.rev::before{left:auto;right:calc(50% / var(--n))}
+.snr.tr::after,.snr.tl::after{content:'';position:absolute;top:31px;width:calc(var(--r) / 2);height:118px;border:6px solid var(--line);box-sizing:border-box}
+.snr.tr::after{right:calc(50% / var(--n) - var(--r) / 2 + 3px);border-left:none;border-radius:0 60px 60px 0}
+.snr.tl::after{left:calc(50% / var(--n) - var(--r) / 2 + 3px);border-right:none;border-radius:60px 0 0 60px}
+.snc{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;cursor:pointer;padding:0 2px;text-align:center}
+.snb{position:relative;width:46px;height:46px;margin-top:11px;border-radius:50%;display:grid;place-items:center;background:var(--pc);color:#fff;border:3px solid var(--bg);box-shadow:0 0 0 2px var(--pc);transition:transform .15s}
+.snc:hover .snb,.snc:active .snb{transform:scale(1.12)}
+.snb b{font-size:17px}.snb u{position:absolute;top:-8px;right:-8px;text-decoration:none;font-size:13px}
+.sne{font-size:15px;line-height:1;margin-top:3px}
+.snc small{font-size:10.5px;line-height:1.2;color:var(--tx2);margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.snp{position:absolute;top:-6px;font-style:normal;font-size:9.5px;font-weight:800;color:var(--pc);white-space:nowrap;text-transform:uppercase;letter-spacing:.4px}
+/* kad butiran */
+.srsheet .srs-top{display:flex;gap:12px;align-items:center}
+.srs-e{font-size:30px;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--pc) 22%,var(--card2));border:2px solid var(--pc)}
+.srs-ph{font-size:12px;font-weight:700;color:var(--pc)}
+.srs-when{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.srs-when>div{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
+.srs-when b{display:block;font-size:16px}.srs-when small{font-size:11px;color:var(--tx3)}
+.srs-when>div:first-child b{color:var(--pc);font-size:20px}
+.srs-d{font-size:15px;line-height:1.6;margin:0 0 6px}
+.h3s{font-weight:800;font-size:14px;margin:14px 0 8px}
+.srs-z{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.srz{cursor:pointer;border-radius:12px;overflow:hidden;background:var(--card2);border:1px solid var(--line)}
+.srzp{position:relative;height:84px;overflow:hidden}.srzp .hmini{position:absolute;inset:0;width:auto;border-radius:0}.srzp .hmini svg{width:100%;height:100%}.srz b{display:block;font-size:12.5px;padding:6px 8px;line-height:1.3}
+.srz-go .phfb{background:color-mix(in srgb,#e07b2a 25%,var(--card2))}
+.srs-src{display:flex;flex-wrap:wrap;gap:6px}
+.srs-src span{font-size:12.5px;padding:5px 10px;border-radius:99px;background:var(--card2);border:1px solid var(--line)}
+@media (min-width:760px){ .srv::before{left:85px} .sri{grid-template-columns:64px 44px 1fr} .src p{-webkit-line-clamp:3} }
+
+/* ============ BAB PETA (Arab Saudi · Makkah · Madinah) ============ */
+.pkm .pkland{fill:#efdcae;stroke:#6b4a2a;stroke-width:.35;stroke-dasharray:1.4 .9}
+.pkm .pklava{fill:#5b4a3a;opacity:.18}
+.pkm .pkp{cursor:pointer}
+.pkm .pkp circle,.pkm .pkp rect{fill:#7a2e1d;stroke:#f3e2b8;stroke-width:.5}
+.pkm .pkp.city circle{fill:#5a3d22}
+.pkm .pkp.kaabah circle{fill:#1d1d1d;stroke:#d9b45b;stroke-width:.7}
+.pkm .pkp.miqat rect{fill:#2f6f8f}
+.pkm .pkp.sel circle,.pkm .pkp.sel rect{fill:#b3261e;stroke:#fff;stroke-width:.7}
+.pkm .pkn{fill:#f3e2b8;font-weight:800;text-anchor:middle;pointer-events:none;font-family:system-ui,sans-serif}
+.pkm .pkl{font-size:2.7px;font-family:Georgia,"Times New Roman",serif;font-style:italic;fill:#3b2412;paint-order:stroke;stroke:#f1deb0;stroke-width:.6px}
+.pkm .pkl.city,.pkm .pkl.kaabah{font-size:3.2px;font-weight:700;font-style:normal}
+.pkm .pkl.miqat{fill:#1f4f66;font-size:2.4px}
+.pkm .pkcty{font-size:2.6px;font-family:Georgia,serif;letter-spacing:.4px;fill:#6b4a2a;opacity:.85}
+.pkm .pkreg{font-size:3.2px;font-family:Georgia,serif;font-style:italic;fill:#6b4a2a;opacity:.75}
+.pkm .pksea{font-size:3.6px;font-family:Georgia,serif;font-style:italic;fill:#3d5a66}
+.pkm .pkroute{fill:none;stroke:#7a2e1d;stroke-width:.6;stroke-dasharray:1.6 1.1;stroke-linecap:round;opacity:.8}
+.pkm .pkroute.kh{stroke:#5a3d22;stroke-width:.9;stroke-dasharray:.6 .6}
+.pkm.mini .pkroute{stroke-width:1}
+.pkgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:700px){.pkgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pkcd{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:transform .15s}
+.pkcd:active{transform:scale(.98)}
+.pkth{height:118px;overflow:hidden;background:#d9b97f;display:flex;align-items:center;justify-content:center}
+.pkth svg{width:100%;height:100%;object-fit:cover}
+.pkcd .at{padding:8px 10px 10px;border-top:3px solid #e07b2a}.pkcd .at b{display:block;font-size:13.5px;line-height:1.25}.pkcd .at small{color:var(--tx3);font-size:12px}
+.pkz{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:10px}
+.pkz .btn{grid-column:1/-1}
+.pklist .pkli{cursor:pointer;border-radius:10px;transition:background .15s}
+.pklist .pkli.on{background:color-mix(in srgb,var(--acc) 16%,transparent)}
+.pklist .pkli.miqat .tln{background:#2f6f8f}
+.pkcta{display:flex;align-items:center;gap:12px;cursor:pointer;border-color:color-mix(in srgb,var(--acc) 50%,var(--line))}.pkcta>span:first-child{font-size:26px}.pkcta>div{flex:1}
+.pkm .pkrl{font-size:2.4px;font-family:Georgia,serif;font-style:italic;fill:#7a2e1d;paint-order:stroke;stroke:#f1deb0;stroke-width:.5px}
+/* ---------- Peta gaya atlas (Peta & Hijrah) ---------- */
+.amlay{display:flex;gap:6px;flex-wrap:wrap;max-width:620px;margin:0 auto 8px}
+.amlay button{padding:6px 11px;border-radius:99px;border:1px solid var(--line);background:var(--card2);color:var(--tx);font-weight:700;font-size:12.5px;cursor:pointer;opacity:.55}
+.amlay button.on{opacity:1;border-color:var(--acc)}
+.amap{position:relative;max-width:620px;margin:0 auto;border:3px double #6b4a2a;border-radius:12px;overflow:hidden;background:#e9dcb6;box-shadow:var(--shadow);user-select:none;-webkit-user-select:none}
+.amap img{display:block;width:100%;height:auto}
+.amap svg{position:absolute;inset:0;width:100%;height:100%}
+.amap .amp{cursor:pointer}
+.amap .amlb{font-family:Fell,Georgia,"Times New Roman",serif;font-style:italic;fill:#2b1a0e;stroke:rgba(244,234,204,.95);stroke-width:10px;paint-order:stroke;stroke-linejoin:round;pointer-events:none}
+.amap .amlb.city,.amap .amlb.kaabah{font-style:normal;font-variant:small-caps;letter-spacing:.04em}
+.amap .amlb.miqat{fill:#1f4f66}.amap .amlb.sel{font-weight:700}
+.amap .amrl{fill:#9b2a1a;stroke-width:9px}
+.amap .amar{font-family:Fell,Georgia,serif;fill:rgba(60,38,20,.85);stroke:rgba(244,234,204,.7);stroke-width:8px;paint-order:stroke;letter-spacing:.3em;pointer-events:none}
+.amap .amar.sea{fill:rgba(40,70,95,.8);font-style:italic;letter-spacing:.35em}.amap .amar.reg{font-style:italic;letter-spacing:.25em}
+.amap .amar.town{font-style:italic;letter-spacing:.03em;fill:#2b1a0e;stroke-width:9px}.amap .amdot{fill:#2b1a0e}
+.amap .amr0{fill:none;stroke:rgba(244,234,204,.85);stroke-width:20;stroke-linecap:round;stroke-linejoin:round}
+.amap .amr{fill:none;stroke:#9b2a1a;stroke-width:8;stroke-dasharray:28 16;stroke-linecap:round;stroke-linejoin:round}
+.amap .amc{fill:#f4eacc;stroke:#2b1a0e;stroke-width:5}.amap .amring{fill:none;stroke:#2b1a0e;stroke-width:4}.amap .amring.thin{stroke-width:3.5}
+.amap .amkb{fill:#2b1a0e}.amap .ammq{fill:#f4eacc;stroke:#1f4f66;stroke-width:5}
+.amap .amn{font-family:Georgia,"Times New Roman",serif;font-weight:700;fill:#2b1a0e;text-anchor:middle;pointer-events:none}
+.amap .amn.inv{fill:#f4eacc}.amap .amn.mq{fill:#1f4f66}
+.amap .amhalo{fill:rgba(155,42,26,.2);stroke:#9b2a1a;stroke-width:6}
+.amap .amtt{fill:rgba(244,234,204,.88);stroke:#6b4a2a;stroke-width:3}.amap .amttx{font-family:Fell,Georgia,serif;fill:#2b1a0e;letter-spacing:2px}
+.amap .amcp{fill:rgba(244,234,204,.9);stroke:#2b1a0e;stroke-width:3}
+.amap #amcam{pointer-events:none}
+.pkli.dim{opacity:.5}
+.pkth.amth{position:relative;display:block;background:#e9dcb6}
+.pkth.amth img{width:100%;height:100%;object-fit:cover;display:block}
+.pkth.amth span{position:absolute;left:4px;right:4px;bottom:6px;text-align:center;font-family:Fell,Georgia,serif;font-style:italic;color:#2b1a0e;font-size:14px;text-shadow:0 0 4px #f4eacc,0 0 6px #f4eacc,0 0 8px #f4eacc}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -856,7 +984,7 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 <nav class="bnav" id="bnav"></nav>
 <div class="modal" id="modal"><div class="sheet"><div class="grab"></div><div style="text-align:right"><button class="mini" id="closeSheet">✕</button></div><div id="sheetBody"></div></div></div>
 <div class="toast" id="toast"></div>
-<script>window.APP_BUILD="2.1.cb539e";</script>
+<script>window.APP_BUILD="2.1.f5d01c";</script>
 <script>/* L(bm,en) — teks dwibahasa */
 function L(bm,en){ return {bm, en: en ?? bm}; }
 
@@ -971,6 +1099,51 @@ const DOA = [
   rumi:'Nawaitu tawafal \'umrati lillahi ta\'ala.',
   m:L('Sahaja aku tawaf di Baitullah tujuh keliling, tawaf umrah kerana Allah Taala.','I intend the tawaf of Umrah, seven rounds around the House, for Allah.'),
   note:L('Niat cukup di dalam hati, dalam apa jua bahasa.','The intention in the heart, in any language, is enough.')},
+ {id:'tawaf-p1', cat:'haram', key:true,
+  t:L('Doa tawaf pusingan 1','Tawaf dua — round 1'),
+  ar:'سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. اللَّهُمَّ إِيمَانًا بِكَ، وَتَصْدِيقًا بِكِتَابِكَ، وَوَفَاءً بِعَهْدِكَ، وَاتِّبَاعًا لِسُنَّةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ وَالْمُعَافَاةَ الدَّائِمَةَ فِي الدِّينِ وَالدُّنْيَا وَالْآخِرَةِ، وَالْفَوْزَ بِالْجَنَّةِ وَالنَّجَاةَ مِنَ النَّارِ.',
+  rumi:'Subhanallah, walhamdulillah, wa la ilaha illallah, wallahu akbar. Wa la haula wa la quwwata illa billahil \'aliyyil \'azim. Wassalatu wassalamu \'ala Rasulillah sallallahu \'alaihi wa sallam. Allahumma imanan bika, wa tasdiqan bikitabika, wa wafa\'an bi\'ahdika, wattiba\'an lisunnati nabiyyika Muhammadin sallallahu \'alaihi wa sallam. Allahumma inni as\'alukal \'afwa wal \'afiyata wal mu\'afatad da\'imata fid dini wad dunya wal akhirah, wal fauza bil jannati wan najata minan nar.',
+  m:L('Maha Suci Allah, segala puji bagi Allah, tiada tuhan selain Allah, dan Allah Maha Besar. Tiada daya dan kekuatan kecuali dengan izin Allah Yang Maha Tinggi lagi Maha Agung. Selawat dan salam ke atas Rasulullah ﷺ. Ya Allah, aku bertawaf kerana beriman kepada-Mu, membenarkan kitab-Mu, menepati janji-Mu dan mengikut sunnah Nabi-Mu Muhammad ﷺ. Ya Allah, aku memohon kemaafan, kesihatan dan perlindungan yang berkekalan dalam agama, dunia dan akhirat, serta kejayaan memasuki syurga dan selamat daripada neraka.',
+      'Glory be to Allah, praise be to Allah, there is no god but Allah, and Allah is the Greatest. There is no power or strength except through Allah, the Most High, the Most Great. Blessings and peace upon the Messenger of Allah ﷺ. O Allah, I do this out of faith in You, belief in Your Book, fulfilment of Your covenant and following the Sunnah of Your Prophet Muhammad ﷺ. O Allah, I ask You for pardon, well-being and lasting protection in religion, this world and the Hereafter, success in attaining Paradise and safety from the Fire.'),
+  note:L('Doa pusingan 1–7 ialah susunan ulama yang lazim dibaca mutawwif bersama rombongan. Tiada doa khusus bagi setiap pusingan yang sahih daripada Nabi ﷺ. Ia sunat, bukan syarat sah tawaf. Baca mana yang sempat, atau berdoalah dengan doa sendiri, berzikir atau membaca al-Quran.','The round 1–7 duas are a scholarly compilation commonly recited by mutawwifs with their groups. No specific dua for each round is authentically reported from the Prophet ﷺ. They are recommended, not a condition of tawaf. Read what you can, or make your own dua, dhikr or Qur\'an recitation.')},
+ {id:'tawaf-p2', cat:'haram',
+  t:L('Doa tawaf pusingan 2','Tawaf dua — round 2'),
+  ar:'اللَّهُمَّ إِنَّ هَذَا الْبَيْتَ بَيْتُكَ، وَالْحَرَمَ حَرَمُكَ، وَالْأَمْنَ أَمْنُكَ، وَالْعَبْدَ عَبْدُكَ، وَأَنَا عَبْدُكَ وَابْنُ عَبْدِكَ، وَهَذَا مَقَامُ الْعَائِذِ بِكَ مِنَ النَّارِ، فَحَرِّمْ لُحُومَنَا وَبَشَرَتَنَا عَلَى النَّارِ. اللَّهُمَّ حَبِّبْ إِلَيْنَا الْإِيمَانَ وَزَيِّنْهُ فِي قُلُوبِنَا، وَكَرِّهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ، وَاجْعَلْنَا مِنَ الرَّاشِدِينَ. اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ. اللَّهُمَّ ارْزُقْنِي الْجَنَّةَ بِغَيْرِ حِسَابٍ.',
+  rumi:'Allahumma inna hazal baita baituka, wal harama haramuka, wal amna amnuka, wal \'abda \'abduka, wa ana \'abduka wabnu \'abdika, wa haza maqamul \'a\'izi bika minan nar, faharrim luhumana wa basyaratana \'alan nar. Allahumma habbib ilainal imana wa zayyinhu fi qulubina, wa karrih ilainal kufra wal fusuqa wal \'isyan, waj\'alna minar rasyidin. Allahumma qini \'azabaka yauma tab\'athu \'ibadak. Allahummarzuqniyal jannata bighairi hisab.',
+  m:L('Ya Allah, sesungguhnya rumah ini rumah-Mu, tanah haram ini tanah haram-Mu, keamanan ini keamanan-Mu, dan hamba ini hamba-Mu. Aku hamba-Mu dan anak kepada hamba-Mu, dan inilah tempat orang yang berlindung kepada-Mu daripada neraka, maka haramkanlah daging dan kulit kami daripada api neraka. Ya Allah, jadikanlah kami cinta kepada iman dan hiasilah ia dalam hati kami, jadikanlah kami benci kepada kekufuran, kefasikan dan maksiat, dan jadikanlah kami orang yang mendapat petunjuk. Ya Allah, peliharalah aku daripada azab-Mu pada hari Engkau membangkitkan hamba-hamba-Mu. Ya Allah, kurniakanlah aku syurga tanpa hisab.',
+      'O Allah, this House is Your House, this sanctuary is Your sanctuary, this safety is Your safety, and this servant is Your servant. I am Your servant, son of Your servant, and this is the place of one seeking refuge in You from the Fire, so forbid our flesh and skin to the Fire. O Allah, make faith beloved to us and adorn it in our hearts, make disbelief, sin and disobedience hateful to us, and make us among the rightly guided. O Allah, protect me from Your punishment on the day You resurrect Your servants. O Allah, grant me Paradise without reckoning.')},
+ {id:'tawaf-p3', cat:'haram',
+  t:L('Doa tawaf pusingan 3','Tawaf dua — round 3'),
+  ar:'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الشَّكِّ وَالشِّرْكِ وَالشِّقَاقِ وَالنِّفَاقِ وَسُوءِ الْأَخْلَاقِ وَسُوءِ الْمَنْظَرِ وَالْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ وَالْوَلَدِ. اللَّهُمَّ إِنِّي أَسْأَلُكَ رِضَاكَ وَالْجَنَّةَ، وَأَعُوذُ بِكَ مِنْ سَخَطِكَ وَالنَّارِ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ فِتْنَةِ الْقَبْرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ.',
+  rumi:'Allahumma inni a\'uzu bika minasy syakki wasy syirki wasy syiqaqi wan nifaqi wa su\'il akhlaq, wa su\'il manzari wal munqalabi fil mali wal ahli wal walad. Allahumma inni as\'aluka ridaka wal jannah, wa a\'uzu bika min sakhatika wan nar. Allahumma inni a\'uzu bika min fitnatil qabr, wa a\'uzu bika min fitnatil mahya wal mamat.',
+  m:L('Ya Allah, aku berlindung kepada-Mu daripada keraguan, syirik, perpecahan, kemunafikan dan akhlak yang buruk, serta daripada pemandangan yang buruk dan kepulangan yang menyedihkan pada harta, keluarga dan anak-anak. Ya Allah, aku memohon keredaan-Mu dan syurga, dan aku berlindung kepada-Mu daripada kemurkaan-Mu dan neraka. Ya Allah, aku berlindung kepada-Mu daripada fitnah kubur, dan daripada fitnah kehidupan dan kematian.',
+      'O Allah, I seek refuge in You from doubt, shirk, discord, hypocrisy and bad character, and from distressing sights and an unhappy return regarding wealth, family and children. O Allah, I ask You for Your pleasure and Paradise, and seek refuge in You from Your anger and the Fire. O Allah, I seek refuge in You from the trial of the grave, and from the trials of life and death.')},
+ {id:'tawaf-p4', cat:'haram',
+  t:L('Doa tawaf pusingan 4','Tawaf dua — round 4'),
+  ar:'اللَّهُمَّ اجْعَلْهُ حَجًّا مَبْرُورًا، وَسَعْيًا مَشْكُورًا، وَذَنْبًا مَغْفُورًا، وَعَمَلًا صَالِحًا مَقْبُولًا، وَتِجَارَةً لَنْ تَبُورَ. يَا عَالِمَ مَا فِي الصُّدُورِ، أَخْرِجْنِي يَا اللَّهُ مِنَ الظُّلُمَاتِ إِلَى النُّورِ. اللَّهُمَّ إِنِّي أَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ. رَبِّ قَنِّعْنِي بِمَا رَزَقْتَنِي، وَبَارِكْ لِي فِيمَا أَعْطَيْتَنِي، وَاخْلُفْ عَلَيَّ كُلَّ غَائِبَةٍ لِي مِنْكَ بِخَيْرٍ.',
+  rumi:'Allahummaj\'alhu hajjan mabrura, wa sa\'yan masykura, wa zanban maghfura, wa \'amalan salihan maqbula, wa tijaratan lan tabur. Ya \'alima ma fis sudur, akhrijni ya Allah minaz zulumati ilan nur. Allahumma inni as\'aluka mujibati rahmatik, wa \'aza\'ima maghfiratik, was salamata min kulli ithm, wal ghanimata min kulli birr, wal fauza bil jannah, wan najata minan nar. Rabbi qanni\'ni bima razaqtani, wa barik li fima a\'taitani, wakhluf \'alayya kulla gha\'ibatin li minka bikhair.',
+  m:L('Ya Allah, jadikanlah ia ibadah yang mabrur, usaha yang diterima, dosa yang diampunkan, amal soleh yang diterima, dan perniagaan yang tidak akan rugi. Wahai Tuhan yang mengetahui isi hati, keluarkanlah aku, ya Allah, daripada kegelapan kepada cahaya. Ya Allah, aku memohon perkara-perkara yang mendatangkan rahmat-Mu dan keampunan-Mu, selamat daripada segala dosa, beroleh setiap kebaikan, berjaya memasuki syurga dan selamat daripada neraka. Wahai Tuhanku, jadikanlah aku reda dengan rezeki yang Engkau berikan, berkatilah apa yang Engkau kurniakan, dan gantikanlah setiap yang luput daripadaku dengan kebaikan daripada-Mu.',
+      'O Allah, make it an accepted pilgrimage, a rewarded effort, a forgiven sin, an accepted righteous deed, and a trade that will never fail. O Knower of what is in the hearts, bring me out, O Allah, from darkness into light. O Allah, I ask You for what brings Your mercy and Your forgiveness, safety from every sin, a share of every good, success in Paradise and safety from the Fire. My Lord, make me content with what You have provided, bless me in what You have given, and replace everything I have lost with good from You.'),
+  note:L('"Hajjan mabrura" (haji yang mabrur) dibaca seperti asal. Sesetengah buku menggantikannya dengan "\'umratan mabrurah" (عُمْرَةً مَبْرُورَةً) ketika tawaf umrah.','"Hajjan mabrura" is read as is; some books replace it with "\'umratan mabrurah" (an accepted umrah) during an umrah tawaf.')},
+ {id:'tawaf-p5', cat:'haram',
+  t:L('Doa tawaf pusingan 5','Tawaf dua — round 5'),
+  ar:'اللَّهُمَّ أَظِلَّنِي تَحْتَ ظِلِّ عَرْشِكَ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّكَ، وَلَا بَاقِيَ إِلَّا وَجْهُكَ، وَاسْقِنِي مِنْ حَوْضِ نَبِيِّكَ سَيِّدِنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَرْبَةً هَنِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا. اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ مِنْهُ نَبِيُّكَ سَيِّدُنَا مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا اسْتَعَاذَكَ مِنْهُ نَبِيُّكَ سَيِّدُنَا مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَنَعِيمَهَا وَمَا يُقَرِّبُنِي إِلَيْهَا مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ عَمَلٍ، وَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا يُقَرِّبُنِي إِلَيْهَا مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ عَمَلٍ.',
+  rumi:'Allahumma azillani tahta zilli \'arsyika yauma la zilla illa zilluk, wa la baqiya illa wajhuk, wasqini min haudi nabiyyika sayyidina Muhammadin sallallahu \'alaihi wa sallam syarbatan hani\'atan la nazma\'u ba\'daha abada. Allahumma inni as\'aluka min khairi ma sa\'alaka minhu nabiyyuka sayyiduna Muhammadun sallallahu \'alaihi wa sallam, wa a\'uzu bika min syarri masta\'azaka minhu nabiyyuka sayyiduna Muhammadun sallallahu \'alaihi wa sallam. Allahumma inni as\'alukal jannata wa na\'imaha wa ma yuqarribuni ilaiha min qaulin au fi\'lin au \'amal, wa a\'uzu bika minan nari wa ma yuqarribuni ilaiha min qaulin au fi\'lin au \'amal.',
+  m:L('Ya Allah, naungilah aku di bawah naungan Arasy-Mu pada hari tiada naungan selain naungan-Mu dan tiada yang kekal selain Zat-Mu. Berilah aku minum dari telaga Nabi-Mu, junjungan kami Muhammad ﷺ, seteguk yang lazat yang tidak akan dahaga selepasnya selama-lamanya. Ya Allah, aku memohon kebaikan yang dipohon oleh Nabi-Mu Muhammad ﷺ, dan berlindung daripada keburukan yang Nabi-Mu mohon perlindungan daripadanya. Ya Allah, aku memohon syurga dan nikmatnya serta setiap perkataan, perbuatan atau amalan yang mendekatkan aku kepadanya, dan aku berlindung kepada-Mu daripada neraka serta setiap perkataan, perbuatan atau amalan yang mendekatkan aku kepadanya.',
+      'O Allah, shade me beneath the shade of Your Throne on the day there is no shade but Yours and nothing remains but Your Face. Let me drink from the pool of Your Prophet, our master Muhammad ﷺ, a pleasant drink after which we never thirst again. O Allah, I ask You for the good that Your Prophet Muhammad ﷺ asked of You, and seek refuge from the evil he sought refuge from. O Allah, I ask You for Paradise and its bliss and every word, deed or act that brings me near it, and seek refuge in You from the Fire and every word, deed or act that brings me near it.')},
+ {id:'tawaf-p6', cat:'haram',
+  t:L('Doa tawaf pusingan 6','Tawaf dua — round 6'),
+  ar:'اللَّهُمَّ إِنَّ لَكَ عَلَيَّ حُقُوقًا كَثِيرَةً فِيمَا بَيْنِي وَبَيْنَكَ، وَحُقُوقًا كَثِيرَةً فِيمَا بَيْنِي وَبَيْنَ خَلْقِكَ. اللَّهُمَّ مَا كَانَ لَكَ فَاغْفِرْهُ لِي، وَمَا كَانَ لِخَلْقِكَ فَتَحَمَّلْهُ عَنِّي، وَأَغْنِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَبِطَاعَتِكَ عَنْ مَعْصِيَتِكَ، وَبِفَضْلِكَ عَمَّنْ سِوَاكَ، يَا وَاسِعَ الْمَغْفِرَةِ. اللَّهُمَّ إِنَّ بَيْتَكَ عَظِيمٌ، وَوَجْهَكَ كَرِيمٌ، وَأَنْتَ يَا اللَّهُ حَلِيمٌ كَرِيمٌ عَظِيمٌ، تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي.',
+  rumi:'Allahumma inna laka \'alayya huquqan kathiratan fima baini wa bainak, wa huquqan kathiratan fima baini wa baina khalqik. Allahumma ma kana laka faghfirhu li, wa ma kana likhalqika fatahammalhu \'anni, wa aghnini bihalalika \'an haramik, wa bita\'atika \'an ma\'siyatik, wa bifadlika \'amman siwak, ya wasi\'al maghfirah. Allahumma inna baitaka \'azim, wa wajhaka karim, wa anta ya Allah halimun karimun \'azim, tuhibbul \'afwa fa\'fu \'anni.',
+  m:L('Ya Allah, sesungguhnya banyak hak-Mu ke atasku dalam urusan antara aku dengan-Mu, dan banyak hak dalam urusan antara aku dengan makhluk-Mu. Ya Allah, apa yang menjadi hak-Mu, ampunkanlah untukku, dan apa yang menjadi hak makhluk-Mu, tanggunglah ia bagiku. Cukupkanlah aku dengan yang halal daripada yang haram, dengan ketaatan daripada maksiat, dan dengan kurnia-Mu daripada bergantung kepada selain-Mu, wahai Tuhan yang luas keampunan-Nya. Ya Allah, sesungguhnya rumah-Mu agung, Zat-Mu mulia, dan Engkau, ya Allah, Maha Penyabar, Maha Pemurah lagi Maha Agung. Engkau suka memaafkan, maka maafkanlah aku.',
+      'O Allah, You have many rights over me between me and You, and many rights between me and Your creation. O Allah, whatever is Your right, forgive it for me, and whatever is Your creation\'s right, bear it on my behalf. Suffice me with what is lawful instead of what is unlawful, with obedience instead of disobedience, and with Your grace instead of anyone else, O Vast in Forgiveness. O Allah, Your House is great, Your Face is noble, and You, O Allah, are Forbearing, Generous and Great; You love to pardon, so pardon me.')},
+ {id:'tawaf-p7', cat:'haram',
+  t:L('Doa tawaf pusingan 7','Tawaf dua — round 7'),
+  ar:'اللَّهُمَّ إِنِّي أَسْأَلُكَ إِيمَانًا كَامِلًا، وَيَقِينًا صَادِقًا، وَرِزْقًا وَاسِعًا، وَقَلْبًا خَاشِعًا، وَلِسَانًا ذَاكِرًا، وَحَلَالًا طَيِّبًا، وَتَوْبَةً قَبْلَ الْمَوْتِ، وَمَغْفِرَةً وَرَحْمَةً بَعْدَ الْمَوْتِ، وَالْعَفْوَ عِنْدَ الْحِسَابِ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ. رَبِّ زِدْنِي عِلْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ.',
+  rumi:'Allahumma inni as\'aluka imanan kamila, wa yaqinan sadiqa, wa rizqan wasi\'a, wa qalban khasyi\'a, wa lisanan zakira, wa halalan tayyiba, wa taubatan qablal maut, wa maghfiratan wa rahmatan ba\'dal maut, wal \'afwa \'indal hisab, wal fauza bil jannah, wan najata minan nar, birahmatika ya \'Azizu ya Ghaffar. Rabbi zidni \'ilman wa alhiqni bis salihin.',
+  m:L('Ya Allah, aku memohon iman yang sempurna, keyakinan yang benar, rezeki yang luas, hati yang khusyuk, lidah yang sentiasa berzikir, rezeki halal yang baik, taubat sebelum mati, keampunan dan rahmat selepas mati, kemaafan ketika hisab, kejayaan memasuki syurga dan selamat daripada neraka, dengan rahmat-Mu, wahai Tuhan Yang Maha Perkasa lagi Maha Pengampun. Wahai Tuhanku, tambahkanlah ilmuku dan himpunkanlah aku bersama orang-orang yang soleh.',
+      'O Allah, I ask You for perfect faith, true certainty, abundant provision, a humble heart, a tongue that remembers You, good lawful earnings, repentance before death, forgiveness and mercy after death, pardon at the reckoning, success in Paradise and safety from the Fire — by Your mercy, O Mighty, O Forgiving. My Lord, increase me in knowledge and join me with the righteous.'),
+  note:L('Selepas pusingan ke-7, teruskan ke Multazam (jika mampu) dan solat sunat tawaf di belakang Maqam Ibrahim atau di mana-mana dalam masjid.','After the 7th round, go to the Multazam (if possible) and pray the two rak\'ahs of tawaf behind the Station of Ibrahim or anywhere in the mosque.')},
  {id:'rukun-yamani', cat:'haram', audio:'doa-rukun-yamani', key:true,
   t:L('Antara Rukun Yamani & Hajar Aswad','Between the Yemeni Corner & Black Stone'),
   quran:{img:'q-2-201.png', ref:'Al-Baqarah 2:201'},
@@ -1727,7 +1900,7 @@ const FOTO_TIP = {persiapan:'tips-persiapan.jpg', makkah:'tips-makkah.jpg', madi
 const FOTO_MOD = 'mod-tanah-suci.jpg';
 
 /* Kredit foto (dijana automatik) */
-const FOTO_CREDIT = [["doa-haram.jpg", "Mbasit", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid_al-Haram%2C_Mecca._Inside..jpg"], ["doa-ihram.jpg", "Omar Chatriwala of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Hajj_pilgrims_-_Flickr_-_Al_Jazeera_English.jpg"], ["doa-madinah.jpg", "Aymanzaid2", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Al_Masjid_an_Nabawi_2.jpg"], ["doa-saie.jpg", "Press Information Department", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Prime_Minister_Sheikh_Hasina_performing_Sai_at_Safa_Marwa_during_Umrah_pilgrimage_in_Mecca_Saudi_Arabia_2023-11-06_(PID-0012599).jpg"], ["doa-semua.jpg", "Basil D Soufi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Minarets_in_Makkah_(Mecca).jpg"], ["hero-3-makkah-malam.jpg", "Ariandra 03", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mecca.JPG"], ["hero-4-saie.jpg", "yousefmadari", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Safa_marwa.jpg"], ["step-1-ihram.jpg", "", "—", "Koleksi peribadi", ""], ["step-2-miqat.jpg", "Kaliper1", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid-u-Shajarah_courtyard.jpg"], ["step-3-perjalanan.jpg", "عمرو", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Makkah_highway_sign.jpg"], ["step-4-masuk-masjid.jpg", "Indonesiagood", "CC BY 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjidil_Haram_(Umroh_Ramadhan_2023)-11.jpg"], ["step-5-tawaf.jpg", "Muhammad Mahdi Karim at English Wikipedia and edited by MIck", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Kaaba_Mirror_like_(cropped).JPG"], ["step-6-maqam-zamzam.jpg", "Mohammed Adow of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Bottled_Zamzam_water_-_Flickr_-_Al_Jazeera_English.jpg"], ["step-7-saie.jpg", "Imam Khairul Annas", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%B3%D8%B9%D9%8A.jpg"], ["step-8-tahallul.jpg", "Fadi El Benni of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:After_casting_their_stones_the_first_day%2C_pilgrims_trim_(or_shave_if_they_are_men)_their_hair_and_remove_their_ihram_clothes._-_Flickr_-_Al_Jazeera_English.jpg"], ["tempat-baqi.jpg", "Saleh Al Hussain", "CC BY 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Al-Baqi_Cemetery_2021.jpg"], ["tempat-hajar-aswad.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Black_Stone.jpg"], ["tempat-hijr-ismail.jpg", "معتز توفيق اغبارية", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Hajr_Ismail%2C_Makkah.jpg"], ["tempat-jabal-nur.jpg", "King Eliot", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Jabl_e_Noor_2.jpg"], ["tempat-jabal-rahmah.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mount_Arafat3.jpg"], ["tempat-kubah-hijau.jpg", "Mardetanha", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjedolnabi5.JPG"], ["tempat-ladang-kurma.jpg", "Kerina yin", "CC0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Date_palm_with_fruits.jpg"], ["tempat-lampu-hijau.jpg", "Tahir mq", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mas'aa3.jpg"], ["tempat-maqam-ibrahim.jpg", "Ibrahim.ID", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Maqam_Ibrahim_2008.jpg"], ["tempat-marwah.jpg", "Aiman titi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Al-Marwah_2.JPG"], ["tempat-mimbar.jpg", "Bluemangoa2z at ml.wikipedia", "CC BY-SA 2.5", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Madeena_mimber.JPG"], ["tempat-mizab.jpg", "Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Last_call_for_Hajis_-_Flickr_-_Al_Jazeera_English.jpg"], ["tempat-multazam.jpg", "Unknown authorUnknown author", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Clinging_to_the_walls_of_the_Kaaba_in_search_of_an_answer_to_one's_prayers_(2025).jpg"], ["tempat-payung-nabawi.jpg", "King Eliot", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid_e_Nabawi_Courtyard_Umbrellas.jpg"], ["tempat-pintu-kaabah.jpg", "Saudi press Agency (SPA)", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Kaaba_Door%2C_Makkah_(2025).jpg"], ["tempat-qiblatain.jpg", "Muhammad Mahdi Karim at English Wikipedia", "CC BY-SA 2.5", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid_Qiblatain.jpg"], ["tempat-quba.jpg", "Kaliper1", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Quba_Mosque_(2024).jpg"], ["tempat-raudhah.jpg", "Unknown authorUnknown author", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:The_Rawda_in_the_Prophet's_Mosque_(2022)_(1).jpg"], ["tempat-rukun-yamani.jpg", "Benjamin Richter", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Kaaba.jpg"], ["tempat-safa.jpg", "Swerveut (talk)", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mount_Safa_Mecca.jpg"], ["tempat-uhud.jpg", "Bintladen", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Jabal-e-Uhud.jpg"], ["tips-duit.jpg", "Saudi Arabian Monetary Agency", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:1968_Saudi_10_Riyal.jpg"], ["tips-madinah.jpg", "Aymanzaid2", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A_%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81.jpg"], ["tips-makkah.jpg", "Fadi El Benni of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Abraj_Al_Bait_Under_Construction.jpg"], ["doa-harian.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/2HgHr60mWVo"], ["doa-perjalanan.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/rf6ywHVkrlY"], ["hero-1-kaabah.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/WuIroq-Q1hY"], ["hero-2-nabawi.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/rzzS0_pMsD0"], ["hero-5-doa.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/QhzQfD0ihnI"], ["mod-tanah-suci.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/IAwnp88Fz8Y"], ["step-9-selesai.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/OIdpkMcHKtI"], ["tips-hati.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/vCE_K7onxTk"], ["tips-keluarga.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/kPWfbe65lb4"], ["tips-persiapan.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/C-o9HNzQ_rA"], ["tips-semua.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/XykW1VgvTa4"], ["tips-sihat.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/JD7HT21Xlbk"], ["z-abi-qubais.jpg", "Adeeb Atwan", "CC BY 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMount_Abu_Kubais%2C_Ajyad%2C_Mecca_24231%2C_Saudi_Arabia_-_panoramio.jpg"], ["z-maktabah-makkah.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ASIte_of_the_birthplace_of_the_Prophet_Muhammad%2C_Mecca%2C_Saudi_Arabia_(2).jpg"], ["z-kunci-kaabah.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AKey_of_Kaaba%2C_Mamluk_period%2C_13th-14th_cent.%3B_Museum_of_Islamic_Art%2C_Doha%2C_Qatar.jpg"], ["z-gua-thur.jpg", "Abdul Razzaq Phulpot…", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AJabele_thor_-_panoramio.jpg"], ["z-namirah.jpg", "Ilhamnobi", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_al-Namira.jpg"], ["z-muzdalifah.jpg", "Arisdp", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AFajr_in_Muzdalifah.jpg"], ["z-mina.jpg", "Seeley International", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AHaji_pilgrimage_mina_tent_city.jpg"], ["z-khaif.jpg", "Bluemangoa2z at Malayalam Wikipedia", "CC BY-SA 2.5", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_khaif_mina.JPG"], ["z-baiah.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ABay'ah_Mosque1.jpg"], ["z-jamarat.jpg", "Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AThe_sprawling_Jamarat_bridge_-_Flickr_-_Al_Jazeera_English.jpg"], ["z-jiranah.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl_-_Jaranah_Mosque.jpg"], ["z-muzium.jpg", "Yasser.Bakhsh", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AThe_Two_Holy_Mosques_Architecture_Exhibition.jpg"], ["z-hudaibiah.jpg", "GusJuned", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AHudaibiyah_Mosque_-_panoramio_(cropped).jpg"], ["z-taif.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl-Hada_mountain_road%2C_al-Taif%2C_Saudi_Arabia_(4).jpg"], ["z-addas.jpg", "Dall2611", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D9%85%D8%B3%D8%AC%D9%80%D8%AF_%D8%B9%D8%AF%D8%A7%D8%B3.jpg"], ["z-qantara.jpg", "Fawaz alsharif", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AThe_Madhoun_Mosque.jpg"], ["z-ros.jpg", "وكالة الأنباء السعودية", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D8%AD%D8%B5%D8%A7%D8%AF_%D8%A7%D9%84%D9%88%D8%B1%D8%AF_%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9_%D8%B3%D9%86%D8%A9_2026%D9%85.jpg"], ["z-sail.jpg", "Abdelrhman 1990", "CC BY 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AQarnu_'l-Man%C4%81zil.jpg"], ["z-saqifah.jpg", "Imam Khairul Annas", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ASaqifah_Bani_Sa'idah_4.jpg"], ["z-ghamamah.jpg", "FaysaLBinDaruL", "CC BY 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMosque_of_Al-Ghamama_2026-05-13.jpg"], ["z-m-abubakar.jpg", "MohmmadRjab", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAbu_Bakr_Al-Siddiq_Mosque_in_Medina.jpg"], ["z-m-bilal.jpg", "Diego Delso", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMezquita_Bilal_bin_Rabbah%2C_Medina%2C_Arabia_Saudita%2C_2025-05-22%2C_DD_04.jpg"], ["z-abuayub.jpg", "Unknown authorUnknown author", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAbu_Ayyub_al-Ansari_house2.jpg"], ["z-kubah-hijau.jpg", "Wadie Al-Houh", "CC0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AGreen_Dome%2C_Masjid_Al_Nabawi.jpg"], ["tempat-makam.jpg", "Aiman titi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMrs_Aisha_room.jpg"], ["z-mihrab.jpg", "بلال الدويك", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl-Masjed_Al-Nabawi_Mihrab_2.JPG"], ["z-mimbar.jpg", "Mondephile", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMinbar_in_al-Masjid_al-Nabawi.jpg"], ["z-suffah.jpg", "بلال الدويك", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl-Masjid_Al-Nabawi_5.jpg"], ["z-fath.jpg", "Imam Khairul Annas", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ASab'u_Masajid.jpg"], ["z-kurma.jpg", "Miansari66", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAjwa_dates.JPG"], ["z-qiblatain.jpg", "Aiman titi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_al-Qiblatain.jpg"], ["z-ghars.jpg", "Ayman dhū alghiná", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D8%A8%D8%A6%D8%B1_%D8%BA%D8%B1%D8%B3.jpg"], ["z-rumah-well.jpg", "Imam Khairul Annas", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D8%A8%D8%A6%D8%B1_%D9%85%D8%B2%D8%B1%D8%B9%D8%A9_%D8%B9%D8%AB%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D9%81%D8%A7%D9%86_%D8%B1%D8%B6%D9%8A_%D8%A7%D9%84%D9%84%D9%87_%D8%B9%D9%86%D9%87.jpg"], ["z-badar.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AGeneral_view_of_the_battlefield_and_burial_ground_of_Badr%2C_Saudi_Arabia%2C_site_of_the_historic_battle_between_the_Prophet_Muhammad_and_the_Quraysh_in_624_(6).jpg"], ["z-hegra.jpg", "Following Hadrian", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A27%2C_Hegra_(Mada'in_Salih)%2C_Saudi_Arabia.jpg"], ["z-abubakar.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-dar-arqam.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-khadijah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-muhassir.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-unta.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-arafah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-ibnabbas.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-khu.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-m-umar.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-m-ali.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-jumuah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-dira.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-khuraidah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-musabbih.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-banharam.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-bababubakar.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-wangi.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-aisyah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-taubah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-sarir.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-pengawal.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-wufud.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-tahajjud.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-manakhah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-iziq.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-mustarah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-uhud-gua.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-khandak.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-ghazwah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["ihram-1.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-2.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-3.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-4.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-5.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-6.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-7.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-8.jpg", "", "—", "Ilustrasi Teman Umrah", ""]];
+const FOTO_CREDIT = [["z-masjid-jin.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mosque_of_the_Jinn,_Mecca,_Saudi_Arabia_(1).jpg"], ["z-kiswah.jpg", "أحمد ناجي (Ahmed Nagy)", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Sitara_for_the_door_of_Kaaba_in_the_last_Egyptian_Kiswah.jpg"], ["z-pasar-hada.jpg", "Sajith Erattupetta", "CC BY 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Taif_al_hada_fruit_%26_veg_Market.JPG"], ["z-kereta-kabel.jpg", "Basheer Olakara", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:View_from_cable_car_-_taif_(5248134337).jpg"], ["doa-haram.jpg", "Mbasit", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid_al-Haram%2C_Mecca._Inside..jpg"], ["doa-ihram.jpg", "Omar Chatriwala of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Hajj_pilgrims_-_Flickr_-_Al_Jazeera_English.jpg"], ["doa-madinah.jpg", "Aymanzaid2", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Al_Masjid_an_Nabawi_2.jpg"], ["doa-saie.jpg", "Press Information Department", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Prime_Minister_Sheikh_Hasina_performing_Sai_at_Safa_Marwa_during_Umrah_pilgrimage_in_Mecca_Saudi_Arabia_2023-11-06_(PID-0012599).jpg"], ["doa-semua.jpg", "Basil D Soufi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Minarets_in_Makkah_(Mecca).jpg"], ["hero-3-makkah-malam.jpg", "Ariandra 03", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mecca.JPG"], ["hero-4-saie.jpg", "yousefmadari", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Safa_marwa.jpg"], ["step-1-ihram.jpg", "", "—", "Koleksi peribadi", ""], ["step-2-miqat.jpg", "Kaliper1", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid-u-Shajarah_courtyard.jpg"], ["step-3-perjalanan.jpg", "عمرو", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Makkah_highway_sign.jpg"], ["step-4-masuk-masjid.jpg", "Indonesiagood", "CC BY 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjidil_Haram_(Umroh_Ramadhan_2023)-11.jpg"], ["step-5-tawaf.jpg", "Muhammad Mahdi Karim at English Wikipedia and edited by MIck", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Kaaba_Mirror_like_(cropped).JPG"], ["step-6-maqam-zamzam.jpg", "Mohammed Adow of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Bottled_Zamzam_water_-_Flickr_-_Al_Jazeera_English.jpg"], ["step-7-saie.jpg", "Imam Khairul Annas", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%B3%D8%B9%D9%8A.jpg"], ["step-8-tahallul.jpg", "Fadi El Benni of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:After_casting_their_stones_the_first_day%2C_pilgrims_trim_(or_shave_if_they_are_men)_their_hair_and_remove_their_ihram_clothes._-_Flickr_-_Al_Jazeera_English.jpg"], ["tempat-baqi.jpg", "Saleh Al Hussain", "CC BY 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Al-Baqi_Cemetery_2021.jpg"], ["tempat-hajar-aswad.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Black_Stone.jpg"], ["tempat-hijr-ismail.jpg", "معتز توفيق اغبارية", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Hajr_Ismail%2C_Makkah.jpg"], ["tempat-jabal-nur.jpg", "King Eliot", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Jabl_e_Noor_2.jpg"], ["tempat-jabal-rahmah.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mount_Arafat3.jpg"], ["tempat-kubah-hijau.jpg", "Mardetanha", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjedolnabi5.JPG"], ["tempat-ladang-kurma.jpg", "Kerina yin", "CC0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Date_palm_with_fruits.jpg"], ["tempat-lampu-hijau.jpg", "Tahir mq", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mas'aa3.jpg"], ["tempat-maqam-ibrahim.jpg", "Ibrahim.ID", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Maqam_Ibrahim_2008.jpg"], ["tempat-marwah.jpg", "Aiman titi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Al-Marwah_2.JPG"], ["tempat-mimbar.jpg", "Bluemangoa2z at ml.wikipedia", "CC BY-SA 2.5", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Madeena_mimber.JPG"], ["tempat-mizab.jpg", "Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Last_call_for_Hajis_-_Flickr_-_Al_Jazeera_English.jpg"], ["tempat-multazam.jpg", "Unknown authorUnknown author", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Clinging_to_the_walls_of_the_Kaaba_in_search_of_an_answer_to_one's_prayers_(2025).jpg"], ["tempat-payung-nabawi.jpg", "King Eliot", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid_e_Nabawi_Courtyard_Umbrellas.jpg"], ["tempat-pintu-kaabah.jpg", "Saudi press Agency (SPA)", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Kaaba_Door%2C_Makkah_(2025).jpg"], ["tempat-qiblatain.jpg", "Muhammad Mahdi Karim at English Wikipedia", "CC BY-SA 2.5", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Masjid_Qiblatain.jpg"], ["tempat-quba.jpg", "Kaliper1", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Quba_Mosque_(2024).jpg"], ["tempat-raudhah.jpg", "Unknown authorUnknown author", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:The_Rawda_in_the_Prophet's_Mosque_(2022)_(1).jpg"], ["tempat-rukun-yamani.jpg", "Benjamin Richter", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Kaaba.jpg"], ["tempat-safa.jpg", "Swerveut (talk)", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Mount_Safa_Mecca.jpg"], ["tempat-uhud.jpg", "Bintladen", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Jabal-e-Uhud.jpg"], ["tips-duit.jpg", "Saudi Arabian Monetary Agency", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:1968_Saudi_10_Riyal.jpg"], ["tips-madinah.jpg", "Aymanzaid2", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A_%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81.jpg"], ["tips-makkah.jpg", "Fadi El Benni of Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Abraj_Al_Bait_Under_Construction.jpg"], ["doa-harian.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/2HgHr60mWVo"], ["doa-perjalanan.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/rf6ywHVkrlY"], ["hero-1-kaabah.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/WuIroq-Q1hY"], ["hero-2-nabawi.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/rzzS0_pMsD0"], ["hero-5-doa.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/QhzQfD0ihnI"], ["mod-tanah-suci.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/IAwnp88Fz8Y"], ["step-9-selesai.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/OIdpkMcHKtI"], ["tips-hati.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/vCE_K7onxTk"], ["tips-keluarga.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/kPWfbe65lb4"], ["tips-persiapan.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/C-o9HNzQ_rA"], ["tips-semua.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/XykW1VgvTa4"], ["tips-sihat.jpg", "", "Unsplash License", "Unsplash", "https://unsplash.com/photos/JD7HT21Xlbk"], ["z-abi-qubais.jpg", "Adeeb Atwan", "CC BY 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMount_Abu_Kubais%2C_Ajyad%2C_Mecca_24231%2C_Saudi_Arabia_-_panoramio.jpg"], ["z-maktabah-makkah.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ASIte_of_the_birthplace_of_the_Prophet_Muhammad%2C_Mecca%2C_Saudi_Arabia_(2).jpg"], ["z-kunci-kaabah.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AKey_of_Kaaba%2C_Mamluk_period%2C_13th-14th_cent.%3B_Museum_of_Islamic_Art%2C_Doha%2C_Qatar.jpg"], ["z-gua-thur.jpg", "Abdul Razzaq Phulpot…", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AJabele_thor_-_panoramio.jpg"], ["z-namirah.jpg", "Ilhamnobi", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_al-Namira.jpg"], ["z-muzdalifah.jpg", "Arisdp", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AFajr_in_Muzdalifah.jpg"], ["z-mina.jpg", "Seeley International", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AHaji_pilgrimage_mina_tent_city.jpg"], ["z-khaif.jpg", "Bluemangoa2z at Malayalam Wikipedia", "CC BY-SA 2.5", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_khaif_mina.JPG"], ["z-baiah.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ABay'ah_Mosque1.jpg"], ["z-jamarat.jpg", "Al Jazeera English", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AThe_sprawling_Jamarat_bridge_-_Flickr_-_Al_Jazeera_English.jpg"], ["z-jiranah.jpg", "saudipics", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl_-_Jaranah_Mosque.jpg"], ["z-muzium.jpg", "Yasser.Bakhsh", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AThe_Two_Holy_Mosques_Architecture_Exhibition.jpg"], ["z-hudaibiah.jpg", "GusJuned", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AHudaibiyah_Mosque_-_panoramio_(cropped).jpg"], ["z-taif.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl-Hada_mountain_road%2C_al-Taif%2C_Saudi_Arabia_(4).jpg"], ["z-addas.jpg", "Dall2611", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D9%85%D8%B3%D8%AC%D9%80%D8%AF_%D8%B9%D8%AF%D8%A7%D8%B3.jpg"], ["z-qantara.jpg", "Fawaz alsharif", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AThe_Madhoun_Mosque.jpg"], ["z-ros.jpg", "وكالة الأنباء السعودية", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D8%AD%D8%B5%D8%A7%D8%AF_%D8%A7%D9%84%D9%88%D8%B1%D8%AF_%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9_%D8%B3%D9%86%D8%A9_2026%D9%85.jpg"], ["z-sail.jpg", "Abdelrhman 1990", "CC BY 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AQarnu_'l-Man%C4%81zil.jpg"], ["z-saqifah.jpg", "Imam Khairul Annas", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ASaqifah_Bani_Sa'idah_4.jpg"], ["z-ghamamah.jpg", "FaysaLBinDaruL", "CC BY 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMosque_of_Al-Ghamama_2026-05-13.jpg"], ["z-m-abubakar.jpg", "MohmmadRjab", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAbu_Bakr_Al-Siddiq_Mosque_in_Medina.jpg"], ["z-m-bilal.jpg", "Diego Delso", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMezquita_Bilal_bin_Rabbah%2C_Medina%2C_Arabia_Saudita%2C_2025-05-22%2C_DD_04.jpg"], ["z-abuayub.jpg", "Unknown authorUnknown author", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAbu_Ayyub_al-Ansari_house2.jpg"], ["z-kubah-hijau.jpg", "Wadie Al-Houh", "CC0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AGreen_Dome%2C_Masjid_Al_Nabawi.jpg"], ["tempat-makam.jpg", "Aiman titi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMrs_Aisha_room.jpg"], ["z-mihrab.jpg", "بلال الدويك", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl-Masjed_Al-Nabawi_Mihrab_2.JPG"], ["z-mimbar.jpg", "Mondephile", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMinbar_in_al-Masjid_al-Nabawi.jpg"], ["z-suffah.jpg", "بلال الدويك", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAl-Masjid_Al-Nabawi_5.jpg"], ["z-fath.jpg", "Imam Khairul Annas", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3ASab'u_Masajid.jpg"], ["z-kurma.jpg", "Miansari66", "Public domain", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AAjwa_dates.JPG"], ["z-qiblatain.jpg", "Aiman titi", "CC BY-SA 3.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AMasjid_al-Qiblatain.jpg"], ["z-ghars.jpg", "Ayman dhū alghiná", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D8%A8%D8%A6%D8%B1_%D8%BA%D8%B1%D8%B3.jpg"], ["z-rumah-well.jpg", "Imam Khairul Annas", "CC BY-SA 4.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A%D8%A8%D8%A6%D8%B1_%D9%85%D8%B2%D8%B1%D8%B9%D8%A9_%D8%B9%D8%AB%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D9%81%D8%A7%D9%86_%D8%B1%D8%B6%D9%8A_%D8%A7%D9%84%D9%84%D9%87_%D8%B9%D9%86%D9%87.jpg"], ["z-badar.jpg", "Richard Mortel", "CC BY 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3AGeneral_view_of_the_battlefield_and_burial_ground_of_Badr%2C_Saudi_Arabia%2C_site_of_the_historic_battle_between_the_Prophet_Muhammad_and_the_Quraysh_in_624_(6).jpg"], ["z-hegra.jpg", "Following Hadrian", "CC BY-SA 2.0", "Wikimedia Commons", "https://commons.wikimedia.org/wiki/File%3A27%2C_Hegra_(Mada'in_Salih)%2C_Saudi_Arabia.jpg"], ["z-abubakar.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-dar-arqam.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-khadijah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-muhassir.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-unta.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-arafah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-ibnabbas.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-khu.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-m-umar.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-m-ali.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-jumuah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-dira.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-khuraidah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-musabbih.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-banharam.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-bababubakar.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-wangi.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-aisyah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-taubah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-sarir.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-pengawal.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-wufud.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-tiang-tahajjud.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-manakhah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-iziq.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-mustarah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-uhud-gua.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-khandak.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["z-ghazwah.jpg", "", "Dengan izin", "Koleksi rakan Teman Umrah", ""], ["ihram-1.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-2.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-3.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-4.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-5.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-6.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-7.jpg", "", "—", "Ilustrasi Teman Umrah", ""], ["ihram-8.jpg", "", "—", "Ilustrasi Teman Umrah", ""]];
 const AUDIO_CREDIT = [["doa-keluar-masjid", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-solat-jenazah", "Hisn al-Muslim (bacaan Arab) — Hamad Al-Duraihim", "Public Domain", "https://archive.org/details/mp3-smart-muzakir"], ["doa-multazam", "Ayat Al-Quran — Mishary Rashid Alafasy", "EveryAyah.com", "https://everyayah.com"], ["salam-syuhada-uhud", "Ayat Al-Quran — Mishary Rashid Alafasy", "EveryAyah.com", "https://everyayah.com"], ["doa-masuk-madinah", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["salam-rasulullah", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["doa-tahallul", "Do'a & Manasik Haji dan Umrah — JpnMuslim", "CC BY-NC-ND 4.0", "https://archive.org/details/DoaCeramahHajiDanUmrah"], ["doa-antara-safa-marwah", "Bacaan: Aziz Mohamad", "Rakaman asal Teman Umrah", ""], ["doa-dipermudahkan", "Bacaan: Aziz Mohamad", "Rakaman asal Teman Umrah", ""], ["doa-dukacita", "Bacaan: Aziz Mohamad", "Rakaman asal Teman Umrah", ""], ["doa-keluar-rumah", "Bacaan: Aziz Mohamad", "Rakaman asal Teman Umrah", ""], ["doa-masuk-masjidil-haram", "Bacaan: Aziz Mohamad", "Rakaman asal Teman Umrah", ""], ["doa-naik-kenderaan", "Bacaan: Aziz Mohamad", "Rakaman asal Teman Umrah", ""], ["doa-rukun-yamani", "Bacaan: Aziz Mohamad", "Rakaman asal Teman Umrah", ""], ["doa-ziarah-baqi", "Bacaan: Aziz Mohamad", "Rakaman asal Teman Umrah", ""], ["sayyidul-istighfar", "Bacaan: Aziz Mohamad", "Rakaman asal Teman Umrah", ""], ["talbiah", "Bacaan: Aziz Mohamad", "Rakaman asal Teman Umrah", ""], ["zikir-safa-marwah", "Bacaan: Aziz Mohamad", "Rakaman asal Teman Umrah", ""]];
 const DOA_YT = {"talbiah": ["glEOGjlC3zw", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "naik-kenderaan": ["8GVZF0hXj0I", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "niat-tawaf": ["qUd0apj5dZM", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "niat-saie": ["dOaxca9JIXo", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "istilam": ["aUS26n8Vif8", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "masuk-masjid": ["XRXjjyuRvTc", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "lihat-kaabah": ["VFEcSX9erh4", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "masuk-tanah-haram": ["J4k2pVe0U7s", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "safa": ["TpEeohB8WEQ", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "lampu-hijau": ["VDWD78NBcPU", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "zamzam": ["29kbaJwjX8M", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "tahallul": ["lIkiHCd3paw", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "solat-tawaf": ["RbbByyJ3zvI", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "niat-umrah": ["t2OXz-gQoGk", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "multazam": ["GzZovAMcLjw", "Dato' Ustaz Hj Md. Daud Che' Ngah"], "niat-solat-ihram": ["uNYrslhotn4", "Simply Umrah TV"], "niat-bersyarat": ["T619950tRlQ", "DrYahya Channel"], "wada-madinah": ["i1qsLtP2P5I", "SIAR"]};
 
@@ -1735,7 +1908,7 @@ const DOA_YT = {"talbiah": ["glEOGjlC3zw", "Dato' Ustaz Hj Md. Daud Che' Ngah"],
 const ZREG = [
   {id:'makkah', t:L('Makkah','Makkah'), e:'🕋', c:'c-mk', f:'hero-3-makkah-malam.jpg', d:L('Kota kelahiran Nabi ﷺ & tempat turunnya wahyu','Birthplace of the Prophet ﷺ & first revelation')},
   {id:'taif',   t:L('Taif','Taif'), e:'🌹', c:'c-tf', f:'z-taif.jpg', d:L('Kota mawar — kisah kesabaran dakwah','City of roses — a story of patience in da\'wah')},
-  {id:'hijrah', t:L('Hijrah','Hijrah'), e:'🐪', c:'c-hj', f:'z-gua-thur.jpg', d:L('Perjalanan Makkah → Madinah, 622M','The journey Makkah → Madinah, 622 CE')},
+  {id:'hijrah', t:L('Peta & Hijrah','Maps & Hijrah'), e:'🗺️', c:'c-hj', f:'z-gua-thur.jpg', d:L('Peta Arab Saudi, Kota Makkah & Madinah, dan jalan Hijrah 622M','Maps of Saudi Arabia, Makkah & Madinah, and the Hijrah route of 622 CE')},
   {id:'madinah',t:L('Madinah','Madinah'), e:'🌴', c:'c-md', f:'hero-2-nabawi.jpg', d:L('Kota Nabi ﷺ — masjid, perang & telaga','City of the Prophet ﷺ — mosques, battles & wells')},
   {id:'lain',   t:L("Badar & Al-'Ula","Badr & Al-'Ula"), e:'⚔️', c:'c-bd', f:'z-badar.jpg', d:L('Medan Badar & tinggalan kaum Thamud','Badr battlefield & the land of Thamud')}
 ];
@@ -1755,6 +1928,20 @@ const ZIARAH = [];
 function Z(o){ ZIARAH.push(o); }
 
 /* ---------------- MAKKAH: SEKITAR MASJIDIL HARAM ---------------- */
+Z({id:'makkah-intro', grp:'mk-haram', e:'🕋', f:'hero-3-makkah-malam.jpg', t:L('Kota Makkah — sejarah ringkas & lokasi','The City of Makkah — brief history & location'), q:'Masjid al-Haram Makkah', go:'ziarah/peta/makkah',
+ lead:L('Kota paling mulia di muka bumi, terletak di lembah berbukit-bukau di wilayah Hijaz, barat Arab Saudi. Di sinilah Kaabah, kiblat umat Islam.','The noblest city on earth, set in a rocky valley in the Hijaz, western Saudi Arabia — home of the Kaaba, the qiblah of Muslims.'),
+ quick:[['📍',L('Lokasi','Location'),L('±80 km ke timur Jeddah; ±450 km ke selatan Madinah','~80 km east of Jeddah; ~450 km south of Madinah')],['⛰️',L('Altitud','Altitude'),L('±280 m dari aras laut','~280 m above sea level')],['🏷️',L('Nama lain','Other names'),L('Bakkah, Ummul Qura, al-Balad al-Amin','Bakkah, Umm al-Qura, al-Balad al-Amin')]],
+ story:[L('Atas perintah Allah, Nabi Ibrahim AS meninggalkan isterinya Hajar dan anaknya Ismail di lembah yang tiada tanaman. Air Zamzam kemudian terpancar untuk mereka.','By Allah\'s command, Ibrahim AS left his wife Hajar and son Isma\'il in a barren valley, where the water of Zamzam then sprang forth.'),
+  L('Kabilah Jurhum datang menetap kerana adanya air. Nabi Ibrahim dan Nabi Ismail AS kemudian meninggikan binaan Kaabah (Surah al-Baqarah 127).','The Jurhum tribe settled there because of the water. Ibrahim and Isma\'il AS then raised the foundations of the Kaaba (al-Baqarah 127).'),
+  L('Qusai bin Kilab, moyang Rasulullah ﷺ, menyatukan Quraisy di Makkah dan menyusun urusan Kaabah serta melayan jemaah haji.','Qusayy ibn Kilab, an ancestor of the Prophet ﷺ, united Quraysh in Makkah and organised the care of the Kaaba and the pilgrims.'),
+  L('Pada Tahun Gajah (±571M), tentera Abrahah yang mahu meruntuhkan Kaabah dibinasakan Allah (Surah al-Fil). Pada tahun itu juga Rasulullah ﷺ lahir di Makkah.','In the Year of the Elephant (~571 CE) Abrahah\'s army, sent to destroy the Kaaba, was destroyed by Allah (Surah al-Fil). The Prophet ﷺ was born in Makkah that same year.'),
+  L('Wahyu pertama turun di Gua Hira\' (610M). Selepas 13 tahun berdakwah, baginda berhijrah ke Madinah (622M), lalu kembali membuka Kota Makkah pada tahun 8H (630M).','The first revelation came in the Cave of Hira\' (610 CE). After 13 years of da\'wah he migrated to Madinah (622 CE), returning to open Makkah in 8 AH (630 CE).'),
+  L('Masjidil Haram diperluas berkali-kali sepanjang zaman. Kini ia menampung jutaan jemaah, terutamanya pada musim haji dan bulan Ramadan.','Masjid al-Haram has been expanded many times; today it holds millions of worshippers, especially during Hajj and Ramadan.')],
+ ayah:{ar:'رَّبَّنَا إِنِّي أَسْكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِندَ بَيْتِكَ الْمُحَرَّمِ', m:L('"Wahai Tuhan kami, sesungguhnya aku telah menempatkan sebahagian zuriatku di lembah yang tiada tanaman, di sisi rumah-Mu yang dihormati."','"Our Lord, I have settled some of my descendants in a valley without cultivation, near Your Sacred House."'), ref:'Ibrahim 14:37'},
+ fact:L('Tanah Haram Makkah ditandai dengan papan sempadan. Di dalamnya haram memburu, menebang pokok dan mengutip barang tercicir kecuali untuk diumumkan.','The Haram of Makkah is marked by boundary signs; inside it hunting, cutting trees and picking up lost items (except to announce them) are forbidden.'),
+ lesson:[L('Doa Nabi Ibrahim AS dimakbulkan: lembah gersang menjadi kota yang dikunjungi manusia dari seluruh dunia.','Ibrahim\'s prayer was answered: a barren valley became a city visited by people from all over the world.')],
+ tip:L('Lihat Peta Kota Makkah dalam bab Peta & Hijrah untuk kedudukan setiap tempat ziarah, dan Garis Masa Kehidupan Rasulullah ﷺ untuk urutan peristiwanya.','See the Makkah City Map in the Maps & Hijrah chapter for where each site is, and the Timeline of the Prophet\'s ﷺ Life for the order of events.')});
+
 Z({id:'rumah-abubakar', grp:'mk-haram', e:'🏠', f:'z-abubakar.jpg', t:L('Tapak Rumah Abu Bakar Al-Siddiq RA','Site of the House of Abu Bakr al-Siddiq RA'),
  lead:L('Rumah sahabat paling rapat Rasulullah ﷺ di Makkah — dari sinilah baginda dan Abu Bakar RA bertolak untuk berhijrah.','Home of the Prophet\'s closest companion in Makkah — the starting point of the Hijrah journey.'),
  story:[L('Abu Bakar RA lelaki dewasa pertama memeluk Islam, dan rumahnya menjadi tempat Rasulullah ﷺ kerap berkunjung setiap hari.','Abu Bakr RA was the first adult man to accept Islam; the Prophet ﷺ visited his house almost daily.'),
@@ -1890,6 +2077,18 @@ Z({id:'hira', grp:'mk-luar1', e:'📖', f:'tempat-jabal-nur.jpg', t:L("Jabal Nur
  lesson:[L('Islam bermula dengan perintah membaca — ilmu ialah asas.','Islam began with the command to read — knowledge is the foundation.')],
  tip:L('Tiada kewajipan solat di dalam gua — elak berebut. Bawa air, makanan ringan, dan pergi bersama rombongan atau orang yang boleh berbahasa Arab.','There is no requirement to pray in the cave — avoid jostling. Bring water and snacks, and go with a group or an Arabic speaker.')});
 
+Z({id:'masjid-jin', grp:'mk-luar1', e:'🕌', f:'z-masjid-jin.jpg', t:L('Masjid Jin (Masjid al-Bai\'ah)','Mosque of the Jinn (Masjid al-Bay\'ah)'), q:'Masjid al-Jinn Makkah',
+ lead:L('Masjid di kawasan al-Hajun, berhampiran Perkuburan Ma\'la, ±1 km di utara Masjidil Haram. Ia dikaitkan dengan peristiwa sekumpulan jin mendengar al-Quran dan berbai\'ah kepada Rasulullah ﷺ.','A mosque in al-Hajun near al-Ma\'la Cemetery, ~1 km north of the Haram, linked to the jinn who listened to the Qur\'an and pledged allegiance to the Prophet ﷺ.'),
+ quick:[['📍',L('Lokasi','Location'),L('Al-Hajun, berhampiran Perkuburan Ma\'la','Al-Hajun, near al-Ma\'la Cemetery')],['🏷️',L('Nama lain','Other names'),L('Masjid al-Bai\'ah, Masjid al-Haras','Masjid al-Bay\'ah, Masjid al-Haras')]],
+ story:[L('Allah menurunkan Surah al-Jinn yang menceritakan sekumpulan jin mendengar bacaan al-Quran, lalu beriman dan kembali menyeru kaum mereka.','Allah revealed Surah al-Jinn, telling of jinn who heard the Qur\'an, believed, and returned to call their people.'),
+  L('Abdullah bin Mas\'ud RA meriwayatkan bahawa pada suatu malam Rasulullah ﷺ pergi menemui jin dan membacakan al-Quran kepada mereka. Esoknya baginda menunjukkan kesan unggun api mereka kepada para sahabat (Sahih Muslim).','Abdullah ibn Mas\'ud RA narrated that one night the Prophet ﷺ went to the jinn and recited the Qur\'an to them, and next morning showed the companions traces of their fires (Sahih Muslim).'),
+  L('Masjid ini dibina di tempat yang dipercayai berlakunya pertemuan itu, lalu dinamakan Masjid al-Bai\'ah (janji setia) atau Masjid Jin.','The mosque was built where the meeting is believed to have taken place, hence "Mosque of the Pledge" or "Mosque of the Jinn".')],
+ ayah:{ar:'قُلْ أُوحِيَ إِلَيَّ أَنَّهُ اسْتَمَعَ نَفَرٌ مِّنَ الْجِنِّ فَقَالُوا إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا', m:L('"Katakanlah: Telah diwahyukan kepadaku bahawa sekumpulan jin telah mendengar (al-Quran), lalu mereka berkata: Sesungguhnya kami telah mendengar al-Quran yang menakjubkan."','"Say: It has been revealed to me that a group of jinn listened and said: We have heard an amazing Qur\'an."'), ref:'Al-Jinn 72:1'},
+ fact:L('⚠️ Jangan keliru dengan Masjid Bai\'ah \'Aqabah di Mina, tempat bai\'ah kaum Ansar. Ulama juga berbeza pendapat tentang lokasi tepat setiap peristiwa jin mendengar al-Quran; ada yang menyebut Nakhlah, dalam perjalanan pulang dari Taif.','⚠️ Not to be confused with the Mosque of the \'Aqabah Pledge in Mina. Scholars also differ on where each jinn episode took place; some mention Nakhlah, on the way back from Taif.'),
+ lesson:[L('Al-Quran diturunkan untuk manusia dan jin. Jin pun tunduk apabila mendengarnya, apatah lagi kita.','The Qur\'an was sent to humans and jinn alike; even the jinn submitted on hearing it — how much more should we.')],
+ tip:L('Boleh digabungkan dengan ziarah Perkuburan Ma\'la, tempat Saidatina Khadijah RA dimakamkan. Masjid ini dibuka untuk solat; elak waktu puncak lalu lintas.','Combine with a visit to al-Ma\'la Cemetery, where Khadijah RA is buried. The mosque is open for prayer; avoid peak traffic times.')});
+
+
 Z({id:'arafah', grp:'mk-luar1', e:'🌄', f:'z-arafah.jpg', t:L('Padang Arafah','The Plain of Arafah'), q:'Arafat',
  lead:L('Padang luas ±25 km di timur Masjidil Haram — tempat wukuf, puncak ibadah haji pada 9 Zulhijjah.','A vast plain ~25 km east of the Haram — site of wuquf, the peak of Hajj on 9 Dhul Hijjah.'),
  story:[L('Menurut satu riwayat, Nabi Adam AS dan Hawa dipertemukan semula di sini setelah terpisah — dan di sini mereka memohon keampunan.','According to one narration, Adam AS and Hawa were reunited here after separation — and here they sought forgiveness.'),
@@ -1978,6 +2177,17 @@ Z({id:'muzium-makkah', grp:'mk-luar2', e:'🏺', f:'z-muzium.jpg', t:L('Muzium d
  fact:L('Waktu buka dan tiket berubah-ubah — semak dengan mutawwif atau aplikasi Nusuk sebelum pergi.','Opening hours and tickets change — check with your mutawwif or the Nusuk app.'),
  lesson:[L('Sejarah menjadikan ibadah lebih bermakna.','History makes worship more meaningful.')]});
 
+Z({id:'kiswah', grp:'mk-luar2', e:'🧵', f:'z-kiswah.jpg', t:L('Kompleks Kiswah Kaabah','The Kaaba Kiswah Complex'), q:'King Abdulaziz Complex for Holy Kaaba Kiswa',
+ lead:L('Tempat kiswah, iaitu kain hitam bersulam benang emas dan perak yang menutupi Kaabah, ditenun dan disulam. Terletak di Umm al-Jud, Makkah, bersebelahan Muzium Seni Bina Dua Masjid Suci.','Where the kiswah — the black cloth embroidered in gold and silver that covers the Kaaba — is woven and embroidered; in Umm al-Jud, Makkah, beside the Two Holy Mosques Architecture Exhibition.'),
+ quick:[['📍',L('Lokasi','Location'),L('Umm al-Jud, Makkah','Umm al-Jud, Makkah')],['🔁',L('Ditukar','Replaced'),L('Setiap tahun; kini pada malam 1 Muharram','Every year; now on the night of 1 Muharram')]],
+ story:[L('Kaabah telah ditutup dengan kain sejak sebelum Islam. Selepas Fathu Makkah, Rasulullah ﷺ mengekalkan amalan ini.','The Kaaba was covered with cloth even before Islam; after the Conquest of Makkah the Prophet ﷺ kept the practice.'),
+  L('Selama berabad-abad kiswah dihantar dari Mesir. Kini ia dihasilkan sepenuhnya di Makkah oleh kompleks khas ini.','For centuries the kiswah was sent from Egypt; today it is made entirely in Makkah at this dedicated complex.'),
+  L('Proses pembuatannya termasuk mewarna sutera, menenun dengan mesin dan tangan, mencetak ayat al-Quran, lalu menyulamnya dengan benang bersalut emas dan perak. Ratusan pekerja terlibat sepanjang tahun.','The process includes dyeing silk, machine and hand weaving, printing Qur\'anic verses, then embroidering them with gold- and silver-plated thread; hundreds of craftsmen work on it year-round.')],
+ fact:L('Gambar menunjukkan sitarah (tirai pintu Kaabah) daripada kiswah terakhir yang dibuat di Mesir, sebagai contoh sulaman kiswah. Kompleks ini tidak selalu dibuka kepada orang awam; lawatan biasanya melalui permit atau rombongan tertentu.','The photo shows the sitarah (door curtain) from the last Egyptian-made kiswah, as an example of kiswah embroidery. The complex is not always open to the public; visits are usually by permit or organised group.'),
+ lesson:[L('Kemuliaan Rumah Allah dijaga dengan kerja tangan yang teliti dan ikhlas.','The honour of Allah\'s House is upheld by careful, sincere craftsmanship.')],
+ tip:L('Tanya mutawwif sama ada lawatan dibuka semasa anda di Makkah. Ia boleh digabungkan dengan Muzium Seni Bina Dua Masjid Suci yang bersebelahan.','Ask your mutawwif whether visits are open while you are in Makkah; it pairs well with the adjacent Two Holy Mosques museum.')});
+
+
 Z({id:'hudaibiah', grp:'mk-luar2', e:'📜', f:'z-hudaibiah.jpg', t:L('Masjid Hudaibiah','Hudaybiyah Mosque'), q:'Masjid Hudaibiyah Shumaisi',
  lead:L('Tempat Bai\'ah ar-Ridwan dan Perjanjian Hudaibiah (6H) — ±24 km dari Masjidil Haram, 2 km di luar sempadan Tanah Haram.','Site of the Pledge of Ridwan and the Treaty of Hudaybiyah (6 AH) — ~24 km from the Haram, 2 km outside its boundary.'),
  story:[L('Pada tahun 6H, Rasulullah ﷺ dan ±1,400 sahabat datang untuk umrah tetapi dihalang Quraisy di Hudaibiah.','In 6 AH the Prophet ﷺ and ~1,400 companions came for umrah but were stopped by Quraysh at Hudaybiyah.'),
@@ -2036,6 +2246,25 @@ Z({id:'ros-taif', grp:'tf', e:'🌹', f:'z-ros.jpg', t:L('Ladang Bunga Ros Taif'
  lesson:[L('Bandar yang pernah menolak Nabi ﷺ kini harum dengan mawar — Allah mengubah keadaan.','The city that once rejected the Prophet ﷺ is now fragrant with roses — Allah changes all things.')],
  tip:L('Bandingkan harga dan tanya "asli atau campuran". Minyak ros tulen sangat mahal.','Compare prices and ask whether it is pure or blended. Pure rose oil is very expensive.')});
 
+Z({id:'pasar-hada', grp:'tf', e:'🍑', f:'z-pasar-hada.jpg', t:L('Pasar Buah-buahan al-Hada','Al-Hada Fruit Market'), q:'Al Hada fruit market Taif',
+ lead:L('Gerai buah-buahan dan madu di sepanjang Jalan al-Hada, laluan gunung berliku antara Makkah dan Taif. Sesuai untuk singgah semasa ziarah Taif.','Fruit and honey stalls along the winding al-Hada mountain road between Makkah and Taif — a favourite stop on the Taif trip.'),
+ quick:[['📍',L('Lokasi','Location'),L('Puncak Jalan al-Hada, ±20 km sebelum bandar Taif','Top of the al-Hada road, ~20 km before Taif city')],['⛰️',L('Altitud','Altitude'),L('±2,000 m dari aras laut','~2,000 m above sea level')]],
+ story:[L('Iklim tanah tinggi al-Hada yang sejuk sesuai untuk buah-buahan seperti delima, tin, anggur, buah kaktus (tin syawki), pic dan aprikot, selain madu dan produk mawar Taif.','The cool highland climate suits pomegranates, figs, grapes, prickly pears, peaches and apricots, alongside honey and Taif rose products.'),
+  L('Jalan al-Hada sendiri terkenal dengan selekoh tajam dan pemandangan lembah yang indah, terutamanya ketika matahari terbenam.','The al-Hada road itself is famous for its hairpin bends and valley views, especially at sunset.')],
+ fact:L('Musim buah utama ialah sekitar musim panas. Di luar musim, pilihan buah lebih sedikit tetapi madu dan produk mawar dijual sepanjang tahun.','The main fruit season is around summer; out of season there is less fruit, but honey and rose products are sold year-round.'),
+ lesson:[L('Kota yang dahulu menolak Rasulullah ﷺ kini terkenal dengan buah-buahan yang diberkati. Allah memberi rezeki kepada siapa yang dikehendaki-Nya.','The land that once rejected the Prophet ﷺ is now known for its blessed fruit — Allah provides for whom He wills.')],
+ tip:L('Bawa wang tunai kecil dan tawar harga. Jangan beri makan babun di tepi jalan, kerana ia boleh menjadi agresif.','Bring small cash and bargain. Do not feed the roadside baboons; they can become aggressive.')});
+
+Z({id:'kereta-kabel', grp:'tf', e:'🚡', f:'z-kereta-kabel.jpg', t:L('Kereta Kabel al-Hada (Telefrik)','Al-Hada Cable Car (Teleferic)'), q:'Al Kar cable car Taif',
+ lead:L('Kereta kabel yang menuruni cerun gunung al-Hada ke perkampungan pelancongan Al-Kar di lembah. Dari kabin, kelihatan jalan berliku dan pergunungan Sarawat.','A cable car descending the al-Hada escarpment to the Al-Kar tourist village in the valley, with views over the winding road and the Sarawat mountains.'),
+ quick:[['📍',L('Lokasi','Location'),L('Al-Hada → Al-Kar, Taif','Al-Hada → Al-Kar, Taif')],['⏱️',L('Tempoh','Duration'),L('±20 minit sehala (anggaran)','~20 minutes one way (approx.)')]],
+ story:[L('Ia antara kereta kabel terpanjang di rantau ini dan menjadi tarikan utama keluarga yang menziarahi Taif.','It is among the longest cable cars in the region and a top family attraction in Taif.'),
+  L('Di bawah, Al-Kar mempunyai taman permainan, restoran dan kawasan rehat.','At the bottom, Al-Kar has rides, restaurants and rest areas.')],
+ fact:L('Waktu operasi, harga tiket dan penutupan untuk penyelenggaraan sering berubah. Semak dahulu dengan mutawwif atau di lokasi.','Hours, ticket prices and maintenance closures change often — check with your mutawwif or on site.'),
+ lesson:[L('Bertebaranlah di muka bumi dan lihatlah ciptaan Allah, sambil tetap menjaga waktu solat.','Travel the earth and behold Allah\'s creation, while keeping your prayer times.')],
+ tip:L('Elakkan jika takut tinggi atau ketika angin kencang. Bawa jaket kerana al-Hada sejuk, terutamanya pada waktu petang.','Skip it if you fear heights or in strong wind. Bring a jacket; al-Hada gets cold, especially in the evening.')});
+
+
 Z({id:'qarnul-manazil', grp:'tf', e:'⚪', f:'z-sail.jpg', t:L('Masjid Al-Sail Al-Kabir (Qarnul Manazil)','Al-Sayl al-Kabir Mosque (Qarn al-Manazil)'), q:'Miqat Qarn al-Manazil',
  lead:L('Miqat bagi jemaah dari arah Najd dan Taif — juga miqat yang dilalui ramai jemaah Malaysia jika ke Makkah melalui Taif.','The miqat for those coming from Najd and Taif — also used by many Malaysian pilgrims travelling via Taif.'),
  story:[L('Rasulullah ﷺ menetapkan Qarnul Manazil sebagai miqat untuk penduduk Najd (Sahih al-Bukhari & Muslim, hadis Ibnu Abbas).','The Prophet ﷺ fixed Qarn al-Manazil as the miqat for the people of Najd (Bukhari & Muslim, hadith of Ibn Abbas).'),
@@ -2072,6 +2301,17 @@ const GHAZWAH = [
 /* ============ ZIARAH & SIRAH — DATA (Bahagian 3: Madinah, Badar, Al-'Ula) ============ */
 
 /* ---------------- MADINAH: ZIARAH DALAM 1 ---------------- */
+Z({id:'madinah-intro', grp:'md-dalam1', e:'🌴', f:'hero-2-nabawi.jpg', t:L('Kota Madinah — sejarah ringkas & lokasi','The City of Madinah — brief history & location'), q:'Masjid an-Nabawi Madinah', go:'ziarah/peta/madinah',
+ lead:L('Kota Rasulullah ﷺ, dahulu dikenali sebagai Yathrib. Ia terletak di tanah tinggi utara Hijaz, dikelilingi kawasan lava hitam (harrah) dan bukit-bukau.','The City of the Prophet ﷺ, once called Yathrib, on the northern Hijaz plateau, ringed by black lava fields (harrah) and hills.'),
+ quick:[['📍',L('Lokasi','Location'),L('±450 km ke utara Makkah; ±420 km dari Jeddah','~450 km north of Makkah; ~420 km from Jeddah')],['⛰️',L('Altitud','Altitude'),L('±600 m dari aras laut','~600 m above sea level')],['🏷️',L('Nama lain','Other names'),L('Taibah, Tabah, al-Madinah al-Munawwarah','Taybah, Tabah, al-Madinah al-Munawwarah')]],
+ story:[L('Sebelum Islam, Yathrib didiami kabilah Arab Aus dan Khazraj serta beberapa kabilah Yahudi, dan terkenal dengan ladang kurma.','Before Islam, Yathrib was home to the Arab tribes of Aws and Khazraj and several Jewish tribes, and famed for its date groves.'),
+  L('Selepas Bai\'ah \'Aqabah, Rasulullah ﷺ berhijrah ke sini pada tahun 622M. Kota ini diberi nama Madinah an-Nabi (Kota Nabi).','After the \'Aqabah pledges the Prophet ﷺ migrated here in 622 CE, and it became Madinat an-Nabi, the City of the Prophet.'),
+  L('Madinah menjadi pusat negara Islam pertama: Masjid Nabawi dibina, Piagam Madinah dimeterai, dan dari sinilah Islam tersebar ke seluruh Semenanjung Arab.','Madinah became the centre of the first Islamic state: the Prophet\'s Mosque was built, the Charter of Madinah agreed, and from here Islam spread across Arabia.'),
+  L('Rasulullah ﷺ wafat dan dimakamkan di Madinah. Masjid Nabawi kini diperluas berkali-kali dan menampung lebih sejuta jemaah.','The Prophet ﷺ died and was buried in Madinah; his mosque has been expanded many times and now holds over a million worshippers.')],
+ fact:L('Rasulullah ﷺ berdoa agar Madinah diberkati dua kali ganda daripada Makkah (Sahih al-Bukhari & Muslim).','The Prophet ﷺ prayed for Madinah to have double the blessing of Makkah (Bukhari & Muslim).'),
+ lesson:[L('Kota yang menerima Rasulullah ﷺ dengan kasih sayang dimuliakan Allah hingga ke hari ini.','The city that welcomed the Prophet ﷺ with love is honoured by Allah to this day.')],
+ tip:L('Lihat Peta Kota Madinah dalam bab Peta & Hijrah untuk kedudukan Masjid Nabawi, Quba\', Uhud, Qiblatain dan tempat lain.','See the Madinah City Map in the Maps & Hijrah chapter for the Prophet\'s Mosque, Quba\', Uhud, Qiblatain and more.')});
+
 Z({id:'saqifah', grp:'md-dalam1', e:'🏛️', f:'z-saqifah.jpg', t:L("Saqifah Bani Sa'idah","Saqifah of Bani Sa'idah"), q:'Saqifah Bani Saidah',
  lead:L('Taman kecil di barat Masjid Nabawi — tempat Abu Bakar RA dibai\'ah sebagai khalifah pertama.','A small garden west of the Prophet\'s Mosque — where Abu Bakr RA was pledged as the first caliph.'),
  story:[L('Selepas kewafatan Rasulullah ﷺ (11H), golongan Muhajirin dan Ansar berkumpul di sini untuk memilih pemimpin.','After the Prophet\'s passing (11 AH), the Muhajirin and Ansar gathered here to choose a leader.'),
@@ -2398,6 +2638,329 @@ const TAHUKAH = [
  L('Telaga Uthman RA masih diwakafkan — lebih 1,400 tahun!','Uthman\'s well is still a waqf — over 1,400 years!'),
  L('Taif berada ±1,800 m dari aras laut — lebih sejuk daripada Makkah.','Taif is ~1,800 m above sea level — cooler than Makkah.'),
 ];
+
+/* ============ GARIS MASA KEHIDUPAN RASULULLAH ﷺ — DATA ============
+   a  = umur baginda (tahun Qamariah penuh)    ce = tahun Masihi (anggaran)
+   h  = tahun Hijri: "SH" = sebelum Hijrah     ph = fasa: pre / mk / md
+   c  = kategori: kel (keluarga) · dak (dakwah) · prg (perang) · ib (ibadah & peristiwa)
+   z  = id tempat ziarah berkaitan             go = laluan lain dalam app
+   kh = nota khilaf (tanda ⚠️)                 src = rujukan utama
+   Umur & tahun ialah anggaran lazim dalam kitab sirah (umur dalam tahun Qamariah).
+   Semua tarikh disemak dengan kitab sirah muktabar. Tarikh yang diperselisihkan ulama ditanda ⚠️. */
+const SIRAH_PH = {
+  pre:{t:L('Sebelum Kenabian','Before Prophethood'), r:L('Umur 0–40 · 571–610M','Age 0–40 · 571–610 CE'), e:'🌟', c:'#c99a2e', s:L('Pra-kenabian','Pre-prophethood')},
+  mk: {t:L('Dakwah di Makkah','Da\'wah in Makkah'), r:L('Umur 40–53 · 13 tahun','Age 40–53 · 13 years'), e:'🕋', c:'#e07b2a', s:L('Makkah','Makkah')},
+  md: {t:L('Kehidupan di Madinah','Life in Madinah'), r:L('Umur 53–63 · 10 tahun','Age 53–63 · 10 years'), e:'🌴', c:'#2f9a68', s:L('Madinah','Madinah')}
+};
+const SIRAH_CAT = {
+  kel:{t:L('Keluarga','Family'), e:'👨‍👩‍👧'},
+  dak:{t:L('Dakwah','Da\'wah'), e:'📢'},
+  prg:{t:L('Perang','Battle'), e:'⚔️'},
+  ib: {t:L('Ibadah & peristiwa','Worship & events'), e:'🤲'}
+};
+const SR_IH='Sirah Ibn Hisyam', SR_RM='Ar-Rahiq al-Makhtum', SR_BK='Sahih al-Bukhari', SR_MS='Sahih Muslim', SR_IS='Tabaqat Ibn Sa\'d', SR_ZM='Zad al-Ma\'ad';
+const SIRAH = [
+/* ---------- SEBELUM KENABIAN ---------- */
+{id:'lahir', a:0, ce:'571M', h:'53 SH', ph:'pre', c:'kel', e:'🌟',
+ t:L('Kelahiran Nabi Muhammad ﷺ','Birth of the Prophet Muhammad ﷺ'),
+ d:L('Lahir pada hari Isnin, bulan Rabiulawal Tahun Gajah, di rumah Bani Hasyim di Makkah. Ayahanda baginda, Abdullah, telah wafat sebelum baginda lahir.','Born on a Monday in Rabi\' al-Awwal, the Year of the Elephant, in the house of Banu Hashim in Makkah. His father Abdullah had died before his birth.'),
+ kh:L('Tarikh: masyhur 12 Rabiulawal; ada pendapat 9 Rabiulawal. Tahun: 570M atau 571M.','Date: commonly 12 Rabi\' al-Awwal; some say the 9th. Year: 570 or 571 CE.'),
+ src:[SR_MS+' (hari Isnin)',SR_IH,SR_RM], z:['rumah-lahir']},
+{id:'halimah', a:0, ce:'571M', h:'53 SH', ph:'pre', c:'kel', e:'🍼',
+ t:L('Disusukan oleh Halimah as-Sa\'diyah','Nursed by Halimah as-Sa\'diyah'),
+ d:L('Diserahkan kepada Halimah dari Bani Sa\'d dan membesar di perkampungan badwi sehingga umur ±4 tahun. Peristiwa pembelahan dada berlaku di sana.','Entrusted to Halimah of Banu Sa\'d, he grew up among the Bedouin until about age 4. The opening of his chest took place there.'),
+ src:[SR_MS+' (pembelahan dada)',SR_IH,SR_RM]},
+{id:'aminah', a:6, ce:'577M', h:'47 SH', ph:'pre', c:'kel', e:'🥀',
+ t:L('Ibunda Aminah wafat di Abwa\'','His mother Aminah dies at al-Abwa\''),
+ d:L('Dalam perjalanan pulang dari menziarahi keluarga di Madinah, ibunda baginda wafat di Abwa\'. Baginda dibawa pulang ke Makkah oleh Ummu Aiman.','Returning from visiting relatives in Madinah, his mother died at al-Abwa\'. Umm Ayman brought him back to Makkah.'),
+ src:[SR_IH,SR_RM]},
+{id:'muttalib', a:8, ce:'579M', h:'45 SH', ph:'pre', c:'kel', e:'🥀',
+ t:L('Datuk Abdul Muttalib wafat','His grandfather Abd al-Muttalib dies'),
+ d:L('Datuk yang menjaga baginda selepas kematian ibunda wafat. Baginda kemudian dipelihara oleh bapa saudaranya, Abu Talib.','The grandfather who cared for him after his mother\'s death passed away. His uncle Abu Talib then raised him.'),
+ src:[SR_IH,SR_RM]},
+{id:'syam1', a:12, ce:'583M', h:'41 SH', ph:'pre', c:'dak', e:'🐪',
+ t:L('Perjalanan pertama ke Syam','First journey to Syria'),
+ d:L('Mengikut kafilah dagang Abu Talib ke Syam. Di Busra, rahib Bahira mengenali tanda-tanda kenabian pada baginda dan menasihati Abu Talib supaya membawanya pulang.','Travelled with Abu Talib\'s caravan to Syria. At Busra the monk Bahira recognised signs of prophethood and advised Abu Talib to take him home.'),
+ kh:L('Ada pendapat umur baginda 9 tahun. Sebahagian ulama hadis mempertikaikan perincian kisah Bahira.','Some say he was 9. Some hadith scholars question details of the Bahira story.'),
+ src:['Sunan at-Tirmizi',SR_IH,SR_RM]},
+{id:'syam2', a:25, ce:'595M', h:'28 SH', ph:'pre', c:'dak', e:'🧺',
+ t:L('Berniaga ke Syam untuk Khadijah','Trading journey to Syria for Khadijah'),
+ d:L('Membawa barang dagangan Khadijah binti Khuwailid bersama hambanya Maisarah. Kejujuran dan keuntungan baginda menarik hati Khadijah.','Took Khadijah bint Khuwaylid\'s goods to Syria with her servant Maysarah. His honesty and success impressed Khadijah.'),
+ src:[SR_IH,SR_RM]},
+{id:'khadijah', a:25, ce:'595M', h:'28 SH', ph:'pre', c:'kel', e:'💍',
+ t:L('Berkahwin dengan Khadijah RA','Marriage to Khadijah RA'),
+ d:L('Khadijah, wanita mulia Quraisy, melamar baginda. Selama hidupnya baginda tidak berkahwin dengan wanita lain. Semua anak baginda lahir daripada Khadijah kecuali Ibrahim.','Khadijah, a noble woman of Quraysh, proposed to him. He took no other wife while she lived. All his children except Ibrahim were born to her.'),
+ kh:L('Umur Khadijah ketika itu: masyhur 40 tahun; ada riwayat 28 tahun.','Khadijah\'s age: commonly 40; one report says 28.'),
+ src:[SR_IH,SR_IS,SR_RM], z:['dar-khadijah']},
+{id:'qasim', a:28, ce:'598M', h:'25 SH', ph:'pre', c:'kel', e:'👶',
+ t:L('Anak pertama: al-Qasim lahir','First child: al-Qasim born'),
+ d:L('Anak sulung baginda. Kerana itu baginda digelar "Abul Qasim". Al-Qasim wafat ketika masih kecil.','His eldest child, hence his title "Abu al-Qasim". Al-Qasim died in early childhood.'),
+ kh:L('Umur baginda ketika al-Qasim lahir tidak dinyatakan dengan pasti; 28 ialah anggaran.','His exact age at al-Qasim\'s birth is not recorded; 28 is an estimate.'),
+ src:[SR_IS,SR_IH]},
+{id:'zainab', a:30, ce:'600M', h:'23 SH', ph:'pre', c:'kel', e:'👶',
+ t:L('Anak kedua: Zainab lahir','Second child: Zaynab born'),
+ d:L('Puteri sulung baginda. Zainab kemudian berkahwin dengan Abul \'As bin ar-Rabi\'.','His eldest daughter, who later married Abu al-\'As ibn al-Rabi\'.'),
+ src:[SR_IS]},
+{id:'ruqayyah', a:33, ce:'603M', h:'20 SH', ph:'pre', c:'kel', e:'👶',
+ t:L('Anak ketiga: Ruqayyah lahir','Third child: Ruqayyah born'),
+ d:L('Kemudian berkahwin dengan Uthman bin Affan RA dan berhijrah bersamanya ke Habsyah.','Later married Uthman ibn Affan RA and migrated with him to Abyssinia.'),
+ src:[SR_IS]},
+{id:'ummkulthum', a:34, ce:'604M', h:'19 SH', ph:'pre', c:'kel', e:'👶',
+ t:L('Anak keempat: Ummu Kulthum lahir','Fourth child: Umm Kulthum born'),
+ d:L('Selepas Ruqayyah wafat, Ummu Kulthum pula berkahwin dengan Uthman RA, lalu Uthman digelar "Zun Nurain".','After Ruqayyah died she married Uthman RA, who was then called "Dhu al-Nurayn".'),
+ kh:L('Tahun kelahiran tidak pasti; umur 34 ialah anggaran.','Birth year uncertain; age 34 is an estimate.'),
+ src:[SR_IS]},
+{id:'hajaraswad', a:35, ce:'605M', h:'18 SH', ph:'pre', c:'ib', e:'⚫',
+ t:L('Kaabah dibina semula & peristiwa Hajarul Aswad','Kaaba rebuilt & the Black Stone dispute'),
+ d:L('Quraisy bertelagah siapa yang berhak meletakkan Hajarul Aswad. Baginda meletakkan batu itu di atas kain, setiap ketua kabilah memegang hujungnya, lalu baginda sendiri meletakkannya di tempatnya.','The clans disputed who should replace the Black Stone. He placed it on a cloth, had each chief lift a corner, then set it in place himself.'),
+ src:['Musnad Ahmad',SR_IH,SR_RM], z:['hajar-aswad','kaabah']},
+{id:'fatimah', a:35, ce:'605M', h:'18 SH', ph:'pre', c:'kel', e:'👶',
+ t:L('Anak kelima: Fatimah az-Zahra\' lahir','Fifth child: Fatimah al-Zahra\' born'),
+ d:L('Puteri bongsu baginda. Fatimah satu-satunya anak yang masih hidup selepas baginda wafat, dan keturunan baginda berterusan melaluinya.','His youngest daughter, the only child to outlive him; his descendants come through her.'),
+ kh:L('Ibn Ishaq: lahir ketika Kaabah dibina semula (umur baginda 35). Ada pendapat lain: umur baginda 41.','Ibn Ishaq: born while the Kaaba was rebuilt (he was 35). Another view: when he was 41.'),
+ src:[SR_IS,SR_IH]},
+{id:'abdullah', a:40, ce:'610M', h:'13 SH', ph:'pre', c:'kel', e:'👶',
+ t:L('Anak keenam: Abdullah lahir','Sixth child: Abdullah born'),
+ d:L('Digelar at-Tayyib dan at-Tahir. Abdullah wafat ketika masih bayi di Makkah.','Also called al-Tayyib and al-Tahir. He died in infancy in Makkah.'),
+ kh:L('Kebanyakan ulama berpendapat Abdullah lahir selepas kenabian. Tahun sebenar tidak pasti.','Most scholars hold he was born after prophethood; the exact year is uncertain.'),
+ src:[SR_IS,SR_ZM]},
+/* ---------- DAKWAH DI MAKKAH ---------- */
+{id:'wahyu', a:40, ce:'610M', h:'13 SH', ph:'mk', c:'ib', e:'📖',
+ t:L('Wahyu pertama di Gua Hira\'','First revelation in the Cave of Hira\''),
+ d:L('Ketika beruzlah di Gua Hira\' pada bulan Ramadan, Jibril AS datang membawa ayat pertama: "Iqra\'" (Surah al-\'Alaq 1–5). Baginda pulang menggigil dan diselimutkan oleh Khadijah RA.','While secluded in Hira\' in Ramadan, Jibril AS brought the first verses, "Iqra\'" (al-\'Alaq 1–5). He returned trembling and Khadijah RA covered him.'),
+ src:[SR_BK+' (Kitab Bad\' al-Wahy)','Surah al-\'Alaq 1–5'], z:['hira']},
+{id:'sirr', a:40, ce:'610M', h:'13 SH', ph:'mk', c:'dak', e:'🤫',
+ t:L('Dakwah secara rahsia bermula','Secret da\'wah begins'),
+ d:L('Yang terawal beriman: Khadijah, Abu Bakar, Ali dan Zaid bin Harithah RA. Selama ±3 tahun dakwah dijalankan secara sembunyi; sahabat belajar di Dar al-Arqam.','The first believers: Khadijah, Abu Bakr, Ali and Zayd ibn Harithah RA. For about 3 years da\'wah was in secret; companions gathered at Dar al-Arqam.'),
+ src:[SR_IH,SR_RM], z:['dar-arqam','rumah-abubakar']},
+{id:'jahr', a:43, ce:'613M', h:'10 SH', ph:'mk', c:'dak', e:'📢',
+ t:L('Dakwah secara terang-terangan','Public da\'wah begins'),
+ d:L('Selepas turun perintah "berilah peringatan kepada kaum kerabatmu yang terdekat", baginda naik ke Bukit Safa dan menyeru kabilah-kabilah Quraisy.','After "warn your nearest kinsfolk" was revealed, he climbed Mount Safa and called out to the clans of Quraysh.'),
+ src:[SR_BK,'Surah asy-Syu\'ara\' 214',SR_RM], z:['safa-marwah']},
+{id:'habsyah', a:45, ce:'615M', h:'8 SH', ph:'mk', c:'dak', e:'⛵',
+ t:L('Hijrah pertama ke Habsyah','First migration to Abyssinia'),
+ d:L('Kerana penyeksaan Quraisy semakin teruk, sekumpulan sahabat termasuk Uthman RA dan Ruqayyah berhijrah ke Habsyah dan dilindungi Raja Najasyi.','As persecution grew, a group of companions, including Uthman RA and Ruqayyah, migrated to Abyssinia under the protection of the Negus.'),
+ kh:L('Berlaku pada bulan Rejab tahun ke-5 kenabian (umur 45). Sesetengah garis masa menulis umur 46. Hijrah kedua ke Habsyah menyusul kemudian.','Rajab of the 5th year of prophethood (age 45); some timelines say 46. A second migration followed later.'),
+ src:[SR_IH,SR_RM]},
+{id:'syib', a:46, ce:'616M', h:'7 SH', ph:'mk', c:'dak', e:'⛓️',
+ t:L('Pemulauan di Syi\'b Abi Talib','Boycott in the Valley of Abu Talib'),
+ d:L('Quraisy menggantung piagam pemulauan di Kaabah. Bani Hasyim dan Bani Muttalib dikepung di lembah Abu Talib selama ±3 tahun sehingga terpaksa makan daun.','Quraysh hung a boycott pact in the Kaaba. Banu Hashim and Banu al-Muttalib were confined in Abu Talib\'s valley for about 3 years, eating leaves to survive.'),
+ kh:L('Bermula Muharram tahun ke-7 kenabian (umur 46) dan berakhir pada tahun ke-10 (umur 49). Sesetengah garis masa menulis umur 49, iaitu ketika pemulauan berakhir.','Began Muharram of the 7th year of prophethood (age 46) and ended in the 10th (age 49). Some timelines give 49, when it ended.'),
+ src:[SR_IH,SR_RM]},
+{id:'abutalib', a:49, ce:'619M', h:'3 SH', ph:'mk', c:'kel', e:'🥀',
+ t:L('Abu Talib wafat','Death of Abu Talib'),
+ d:L('Bapa saudara yang melindungi baginda selama lebih 40 tahun wafat tidak lama selepas pemulauan tamat. Gangguan Quraisy bertambah teruk selepas itu.','The uncle who had protected him for over 40 years died soon after the boycott ended, and Quraysh\'s hostility worsened.'),
+ src:[SR_BK,SR_IH,SR_RM]},
+{id:'khadijahwafat', a:49, ce:'619M', h:'3 SH', ph:'mk', c:'kel', e:'🥀',
+ t:L('Khadijah RA wafat — Tahun Dukacita','Death of Khadijah RA — the Year of Sorrow'),
+ d:L('Isteri yang pertama beriman dan menyokong baginda dengan harta dan jiwa wafat pada tahun yang sama. Tahun ini dikenali sebagai \'Amul Huzn.','The wife who first believed and supported him with wealth and heart died the same year, known as the Year of Sorrow.'),
+ kh:L('Mana yang wafat dahulu, Khadijah atau Abu Talib, diperselisihkan; jaraknya hanya beberapa hari atau bulan.','Whether Khadijah or Abu Talib died first is disputed; only days or months apart.'),
+ src:[SR_IH,SR_RM], z:['dar-khadijah']},
+{id:'taif', a:49, ce:'619M', h:'3 SH', ph:'mk', c:'dak', e:'🌹',
+ t:L('Dakwah ke Taif','Da\'wah in Taif'),
+ d:L('Bersama Zaid bin Harithah, baginda menyeru Bani Thaqif tetapi dihalau dan dilempar batu. Di kebun milik \'Utbah dan Syaibah, Addas memeluk Islam. Baginda menolak tawaran malaikat untuk menghempap kota itu.','With Zayd ibn Harithah he invited Thaqif but was driven out and stoned. In a garden, Addas accepted Islam. He declined the angel\'s offer to crush the town.'),
+ src:[SR_BK+' (malaikat gunung)',SR_IH,SR_RM], z:['addas','ibn-abbas','qantara']},
+{id:'saudah', a:49, ce:'620M', h:'3 SH', ph:'mk', c:'kel', e:'💍',
+ t:L('Berkahwin dengan Saudah binti Zam\'ah RA','Marriage to Sawdah bint Zam\'ah RA'),
+ d:L('Seorang balu yang awal memeluk Islam dan pernah berhijrah ke Habsyah. Baginda berkahwin dengannya selepas Khadijah wafat.','A widow among the early Muslims who had migrated to Abyssinia; he married her after Khadijah\'s death.'),
+ src:[SR_IS,SR_RM]},
+{id:'aisyah1', a:49, ce:'620M', h:'3 SH', ph:'mk', c:'kel', e:'💍',
+ t:L('Akad nikah dengan Aisyah binti Abu Bakar RA','Marriage contract with Aishah bint Abi Bakr RA'),
+ d:L('Akad nikah berlangsung di Makkah. Aisyah RA mula tinggal bersama baginda selepas hijrah ke Madinah.','The marriage contract took place in Makkah; she joined his household after the Hijrah.'),
+ kh:L('Tahun ke-10 atau ke-11 kenabian (umur baginda 49 atau 50).','10th or 11th year of prophethood (he was 49 or 50).'),
+ src:[SR_BK,SR_IS]},
+{id:'isra', a:51, ce:'621M', h:'2 SH', ph:'mk', c:'ib', e:'🌙',
+ t:L('Isra\' & Mi\'raj','Al-Isra\' & al-Mi\'raj'),
+ d:L('Dalam satu malam baginda dibawa dari Masjidil Haram ke Masjid al-Aqsa, kemudian naik ke langit. Solat lima waktu difardhukan pada malam itu.','In one night he was taken from Masjid al-Haram to al-Aqsa, then ascended through the heavens. The five daily prayers were made obligatory.'),
+ kh:L('Tarikh masyhur 27 Rejab, tetapi tarikh dan tahunnya diperselisihkan, antara 1 hingga 3 tahun sebelum Hijrah (umur baginda 50–52).','27 Rajab is popular, but the date and year are disputed: 1–3 years before the Hijrah (age 50–52).'),
+ src:[SR_BK,SR_MS,'Surah al-Isra\' 1'], z:['kaabah','hijr-ismail']},
+{id:'aqabah1', a:52, ce:'621M', h:'2 SH', ph:'mk', c:'dak', e:'🤝',
+ t:L('Bai\'ah \'Aqabah Pertama','First Pledge of al-\'Aqabah'),
+ d:L('12 lelaki dari Madinah berbai\'ah di \'Aqabah, Mina. Mus\'ab bin Umair RA diutus bersama mereka untuk mengajar Islam di Madinah.','Twelve men of Madinah pledged allegiance at al-\'Aqabah in Mina. Mus\'ab ibn Umayr RA was sent to teach Islam there.'),
+ src:[SR_BK,SR_IH,SR_RM], z:['baiah-aqabah']},
+{id:'aqabah2', a:52, ce:'622M', h:'1 SH', ph:'mk', c:'dak', e:'🤝',
+ t:L('Bai\'ah \'Aqabah Kedua','Second Pledge of al-\'Aqabah'),
+ d:L('Pada musim haji, 73 lelaki dan 2 wanita dari Madinah berjanji untuk melindungi baginda. Jalan untuk hijrah terbuka.','During the Hajj season, 73 men and 2 women of Madinah pledged to protect him, opening the way for the Hijrah.'),
+ src:[SR_IH,SR_RM,'Musnad Ahmad'], z:['baiah-aqabah']},
+{id:'hijrahsahabat', a:52, ce:'622M', h:'Muharram 1H', ph:'mk', c:'dak', e:'🚶',
+ t:L('Para sahabat berhijrah ke Madinah','Companions migrate to Madinah'),
+ d:L('Sahabat keluar secara berperingkat dan sembunyi-sembunyi. Umar RA dikatakan berhijrah secara terang-terangan.','Companions left gradually and secretly; Umar RA is said to have migrated openly.'),
+ kh:L('Kisah Umar RA berhijrah secara terang-terangan diriwayatkan dengan sanad yang dipertikaikan.','The report of Umar RA migrating openly has a disputed chain.'),
+ src:[SR_IH,SR_RM]},
+{id:'nadwah', a:52, ce:'622M', h:'Safar 1H', ph:'mk', c:'dak', e:'🗡️',
+ t:L('Pakatan membunuh Nabi ﷺ di Dar an-Nadwah','Plot to kill the Prophet ﷺ at Dar al-Nadwah'),
+ d:L('Pemuka Quraisy sepakat memilih seorang pemuda dari setiap kabilah untuk membunuh baginda serentak. Ali RA tidur di katil baginda pada malam itu.','Quraysh agreed that a youth from every clan would strike him together. Ali RA slept in his bed that night.'),
+ src:['Surah al-Anfal 30',SR_IH,SR_RM]},
+{id:'thur', a:53, ce:'622M', h:'Safar 1H', ph:'mk', c:'ib', e:'🕸️',
+ t:L('Berlindung di Gua Thur','Refuge in the Cave of Thawr'),
+ d:L('Bersama Abu Bakar RA bersembunyi 3 malam. Pemburu Quraisy sampai di mulut gua, lalu baginda bersabda: "Jangan bersedih, sesungguhnya Allah bersama kita."','He hid for three nights with Abu Bakr RA. When trackers reached the entrance he said, "Do not grieve, Allah is with us."'),
+ src:[SR_BK,'Surah at-Taubah 40'], z:['thur'], go:'ziarah/hijrah'},
+{id:'hijrah', a:53, ce:'622M', h:'Rabiulawal 1H', ph:'mk', c:'dak', e:'🐪',
+ t:L('Hijrah Rasulullah ﷺ ke Madinah','The Prophet\'s ﷺ Hijrah to Madinah'),
+ d:L('Perjalanan ±450 km mengikut jalan pantai, dipandu Abdullah bin Uraiqit. Peristiwa ini menjadi permulaan kalendar Hijrah.','A ~450 km journey along the coastal route, guided by Abdullah ibn Urayqit. It marks the start of the Hijri calendar.'),
+ src:[SR_BK+' (hadis panjang Aisyah RA)',SR_IH,SR_RM], z:['rumah-abubakar'], go:'ziarah/hijrah'},
+/* ---------- KEHIDUPAN DI MADINAH ---------- */
+{id:'quba', a:53, ce:'622M', h:'Rabiulawal 1H', ph:'md', c:'ib', e:'🕌',
+ t:L('Tiba di Quba\' & membina Masjid Quba\'','Arrival at Quba\' & building Masjid Quba\''),
+ d:L('Baginda tinggal beberapa hari di Quba\' dan membina masjid pertama dalam Islam.','He stayed some days in Quba\' and built the first mosque in Islam.'),
+ kh:L('Tiba di Quba\' pada hari Isnin 8 Rabiulawal (Ar-Rahiq al-Makhtum) atau 12 Rabiulawal (Ibn Hisyam).','Reached Quba\' on Monday 8 Rabi\' al-Awwal (Ar-Rahiq) or the 12th (Ibn Hisham).'),
+ src:[SR_BK,SR_IH,SR_RM], z:['quba']},
+{id:'jumaat', a:53, ce:'622M', h:'Rabiulawal 1H', ph:'md', c:'ib', e:'🕌',
+ t:L('Solat Jumaat pertama','The first Jumu\'ah prayer'),
+ d:L('Dalam perjalanan dari Quba\' ke Madinah, baginda solat Jumaat pertama di perkampungan Bani Salim bin Auf.','On the way from Quba\' to Madinah he led the first Jumu\'ah among Banu Salim ibn \'Awf.'),
+ src:[SR_IH,SR_RM], z:['jumuah']},
+{id:'madinah', a:53, ce:'622M', h:'Rabiulawal 1H', ph:'md', c:'dak', e:'🌴',
+ t:L('Tiba di Madinah & menumpang di rumah Abu Ayub RA','Arrival in Madinah, staying with Abu Ayyub RA'),
+ d:L('Penduduk menyambut dengan penuh gembira. Unta al-Qaswa\' berhenti di tanah dua anak yatim, dan baginda menumpang di rumah Abu Ayub al-Ansari RA.','The people welcomed him joyfully. Al-Qaswa\' knelt on land owned by two orphans, and he lodged with Abu Ayyub al-Ansari RA.'),
+ src:[SR_BK,SR_IH], z:['abu-ayub']},
+{id:'nabawi', a:53, ce:'622M', h:'1H', ph:'md', c:'ib', e:'🕌',
+ t:L('Membina Masjid Nabawi & azan pertama','Building the Prophet\'s Mosque & the first adhan'),
+ d:L('Tanah dibeli daripada dua anak yatim. Baginda sendiri mengangkat batu-bata bersama para sahabat. Azan mula dilaungkan oleh Bilal RA, dan bilik isteri-isteri baginda dibina di sisi masjid.','The land was bought from the orphans; he carried bricks himself with the companions. Bilal RA began calling the adhan, and rooms for his wives were built beside the mosque.'),
+ src:[SR_BK,SR_IH,'Sunan Abi Dawud (mimpi azan)'], z:['masjid-asal','suffah']},
+{id:'muakhah', a:53, ce:'622M', h:'1H', ph:'md', c:'dak', e:'🫂',
+ t:L('Mempersaudarakan Muhajirin & Ansar','Brotherhood of the Muhajirun & Ansar'),
+ d:L('Setiap Muhajirin dipersaudarakan dengan seorang Ansar yang berkongsi rumah dan harta. Contohnya Abdul Rahman bin Auf dengan Sa\'ad bin ar-Rabi\'.','Each emigrant was paired with a helper who shared home and wealth, e.g. Abd al-Rahman ibn \'Awf with Sa\'d ibn al-Rabi\'.'),
+ src:[SR_BK,SR_RM]},
+{id:'piagam', a:53, ce:'622M', h:'1H', ph:'md', c:'dak', e:'📜',
+ t:L('Piagam Madinah','The Charter of Madinah'),
+ d:L('Perjanjian bertulis antara Muslimin, kabilah Arab dan Yahudi Madinah untuk hidup bersama dan mempertahankan kota itu bersama-sama.','A written covenant between the Muslims, Arab tribes and Jews of Madinah to coexist and defend the city together.'),
+ src:[SR_IH,SR_RM]},
+{id:'aisyah2', a:53, ce:'623M', h:'Syawal 1H', ph:'md', c:'kel', e:'🏠',
+ t:L('Aisyah RA mula tinggal bersama baginda','Aishah RA joins his household'),
+ d:L('Aisyah RA berpindah ke bilik di sisi Masjid Nabawi. Di bilik inilah baginda kemudian wafat dan dimakamkan.','She moved into a room beside the mosque, the room where he later died and was buried.'),
+ kh:L('Syawal 1H atau 2H.','Shawwal 1 AH or 2 AH.'),
+ src:[SR_BK,SR_MS], z:['makam']},
+{id:'kiblat', a:54, ce:'624M', h:'Syaaban 2H', ph:'md', c:'ib', e:'🧭',
+ t:L('Kiblat bertukar ke Kaabah','The qiblah changes to the Kaaba'),
+ d:L('Selepas ±16–17 bulan solat menghadap Baitulmaqdis, turun perintah supaya menghadap Masjidil Haram.','After about 16–17 months facing Jerusalem, the command came to face Masjid al-Haram.'),
+ kh:L('Rejab atau Syaaban 2H.','Rajab or Sha\'ban 2 AH.'),
+ src:[SR_BK,'Surah al-Baqarah 144'], z:['qiblatain']},
+{id:'puasa', a:54, ce:'624M', h:'Syaaban 2H', ph:'md', c:'ib', e:'🌙',
+ t:L('Puasa Ramadan difardhukan','Fasting of Ramadan made obligatory'),
+ d:L('Ramadan pertama yang diwajibkan berpuasa. Zakat fitrah dan solat hari raya juga mula disyariatkan.','The first obligatory Ramadan fast; zakat al-fitr and the Eid prayer were also instituted.'),
+ src:['Surah al-Baqarah 183–185',SR_ZM]},
+{id:'badar', a:54, ce:'624M', h:'17 Ramadan 2H', ph:'md', c:'prg', e:'⚔️',
+ t:L('Perang Badar','Battle of Badr'),
+ d:L('313 Muslimin menentang ±1,000 tentera Quraisy dan menang dengan bantuan malaikat. Ruqayyah RA wafat di Madinah semasa perang ini.','313 Muslims faced about 1,000 Quraysh and won with angelic help. Ruqayyah RA died in Madinah during the campaign.'),
+ src:[SR_BK,'Surah Ali \'Imran 123',SR_RM], z:['badar']},
+{id:'hafsah', a:55, ce:'625M', h:'Syaaban 3H', ph:'md', c:'kel', e:'💍',
+ t:L('Berkahwin dengan Hafsah binti Umar RA','Marriage to Hafsah bint Umar RA'),
+ d:L('Hafsah RA menjadi balu selepas suaminya, Khunais RA, wafat. Mushaf al-Quran yang dikumpulkan Abu Bakar RA kemudian disimpan di tangannya.','She was widowed after Khunays RA died. The Qur\'an compiled under Abu Bakr RA was later kept with her.'),
+ src:[SR_BK,SR_IS]},
+{id:'zkhuzaimah', a:55, ce:'625M', h:'Ramadan 3H', ph:'md', c:'kel', e:'💍',
+ t:L('Berkahwin dengan Zainab binti Khuzaimah RA','Marriage to Zaynab bint Khuzaymah RA'),
+ d:L('Digelar "Ummul Masakin" (ibu orang miskin) kerana sangat pemurah. Beliau wafat beberapa bulan selepas perkahwinan.','Called "Mother of the Poor" for her generosity; she died a few months after the marriage.'),
+ kh:L('Tahun 3H atau 4H.','3 AH or 4 AH.'),
+ src:[SR_IS,SR_ZM]},
+{id:'uhud', a:55, ce:'625M', h:'Syawal 3H', ph:'md', c:'prg', e:'⛰️',
+ t:L('Perang Uhud','Battle of Uhud'),
+ d:L('Pemanah meninggalkan bukit sehingga barisan Muslimin diserang dari belakang. Baginda cedera, dan Hamzah RA serta 70 sahabat gugur syahid.','The archers left their hill and the Muslims were attacked from behind. He was wounded; Hamzah RA and 70 companions were martyred.'),
+ src:[SR_BK,'Surah Ali \'Imran 121–175',SR_RM], z:['uhud','maharis']},
+{id:'ummusalamah', a:56, ce:'626M', h:'Syawal 4H', ph:'md', c:'kel', e:'💍',
+ t:L('Berkahwin dengan Ummu Salamah RA','Marriage to Umm Salamah RA'),
+ d:L('Balu Abu Salamah RA yang wafat akibat luka di Uhud. Ummu Salamah RA terkenal dengan kebijaksanaannya, termasuk nasihatnya di Hudaibiah.','Widow of Abu Salamah RA, who died of wounds from Uhud; renowned for her wisdom, including her advice at Hudaybiyah.'),
+ src:[SR_MS,SR_IS]},
+{id:'zjahsy', a:57, ce:'627M', h:'Zulkaedah 5H', ph:'md', c:'kel', e:'💍',
+ t:L('Berkahwin dengan Zainab binti Jahsy RA','Marriage to Zaynab bint Jahsh RA'),
+ d:L('Perkahwinan ini dititahkan oleh Allah dalam al-Quran. Ayat hijab turun pada walimahnya.','This marriage was ordained by Allah in the Qur\'an; the verse of hijab was revealed at its feast.'),
+ kh:L('Kebanyakan berpendapat 5H; ada yang menyebut 3H atau 4H.','Most say 5 AH; some say 3 or 4 AH.'),
+ src:[SR_BK,'Surah al-Ahzab 37, 53']},
+{id:'juwairiyah', a:57, ce:'627M', h:'Syaaban 5H', ph:'md', c:'kel', e:'💍',
+ t:L('Berkahwin dengan Juwairiyah binti al-Harith RA','Marriage to Juwayriyah bint al-Harith RA'),
+ d:L('Puteri ketua Bani Mustaliq. Kerana perkahwinan ini, sahabat membebaskan ramai tawanan Bani Mustaliq.','Daughter of the chief of Banu al-Mustaliq; because of this marriage the companions freed many captives of her tribe.'),
+ kh:L('Bergantung pada tarikh perang Bani Mustaliq: 5H atau 6H.','Depends on the date of the Banu al-Mustaliq campaign: 5 or 6 AH.'),
+ src:['Sunan Abi Dawud',SR_IS]},
+{id:'khandaq', a:57, ce:'627M', h:'Syawal 5H', ph:'md', c:'prg', e:'⛏️',
+ t:L('Perang Khandaq (Ahzab)','Battle of the Trench (al-Ahzab)'),
+ d:L('Atas cadangan Salman al-Farisi RA, parit digali di utara Madinah. ±10,000 tentera bersekutu mengepung hampir sebulan, lalu bersurai akibat ribut.','On Salman al-Farisi\'s advice a trench was dug north of Madinah. About 10,000 allied troops besieged the city for nearly a month, then left after a storm.'),
+ kh:L('Masyhur Syawal 5H; ada riwayat menyebut 4H.','Commonly Shawwal 5 AH; one report says 4 AH.'),
+ src:[SR_BK,'Surah al-Ahzab 9–27',SR_RM], z:['khandak','jabal-fath']},
+{id:'hudaibiah', a:58, ce:'628M', h:'Zulkaedah 6H', ph:'md', c:'dak', e:'📜',
+ t:L('Perjanjian Hudaibiah & Bai\'ah ar-Ridhwan','Treaty of Hudaybiyah & the Pledge of Ridwan'),
+ d:L('Rombongan umrah 1,400 orang dihalang Quraisy. Para sahabat berbai\'ah di bawah pohon, lalu termeterai perjanjian damai 10 tahun yang Allah sebut sebagai "kemenangan yang nyata".','A 1,400-strong umrah party was blocked. The companions pledged beneath the tree, and a 10-year truce was signed, called by Allah "a clear victory".'),
+ src:[SR_BK,'Surah al-Fath 1, 18',SR_RM], z:['hudaibiah']},
+{id:'ummuhabibah', a:58, ce:'628M', h:'7H', ph:'md', c:'kel', e:'💍',
+ t:L('Berkahwin dengan Ummu Habibah RA','Marriage to Umm Habibah RA'),
+ d:L('Puteri Abu Sufyan yang berhijrah ke Habsyah. Akad nikah diwakili oleh Raja Najasyi di Habsyah.','Daughter of Abu Sufyan who had migrated to Abyssinia; the Negus conducted the marriage contract there.'),
+ kh:L('Tahun 6H atau 7H.','6 AH or 7 AH.'),
+ src:['Sunan Abi Dawud',SR_IS]},
+{id:'khaibar', a:58, ce:'628M', h:'Muharram 7H', ph:'md', c:'prg', e:'🏰',
+ t:L('Perang Khaibar','Battle of Khaybar'),
+ d:L('Kubu-kubu Yahudi di Khaibar ditawan. Bendera diserahkan kepada Ali RA, dan kubu al-Qamus jatuh di tangannya.','The Jewish forts of Khaybar were taken; the banner was given to Ali RA, who captured the fort of al-Qamus.'),
+ src:[SR_BK,SR_MS,SR_RM]},
+{id:'safiyyah', a:58, ce:'628M', h:'Safar 7H', ph:'md', c:'kel', e:'💍',
+ t:L('Berkahwin dengan Safiyyah binti Huyai RA','Marriage to Safiyyah bint Huyayy RA'),
+ d:L('Puteri ketua Bani Nadhir. Baginda memerdekakannya dan menjadikan kemerdekaan itu sebagai maharnya.','Daughter of the chief of Banu al-Nadir; he freed her and made her freedom her dowry.'),
+ src:[SR_BK]},
+{id:'qadha', a:59, ce:'629M', h:'Zulkaedah 7H', ph:'md', c:'ib', e:'🕋',
+ t:L('Umrah al-Qadha\'','The Umrah of Fulfilment (al-Qada\')'),
+ d:L('Umrah setahun selepas Hudaibiah, mengikut perjanjian. Kaum Muslimin tinggal 3 hari di Makkah dan melakukan tawaf dengan ramal.','The umrah performed a year after Hudaybiyah as agreed; the Muslims stayed three days and performed tawaf with ramal.'),
+ src:[SR_BK,SR_RM], z:['kaabah','safa-marwah']},
+{id:'maimunah', a:59, ce:'629M', h:'Zulkaedah 7H', ph:'md', c:'kel', e:'💍',
+ t:L('Berkahwin dengan Maimunah binti al-Harith RA','Marriage to Maymunah bint al-Harith RA'),
+ d:L('Perkahwinan terakhir baginda, berlangsung di Sarif dalam perjalanan pulang dari Umrah al-Qadha\'.','His last marriage, held at Sarif on the way back from the Umrah of al-Qada\'.'),
+ src:[SR_BK,SR_IS]},
+{id:'mutah', a:60, ce:'629M', h:'Jamadilawal 8H', ph:'md', c:'prg', e:'🛡️',
+ t:L('Perang Mu\'tah','Battle of Mu\'tah'),
+ d:L('3,000 Muslimin menentang tentera Rom yang jauh lebih besar. Zaid, Ja\'far dan Abdullah bin Rawahah RA syahid, lalu Khalid al-Walid RA berjaya mengundurkan tentera.','3,000 Muslims faced a far larger Byzantine army. Zayd, Ja\'far and Abdullah ibn Rawahah RA were martyred; Khalid ibn al-Walid RA led the withdrawal.'),
+ src:[SR_BK,SR_RM]},
+{id:'ibrahim', a:60, ce:'630M', h:'Zulhijjah 8H', ph:'md', c:'kel', e:'👶',
+ t:L('Anak ketujuh: Ibrahim lahir','Seventh child: Ibrahim born'),
+ d:L('Lahir daripada Mariah al-Qibtiyyah RA, hadiah Muqauqis, pemerintah Mesir.','Born to Mariyah al-Qibtiyyah RA, a gift from the ruler of Egypt.'),
+ src:[SR_MS,SR_IS]},
+{id:'fathmakkah', a:60, ce:'630M', h:'20 Ramadan 8H', ph:'md', c:'prg', e:'🏳️',
+ t:L('Pembukaan Kota Makkah','The Conquest of Makkah'),
+ d:L('10,000 tentera memasuki Makkah hampir tanpa pertumpahan darah. 360 berhala di sekeliling Kaabah dimusnahkan, dan baginda memaafkan penduduk Makkah.','10,000 troops entered Makkah almost without bloodshed; the 360 idols around the Kaaba were destroyed and he pardoned its people.'),
+ src:[SR_BK,'Surah an-Nasr',SR_RM], z:['kaabah','kunci-kaabah']},
+{id:'hunain', a:60, ce:'630M', h:'Syawal 8H', ph:'md', c:'prg', e:'⚔️',
+ t:L('Perang Hunain','Battle of Hunayn'),
+ d:L('Kaum Hawazin menyerang hendap di lembah Hunain. Barisan Muslimin hampir tewas, tetapi baginda tetap teguh di tempatnya sehingga kemenangan diperoleh.','Hawazin ambushed the Muslims in the valley; the ranks nearly broke, but he stood firm until victory came.'),
+ src:[SR_BK,'Surah at-Taubah 25–26',SR_RM], z:['jiranah']},
+{id:'taifkepung', a:60, ce:'630M', h:'Syawal 8H', ph:'md', c:'prg', e:'🏯',
+ t:L('Pengepungan Taif','Siege of Taif'),
+ d:L('Kota Taif dikepung lebih kurang 20 hari, kemudian pengepungan ditarik balik. Baginda mendoakan hidayah untuk Thaqif, dan mereka memeluk Islam pada tahun berikutnya.','Taif was besieged about 20 days, then the siege was lifted. He prayed for Thaqif\'s guidance; they embraced Islam the next year.'),
+ kh:L('Tempoh pengepungan: riwayat menyebut antara 10 hingga 40 hari.','Length of the siege: reports range from 10 to 40 days.'),
+ src:[SR_BK,SR_MS,SR_RM], z:['ibn-abbas']},
+{id:'jiranah', a:60, ce:'630M', h:'Zulkaedah 8H', ph:'md', c:'ib', e:'🕋',
+ t:L('Umrah dari Ji\'ranah','Umrah from al-Ji\'ranah'),
+ d:L('Selepas harta rampasan Hunain dibahagikan di Ji\'ranah, baginda berihram dari situ dan menunaikan umrah pada waktu malam.','After dividing the spoils of Hunayn at al-Ji\'ranah, he entered ihram there and performed umrah by night.'),
+ src:[SR_BK,SR_MS], z:['jiranah']},
+{id:'tabuk', a:61, ce:'630M', h:'Rejab 9H', ph:'md', c:'prg', e:'🏜️',
+ t:L('Ekspedisi Tabuk','The Tabuk expedition'),
+ d:L('30,000 tentera keluar ke Tabuk dalam musim panas yang sangat terik. Tentera Rom tidak muncul. Kisah Ka\'ab bin Malik RA yang tertinggal berlaku dalam ekspedisi ini.','30,000 men marched to Tabuk in fierce heat; the Byzantines did not appear. The story of Ka\'b ibn Malik RA, who stayed behind, comes from this campaign.'),
+ src:[SR_BK,'Surah at-Taubah 117–118',SR_RM]},
+{id:'wufud', a:61, ce:'631M', h:'9H', ph:'md', c:'dak', e:'🐫',
+ t:L('Tahun Perwakilan (\'Amul Wufud)','The Year of Delegations'),
+ d:L('Kabilah-kabilah dari seluruh Semenanjung Arab menghantar wakil ke Madinah untuk memeluk Islam.','Tribes from across Arabia sent delegations to Madinah to embrace Islam.'),
+ src:[SR_IH,SR_RM], z:['tiang-wufud']},
+{id:'hajiabubakar', a:61, ce:'631M', h:'Zulhijjah 9H', ph:'md', c:'ib', e:'🕋',
+ t:L('Abu Bakar RA memimpin haji','Abu Bakr RA leads the Hajj'),
+ d:L('Ali RA mengumumkan bahawa selepas tahun ini tiada musyrik boleh mengerjakan haji, dan tiada sesiapa boleh bertawaf tanpa pakaian.','Ali RA announced that after this year no idolater would perform Hajj and none would circle the Kaaba unclothed.'),
+ src:[SR_BK,'Surah at-Taubah 1–3']},
+{id:'ibrahimwafat', a:62, ce:'632M', h:'Syawal 10H', ph:'md', c:'kel', e:'🥀',
+ t:L('Ibrahim wafat','Death of Ibrahim'),
+ d:L('Ibrahim wafat ketika berumur ±18 bulan. Baginda menitiskan air mata dan bersabda, "Mata menangis, hati bersedih." Gerhana matahari berlaku pada hari itu.','Ibrahim died at about 18 months. He wept, saying, "The eye weeps and the heart grieves." A solar eclipse occurred that day.'),
+ kh:L('Bulan wafat diperselisihkan (Rabiulawal, Ramadan atau Syawal 10H).','The month is disputed (Rabi\' al-Awwal, Ramadan or Shawwal 10 AH).'),
+ src:[SR_BK], z:['baqi']},
+{id:'wada', a:62, ce:'632M', h:'Zulhijjah 10H', ph:'md', c:'ib', e:'🕋',
+ t:L('Haji Wada\' (Haji Perpisahan)','The Farewell Hajj'),
+ d:L('Satu-satunya haji yang dikerjakan baginda selepas hijrah, bersama lebih 100,000 orang. Seluruh cara haji diajar melalui perbuatan baginda.','His only Hajj after the Hijrah, with over 100,000 people; he taught all its rites by example.'),
+ src:[SR_MS+' (hadis Jabir RA)',SR_BK], z:['arafah','mina','khaif']},
+{id:'khutbah', a:62, ce:'632M', h:'9 Zulhijjah 10H', ph:'md', c:'dak', e:'📣',
+ t:L('Khutbah Wada\' di Arafah','The Farewell Sermon at Arafah'),
+ d:L('Di Wadi Uranah, baginda berkhutbah tentang kehormatan darah dan harta, hak wanita, dan berpegang kepada al-Quran. Ayat "Pada hari ini telah Aku sempurnakan agamamu" turun di Arafah.','At Wadi \'Uranah he spoke on the sanctity of life and property, the rights of women, and holding to the Qur\'an. "This day I have perfected your religion" was revealed at Arafah.'),
+ src:[SR_MS+' (hadis Jabir RA)',SR_BK,'Surah al-Ma\'idah 3'], z:['namirah','jabal-rahmah']},
+{id:'wafat', a:63, ce:'632M', h:'Rabiulawal 11H', ph:'md', c:'kel', e:'💔',
+ t:L('Rasulullah ﷺ wafat','The passing of the Prophet ﷺ'),
+ d:L('Baginda wafat pada hari Isnin di bilik Aisyah RA, dengan kepala di pangkuannya, dan dimakamkan di bilik itu. Kata-kata terakhir baginda: "Ar-Rafiq al-A\'la" (Teman Yang Maha Tinggi).','He died on a Monday in Aishah\'s room, his head in her lap, and was buried there. His last words: "the Highest Companion".'),
+ kh:L('Tarikh masyhur 12 Rabiulawal; ada pendapat 1 atau 2 Rabiulawal.','Commonly 12 Rabi\' al-Awwal; some say the 1st or 2nd.'),
+ src:[SR_BK,SR_MS,SR_RM], z:['makam','kubah-hijau']}
+];
+
+/* ============ Susun atur peta gaya atlas (dijana oleh skrip peta; jangan sunting tangan) ============
+   pins: [x,y, labelBM, labelEN, labBM[x,y,anchor,fs], labEN[...], dianjak]
+   areas: [teksBM, teksEN, x, y, putaran, kelas, fs, titikX?, titikY?] · koordinat dalam piksel gambar */
+const PETA_LAY = {"saudi":{"W":1200,"H":1122,"img":"peta-saudi.jpg","pins":[[298,807,"Makkah","Makkah",[350,886,"s",35],[350,886,"s",35],0],[297,502,"Madinah","Madinah",[341,514,"s",44],[341,514,"s",44],0],[200,773,"Jeddah","Jeddah",[156,783,"e",35],[156,783,"e",35],0],[402,815,"Taif","Taif",[446,827,"s",44],[446,827,"s",44],0],[221,566,"Badar","Badr",[260,578,"s",40],[260,578,"s",40],0],[175,382,"Al-'Ula","Al-'Ula",[136,392,"e",35],[136,392,"e",35],0],[268,407,"Khaibar","Khaybar",[307,418,"s",40],[307,418,"s",40],0],[116,280,"Tabuk","Tabuk",[154,291,"s",40],[154,291,"s",40],0],[134,538,"Yanbu","Yanbu",[134,606,"m",40],[134,606,"m",40],1],[682,531,"Riyadh","Riyadh",[726,543,"s",44],[726,543,"s",44],0],[871,413,"Dammam","Dammam",[907,424,"s",40],[907,424,"s",40],0],[202,475,"Bir Ali","Bir Ali",[163,486,"e",40],[163,486,"e",40],1],[205,661,"Juhfah","Al-Juhfah",[166,672,"e",40],[166,672,"e",40],1],[357,727,"Qarnul Manazil","Qarn al-Manazil",[357,632,"m",32],[357,632,"m",32],1],[310,907,"Yalamlam","Yalamlam",[271,918,"e",40],[271,918,"e",40],0],[441,683,"Zatu 'Irq","Dhat 'Irq",[480,694,"s",40],[480,694,"s",40],1]],"areas":[["LAUT MERAH","RED SEA",123,578,-52,"sea",36],["TELUK ARAB","ARABIAN GULF",943,354,-28,"sea",36],["JORDAN","JORDAN",160,102,0,"cty",36],["IRAQ","IRAQ",541,143,0,"cty",36],["YAMAN","YEMEN",631,1081,0,"cty",36],["UAE","UAE",1088,619,0,"cty",36],["Hijaz","Hijaz",474,586,0,"reg",36],["Najd","Najd",541,460,0,"reg",36],["Rub' al-Khali","Rub' al-Khali",854,830,0,"reg",36]],"route":[[298,807],[298,807],[199,734],[205,661],[205,661],[221,566],[221,566],[202,475],[297,502],[297,502]],"rl":null},"makkah":{"W":1200,"H":1150,"img":"peta-makkah.jpg","pins":[[611,651,"Masjidil Haram","Masjid al-Haram",[567,663,"e",44],[567,663,"e",44],0],[634,566,"Masjid Jin","Masjid al-Jinn",[673,577,"s",40],[673,577,"s",40],0],[763,468,"Gua Hira'","Cave of Hira'",[802,478,"s",40],[802,478,"s",40],0],[722,928,"Jabal Thur","Mount Thawr",[761,939,"s",40],[761,939,"s",40],0],[828,644,"Jamrah","Jamarat",[789,656,"e",40],[789,656,"e",40],0],[904,697,"Mina","Mina",[943,708,"s",40],[943,708,"s",40],0],[983,808,"Muhassir","Muhassir",[1022,819,"s",40],[1022,819,"s",40],0],[1041,868,"Muzdalifah","Muzdalifah",[1002,880,"e",40],[1002,880,"e",40],0],[1045,986,"Namirah","Namirah",[1006,997,"e",40],[1006,997,"e",40],0],[1117,944,"J. Rahmah","J. Rahmah",[1117,1057,"m",32],[1117,1057,"m",32],0],[1024,145,"Ji'ranah","Ji'ranah",[1062,156,"s",40],[1062,156,"s",40],0],[538,466,"Tan'im","Tan'im",[577,477,"s",40],[577,477,"s",40],0],[96,602,"Hudaibiah","Hudaybiyah",[134,613,"s",40],[134,613,"s",40],0],[418,538,"Muzium & Kiswah","Museum & Kiswah",[379,549,"e",40],[379,549,"e",40],0]],"areas":[],"route":[[611,651],[828,644],[904,697],[983,808],[1041,868],[1045,986],[1117,944]],"rl":null},"madinah":{"W":1200,"H":1300,"img":"peta-madinah.jpg","pins":[[643,808,"Masjid Nabawi","Prophet's Mosque",[599,817,"e",35],[599,817,"e",35],0],[765,828,"Baqi'","Baqi'",[804,839,"s",40],[804,839,"s",40],0],[572,862,"Ghamamah","Ghamamah",[534,874,"e",40],[534,874,"e",40],0],[591,736,"Saqifah","Saqifah",[630,747,"s",40],[630,747,"s",40],0],[721,1224,"Masjid Quba'","Quba' Mosque",[760,1235,"s",40],[760,1235,"s",40],0],[512,1036,"Masjid Jumu'ah","Jumu'ah Mosque",[551,1048,"s",40],[551,1048,"s",40],0],[264,612,"Qiblatain","Qiblatayn",[225,623,"e",40],[225,623,"e",40],0],[397,632,"Masjid Tujuh","Seven Mosques",[436,643,"s",40],[436,643,"s",40],0],[656,393,"Uhud","Uhud",[695,404,"s",40],[695,404,"s",40],0]],"areas":[["Bukit Uhud","Mount Uhud",783,331,0,"reg",36],["Jabal Sal'","Mount Sal'",566,567,0,"reg",36]],"route":[[317,587],[453,515],[622,489],[800,529]],"rl":["Parit Khandaq (anggaran)","Trench (approx.)",539,475]},"hijrah":{"W":1200,"H":1680,"img":"peta-hijrah.jpg","pins":[[863,1434,"Makkah","Makkah",[907,1446,"s",44],[907,1446,"s",44],0],[903,1512,"Gua Thur","Thawr",[942,1522,"s",40],[942,1522,"s",40],0],[579,1315,"Ikut jalan pantai","Coastal route",[618,1326,"s",40],[618,1326,"s",40],0],[563,1099,"Suraqah bin Malik","Suraqah ibn Malik",[602,1110,"s",40],[602,1110,"s",40],0],[654,900,"Khemah Ummu Ma'bad","Umm Ma'bad's tent",[693,911,"s",40],[693,911,"s",40],0],[817,243,"Quba'","Quba'",[856,254,"s",40],[856,254,"s",40],0],[744,206,"Jumu'ah","Jumu'ah",[706,217,"e",40],[706,217,"e",40],0],[813,157,"Madinah","Madinah",[857,169,"s",44],[857,169,"s",44],0]],"areas":[["Laut Merah","Red Sea",228,1058,-62,"sea",36],["HIJAZ","HIJAZ",1014,726,-70,"reg",36],["Jeddah","Jeddah",608,1415,0,"town",34,608,1415],["Rabigh","Rabigh",550,842,0,"town",34,550,892],["Badar","Badar",447,485,0,"town",34,447,485],["Usfan","Usfan",716,1257,0,"town",34,716,1257]],"route":[[863,1434],[903,1512],[579,1315],[563,1099],[654,900],[571,705],[629,498],[714,351],[817,243],[744,206],[813,157]],"rl":null}};
 
 /* ============ BELAJAR — 4 PANDUAN BARU ============ */
 const NIAT_JAMAK = [
@@ -4571,7 +5134,7 @@ function zFront(){
     <div class="bt3">${[['kaabah','🕋',L('Kaabah','Kaaba')],['haram','🕌',L('Masjidil Haram','Masjid al-Haram')],['nabawi','🌙',L('Masjid Nabawi','Prophet\'s Mosque')],['arafah','⛰️',L('Arafah','Arafah')],['jamarat','🪨',L('Jamarat','Jamarat')]].map(([k,e,t])=>`<button class="btn ghost sm" data-v360="${k}">${e} ${T(t)}</button>`).join('')}</div></div>
    ${ZREG.map(R=>{ const gs=ZGRP.filter(g=>g.reg===R.id); const n=ZIARAH.filter(z=>gs.some(g=>g.id===z.grp)).length;
      return `<section class="zreg2" style="--zc:${ZCOL[R.id]}"><div class="rhd"><span class="zdot">${R.e}</span><div><b>${esc(T(R.t))}</b><small>${esc(T(R.d))}</small></div>${R.id==='hijrah'?'':`<span class="n">${n}</span>`}</div>
-      ${R.id==='hijrah' ? `<div class="card hteaser2" data-go="ziarah/hijrah"><div class="hmini">${hijrahKitab(-1,true)}</div><div><b>${T(L('Jalan Hijrah 622M','The Hijrah route, 622 CE'))}</b><div class="small muted">${T(L('8 hentian · ±450 km · peta gaya kitab lama','8 stops · ~450 km · old-manuscript style map'))}</div><span class="btn sm" style="margin-top:8px">${T(L('Buka peta','Open map'))} ›</span></div></div>`
+      ${R.id==='hijrah' ? petaTeaser() : false ? `<div class="card hteaser2" data-go="ziarah/hijrah"><div class="hmini">${hijrahKitab(-1,true)}</div><div><b>${T(L('Jalan Hijrah 622M','The Hijrah route, 622 CE'))}</b><div class="small muted">${T(L('8 hentian · ±450 km · peta gaya kitab lama','8 stops · ~450 km · old-manuscript style map'))}</div><span class="btn sm" style="margin-top:8px">${T(L('Buka peta','Open map'))} ›</span></div></div>`
         : `<div class="agrid">${gs.map(zAreaCard).join('')}</div>`}</section>`; }).join('')}
    <div class="warnbox small">${T(L('Kisah sirah diringkaskan. Tempat bertanda ⚠️ belum dapat dipastikan — sila semak dengan mutawwif. Untuk hukum, rujuk ustaz.','Sirah stories are summarised. Places marked ⚠️ are unconfirmed — check with your mutawwif. For rulings, ask an ustaz.'))}</div>
    ${footer()}`;
@@ -4701,6 +5264,278 @@ VIEWS.ziarah = (r)=>{
   if(r.a) return _ziarahV1(r);
   return zFront();
 };
+
+/* ============ GARIS MASA KEHIDUPAN RASULULLAH ﷺ ============
+   Laluan: #ziarah/sirah  ·  Paparan: menegak ikut fasa (v) / ular ringkas (s)
+   Tekan peristiwa → kad butiran (sumber, khilaf ⚠️, pautan tempat ziarah) */
+const srById = id => SIRAH.find(x=>x.id===id);
+const srAge  = a => `${T(L('Umur','Age'))} ${a}`;
+const srWhen = x => `${x.ce} · ${x.h}`;
+
+function sirahTeaser(){
+  const pk=['lahir','wahyu','hijrah','badar','fathmakkah','wafat'].map(srById);
+  return `<div class="card srteaser" data-go="ziarah/sirah"><div class="srt-h"><span class="srt-ic">📜</span><div><b>${T(L('Garis Masa Kehidupan Rasulullah ﷺ','Timeline of the Prophet\'s ﷺ Life'))}</b>
+    <div class="small muted">${SIRAH.length} ${T(L('peristiwa','events'))} · ${T(L('umur 0–63 · 571–632M','age 0–63 · 571–632 CE'))}</div></div><span class="chev">›</span></div>
+    <div class="srt-strip">${pk.map(x=>`<span style="--pc:${SIRAH_PH[x.ph].c}"><i>${x.a}</i><small>${x.e}</small></span>`).join('<b></b>')}</div></div>`;
+}
+
+function sirahView(){
+  const v=S.srView||'v';
+  after(()=>{ document.querySelectorAll('[data-srv]').forEach(b=>b.onclick=()=>{ S.srView=b.dataset.srv; save(); render(); }); });
+  return `${zBar(null)}
+   <div class="srhero"><div class="h1" style="margin:0">📜 ${T(L('Garis Masa Kehidupan Rasulullah ﷺ','Timeline of the Prophet\'s ﷺ Life'))}</div>
+    <div class="small muted">${SIRAH.length} ${T(L('peristiwa','events'))} · ${T(L('dari kelahiran hingga wafat baginda','from his birth to his passing'))}</div></div>
+   <div class="segx srseg"><button class="${v==='v'?'on':''}" data-srv="v">📜 ${T(L('Penuh','Full'))}</button><button class="${v==='s'?'on':''}" data-srv="s">〰️ ${T(L('Ringkas','Overview'))}</button></div>
+   <div class="srleg">${Object.values(SIRAH_PH).map(p=>`<span><i style="background:${p.c}"></i>${esc(T(p.t))}</span>`).join('')}<span>⚠️ ${T(L('khilaf tarikh','date disputed'))}</span><span>📍 ${T(L('tempat ziarah','ziarah site'))}</span></div>
+   ${v==='s' ? sirahSnake() : sirahVert()}
+   <div class="warnbox small">${T(L('Umur dikira dalam tahun Qamariah dan merupakan anggaran lazim dalam kitab sirah, jadi mungkin berbeza 1 tahun daripada sumber lain. Tarikh bertanda ⚠️ diperselisihkan ulama; tekan peristiwa untuk lihat pendapat lain dan sumbernya.','Ages are in lunar years and are the usual approximations in the sirah books, so they may differ by a year from other sources. Dates marked ⚠️ are disputed; tap an event to see other views and sources.'))}</div>
+   ${footer()}`;
+}
+
+function sirahVert(){
+  return Object.entries(SIRAH_PH).map(([k,p])=>{ const L1=SIRAH.filter(x=>x.ph===k);
+    return `<section class="srph" style="--pc:${p.c}"><div class="srph-h"><span class="srph-e">${p.e}</span><div><b>${esc(T(p.t))}</b><small>${esc(T(p.r))} · ${L1.length} ${T(L('peristiwa','events'))}</small></div></div>
+     <div class="srv">${L1.map((x,i)=>{ const prevA=i>0?L1[i-1].a:-1;
+       return `<div class="sri" data-sr="${x.id}"><div class="sra ${x.a===prevA?'same':''}"><b>${x.a}</b><small>${T(L('umur','age'))}</small></div><div class="srdot">${x.e}</div>
+        <div class="src"><div class="srm">${esc(srWhen(x))} · <span>${SIRAH_CAT[x.c].e} ${esc(T(SIRAH_CAT[x.c].t))}</span></div><b>${esc(T(x.t))}</b><p>${esc(T(x.d))}</p>
+        ${(x.kh||x.z||x.go)?`<div class="srb">${x.kh?`<span class="kh">⚠️ ${T(L('Khilaf','Disputed'))}</span>`:''}${x.z?`<span>📍 ${x.z.length} ${T(L('tempat','sites'))}</span>`:''}${x.go?`<span>🗺️ ${T(L('Peta Hijrah','Hijrah map'))}</span>`:''}</div>`:''}</div></div>`; }).join('')}</div></section>`; }).join('');
+}
+
+function sirahCols(){ const w=Math.min(window.innerWidth, 1100); return w<480?5:w<760?6:w<1000?8:9; }
+function sirahSnake(){
+  const n=sirahCols(), rows=[];
+  for(let i=0;i<SIRAH.length;i+=n) rows.push(SIRAH.slice(i,i+n));
+  return `<div class="snk" style="--n:${n}">${rows.map((r,ri)=>{ const rev=ri%2===1, last=ri===rows.length-1;
+    return `<div class="snr ${rev?'rev':''} ${last?'last':''} ${!last?(rev?'tl':'tr'):''}" style="--k:${r.length}">${r.map((x,k)=>{ const i=ri*n+k; const ph=SIRAH_PH[x.ph];
+      return `<div class="snc" data-sr="${x.id}" style="--pc:${ph.c}">${i===0||SIRAH[i-1].ph!==x.ph?`<em class="snp">${ph.e} ${esc(T(ph.s))}</em>`:''}<div class="snb"><b>${x.a}</b>${x.kh?'<u>⚠️</u>':''}</div><span class="sne">${x.e}</span><small>${esc(T(x.t).replace(/\s*\(.*?\)/g,''))}</small></div>`; }).join('')}</div>`; }).join('')}</div>`;
+}
+
+function openSirah(id){
+  const i=SIRAH.findIndex(x=>x.id===id); if(i<0) return; const x=SIRAH[i], ph=SIRAH_PH[x.ph], cat=SIRAH_CAT[x.c];
+  const pv=SIRAH[i-1], nx=SIRAH[i+1];
+  openSheet(`<div class="srsheet" style="--pc:${ph.c}">
+   <div class="srs-top"><span class="srs-e">${x.e}</span><div><div class="srs-ph">${ph.e} ${esc(T(ph.t))} · ${cat.e} ${esc(T(cat.t))}</div><div class="h2" style="margin:2px 0 0">${esc(T(x.t))}</div></div></div>
+   <div class="srs-when"><div><b>${x.a}</b><small>${T(L('Umur baginda','His age'))}</small></div><div><b>${esc(x.ce)}</b><small>${T(L('Masihi','CE'))}</small></div><div><b>${esc(x.h)}</b><small>${T(L('Hijri','Hijri'))}</small></div></div>
+   <p class="srs-d">${esc(T(x.d))}</p>
+   ${x.kh?`<div class="warnbox"><b>⚠️ ${T(L('Khilaf ulama','Scholarly difference'))}</b><div>${esc(T(x.kh))}</div></div>`:''}
+   ${(x.z||x.go)?`<div class="h3s">📍 ${T(L('Tempat ziarah berkaitan','Related ziarah sites'))}</div><div class="srs-z">${(x.z||[]).map(id=>{ const z=zById(id); return z?`<div class="srz" data-go="ziarah/p/${z.id}"><div class="srzp">${photo(z.f,z.e,'fill','')}</div><b>${esc(T(z.t))}</b></div>`:''; }).join('')}
+     ${x.go?`<div class="srz srz-go" data-go="${x.go}"><div class="srzp">${typeof hijrahKitab==='function'?`<div class="hmini">${hijrahKitab(-1,true)}</div>`:'<div class="ph fill"><div class="phfb"><span>🗺️</span></div></div>'}</div><b>${T(L('Peta perjalanan Hijrah','Hijrah route map'))}</b></div>`:''}</div>`:''}
+   <div class="h3s">📚 ${T(L('Sumber','Sources'))}</div><div class="srs-src">${x.src.map(s=>`<span>${esc(s)}</span>`).join('')}</div>
+   <div class="row" style="margin-top:14px">${pv?`<button class="btn ghost" data-srs="${pv.id}">‹ ${pv.a} · ${esc(T(pv.t)).slice(0,22)}…</button>`:''}<div class="spacer"></div>${nx?`<button class="btn ghost" data-srs="${nx.id}">${nx.a} · ${esc(T(nx.t)).slice(0,22)}… ›</button>`:''}</div>
+  </div>`);
+  $('#sheetBody').scrollTop=0;
+}
+
+document.addEventListener('click', e=>{
+  const s=e.target.closest('[data-sr],[data-srs]'); if(!s) return;
+  e.preventDefault(); e.stopPropagation(); openSirah(s.dataset.sr||s.dataset.srs);
+}, true);
+let srRz; window.addEventListener('resize',()=>{ if(route().v==='ziarah' && route().a==='sirah' && (S.srView||'v')==='s'){ clearTimeout(srRz); srRz=setTimeout(()=>{ if($('.snk')?.style.getPropertyValue('--n')!=String(sirahCols())) render(); },200); } });
+
+/* sambung ke Ziarah: laluan #ziarah/sirah + kad di halaman depan Ziarah */
+const _ziarahV2 = VIEWS.ziarah;
+VIEWS.ziarah = r => r.a==='sirah' ? sirahView() : _ziarahV2(r);
+const _zFront1 = zFront;
+zFront = () => _zFront1().replace('<section class="zreg2"', sirahTeaser()+'<section class="zreg2"');
+
+/* ============ BAB PETA & HIJRAH: Arab Saudi · Kota Makkah · Kota Madinah · Jalan Hijrah (gaya atlas lama) ============
+   Kedudukan ikut longitud/latitud sebenar (anggaran). Pin bernombor → kad butiran → tempat ziarah. */
+const PK_KM = (a,b)=>{ const R=6371, r=x=>x*Math.PI/180, dLa=r(b[1]-a[1]), dLo=r(b[0]-a[0]); const h=Math.sin(dLa/2)**2+Math.cos(r(a[1]))*Math.cos(r(b[1]))*Math.sin(dLo/2)**2; return 2*R*Math.asin(Math.sqrt(h)); };
+const PETA = {
+ saudi:{ e:'🇸🇦', t:L('Peta Arab Saudi','Map of Saudi Arabia'), tt:L('Arab Saudi & Tanah Suci','Saudi Arabia & the Holy Land'),
+  d:L('Kedudukan Makkah, Madinah, Jeddah, Taif, Badar dan Al-\'Ula, 5 miqat, serta laluan Hijrah.','Where Makkah, Madinah, Jeddah, Taif, Badr and Al-\'Ula are, the 5 miqat, and the Hijrah route.'),
+  box:[34.5,56,16,32.5], km:500, o:[39.826,21.4225], oName:L('Masjidil Haram','Masjid al-Haram'),
+  seas:[
+   {p:[[34.96,29.36],[34.9,29.0],[34.75,28.4],[34.6,28.0],[35.2,27.9],[35.69,27.35],[36.45,26.24],[37.26,25.05],[38.06,24.09],[38.6,23.6],[39.03,22.8],[39.1,22.2],[39.18,21.5],[39.5,20.8],[40.27,20.15],[41.08,19.13],[41.7,18.0],[42.3,17.2],[42.55,16.9],[42.78,16.4],[42.9,15.5],[43.2,14.5],[41.2,14.3],[39.8,15.2],[39.45,15.6],[39.2,16.0],[38.6,18.0],[37.4,18.9],[37.2,19.6],[37.2,20.8],[36.9,21.9],[36.6,22.2],[35.8,23.3],[35.5,23.9],[35.0,24.6],[34.9,25.07],[34.6,25.6],[34.27,26.1],[33.95,26.75],[33.6,27.5],[34.25,27.75],[34.33,27.9],[34.52,28.5],[34.66,28.97],[34.9,29.5]], l:L('Laut Merah','Red Sea'), at:[36.7,24.0], rot:-52},
+   {p:[[48.8,30.4],[47.95,29.4],[48.4,28.5],[48.85,27.6],[49.6,27.1],[50.1,26.45],[50.5,25.8],[50.8,24.75],[51.3,26.15],[51.6,25.3],[51.55,24.3],[52.6,24.15],[54.4,24.4],[55.3,25.3],[56.0,26.0],[56.4,26.4],[56.2,27.2],[54.5,26.6],[52.6,27.4],[51.3,27.9],[50.3,29.3],[49.6,30.0]], l:L('Teluk Arab','Arabian Gulf'), at:[51.4,27.3], rot:-28},
+   {p:[[51.8,15.0],[52.2,16.2],[53.1,16.6],[54.1,17.0],[55.2,17.6],[56.0,18.0],[56.6,18.3],[57,15]], l:L('Laut Arab','Arabian Sea'), at:[54.4,16.4], rot:0}],
+  land:[[34.96,29.36],[34.9,29.0],[34.75,28.4],[34.6,28.0],[35.2,27.9],[35.69,27.35],[36.45,26.24],[37.26,25.05],[38.06,24.09],[38.6,23.6],[39.03,22.8],[39.1,22.2],[39.18,21.5],[39.5,20.8],[40.27,20.15],[41.08,19.13],[41.7,18.0],[42.3,17.2],[42.55,16.9],[42.78,16.4],[43.2,16.65],[43.3,17.5],[44.0,17.4],[45.4,17.33],[46.7,17.3],[47.5,17.4],[48.2,18.2],[49.1,18.6],[52.0,19.0],[55.0,20.0],[55.67,22.0],[55.2,22.7],[52.6,22.95],[51.6,24.25],[51.2,24.6],[50.8,24.75],[50.5,25.8],[50.1,26.45],[49.6,27.1],[48.85,27.6],[48.4,28.5],[47.7,28.5],[46.55,29.1],[44.7,29.2],[42.1,31.1],[40.4,31.95],[39.2,32.15],[37.0,31.5],[38.0,30.5],[37.5,30.0],[36.5,29.5],[36.07,29.19]],
+  tx:[[L('JORDAN','JORDAN'),36.3,31.0],[L('IRAQ','IRAQ'),44.2,30.4],[L('YAMAN','YEMEN'),45.8,16.6],[L('UAE','UAE'),54.0,23.4],[L('Hijaz','Hijaz'),41.3,23.3,1],[L('Najd','Najd'),44.2,25.0,1],[L('Rub\' al-Khali','Empty Quarter'),49.8,20.3,1]],
+  mts:[[40.3,21.0],[40.9,20.0],[41.6,19.0],[42.4,18.0],[43.4,17.7],[40.1,22.4],[39.9,23.4],[39.3,24.9],[38.3,26.3],[37.2,27.4],[36.3,28.5],[40.5,25.8],[41.2,27.5]],
+  route:{p:[[39.826,21.423],[39.85,21.33],[39.10,21.78],[39.06,22.30],[39.28,22.78],[39.08,23.25],[39.22,23.75],[39.45,24.15],[39.617,24.39],[39.611,24.47]], l:L('Laluan Hijrah','Hijrah route'), go:'ziarah/hijrah', lp:[40.0,23.2]},
+  pins:[
+   {lo:39.826,la:21.4225,n:L('Makkah','Makkah'),k:'city',lab:'b',go:'ziarah/peta/makkah',zs:['makkah-intro'],d:L('Kota Kaabah. Tekan untuk buka Peta Kota Makkah.','City of the Kaaba. Tap to open the Makkah City Map.')},
+   {lo:39.611,la:24.4672,n:L('Madinah','Madinah'),k:'city',lab:'r',go:'ziarah/peta/madinah',zs:['madinah-intro'],d:L('Kota Rasulullah ﷺ. Tekan untuk buka Peta Kota Madinah.','City of the Prophet ﷺ. Tap to open the Madinah City Map.')},
+   {lo:39.17,la:21.54,n:L('Jeddah','Jeddah'),k:'city',lab:'l',d:L('Pintu masuk utama jemaah melalui udara (Lapangan Terbang Antarabangsa King Abdulaziz) dan laut.','Main gateway for pilgrims by air (King Abdulaziz International Airport) and sea.')},
+   {lo:40.415,la:21.27,n:L('Taif','Taif'),k:'city',lab:'r',go:'ziarah/g/tf',d:L('Bandar tanah tinggi; tempat Rasulullah ﷺ berdakwah pada tahun ke-10 kenabian.','Highland city where the Prophet ﷺ made da\'wah in the 10th year of prophethood.')},
+   {lo:38.78,la:23.78,n:L('Badar','Badr'),k:'site',lab:'r',zs:['badar'],d:L('Medan Perang Badar, 17 Ramadan 2H.','Battlefield of Badr, 17 Ramadan 2 AH.')},
+   {lo:37.92,la:26.61,n:L('Al-\'Ula','Al-\'Ula'),k:'site',lab:'r',zs:['ula'],d:L('Madain Soleh (al-Hijr), tinggalan kaum Thamud.','Mada\'in Salih (al-Hijr), remains of Thamud.')},
+   {lo:39.29,la:25.70,n:L('Khaibar','Khaybar'),k:'site',lab:'r',d:L('Kubu Yahudi yang dibuka dalam Perang Khaibar, Muharram 7H.','Jewish forts taken in the Battle of Khaybar, Muharram 7 AH.')},
+   {lo:36.57,la:28.38,n:L('Tabuk','Tabuk'),k:'site',lab:'r',d:L('Destinasi ekspedisi terakhir Rasulullah ﷺ, Rejab 9H.','Destination of the Prophet\'s ﷺ last expedition, Rajab 9 AH.')},
+   {lo:38.06,la:24.09,n:L('Yanbu','Yanbu'),k:'town',lab:'l',d:L('Bandar pelabuhan di pantai Laut Merah.','Red Sea port city.')},
+   {lo:46.72,la:24.69,n:L('Riyadh','Riyadh'),k:'city',lab:'r',d:L('Ibu negara Arab Saudi.','Capital of Saudi Arabia.')},
+   {lo:50.1,la:26.43,n:L('Dammam','Dammam'),k:'town',lab:'l',d:L('Bandar utama wilayah timur.','Main city of the Eastern Province.')},
+   {lo:39.543,la:24.414,n:L('Bir Ali (Zul Hulaifah)','Bir Ali (Dhul Hulayfah)'),k:'miqat',lab:false,d:L('Miqat bagi jemaah dari arah Madinah. Paling jauh dari Makkah, ±430 km.','Miqat for those coming from Madinah; the farthest from Makkah, ~430 km.')},
+   {lo:39.147,la:22.696,n:L('Juhfah','Al-Juhfah'),k:'miqat',lab:false,d:L('Miqat bagi jemaah dari arah Syam dan Mesir, berhampiran Rabigh.','Miqat for those from Syria and Egypt, near Rabigh.')},
+   {lo:40.427,la:21.632,n:L('Qarnul Manazil','Qarn al-Manazil'),k:'miqat',lab:false,zs:['qarnul-manazil'],d:L('Miqat bagi jemaah dari arah Najd dan Taif. Jemaah Malaysia yang terbang ke Jeddah biasanya berniat dalam pesawat sebelum melintasinya.','Miqat for those from Najd and Taif; Malaysians flying to Jeddah usually make intention on board before crossing it.')},
+   {lo:39.87,la:20.53,n:L('Yalamlam','Yalamlam'),k:'miqat',lab:false,d:L('Miqat bagi jemaah dari arah Yaman.','Miqat for those from Yemen.')},
+   {lo:40.43,la:21.93,n:L('Zatu \'Irq','Dhat \'Irq'),k:'miqat',lab:false,d:L('Miqat bagi jemaah dari arah Iraq. Kedudukannya anggaran.','Miqat for those from Iraq; position approximate.')}
+  ]},
+ makkah:{ e:'🕋', t:L('Peta Kota Makkah','Makkah City Map'), tt:L('Kota Makkah & Masya\'ir','Makkah & the Mash\'ir'),
+  d:L('Masjidil Haram, Gua Hira\', Gua Thur, Mina, Muzdalifah, Arafah, Ji\'ranah, Hudaibiah dan lain-lain.','Masjid al-Haram, Hira\', Thawr, Mina, Muzdalifah, Arafah, Ji\'ranah, Hudaybiyah and more.'),
+  box:[39.58,40.02,21.30,21.60], km:5, o:[39.826,21.4225], oName:L('Masjidil Haram','Masjid al-Haram'),
+  tx:[[L('Mina','Mina'),39.892,21.434,1],[L('Muzdalifah','Muzdalifah'),39.955,21.398,1],[L('Padang Arafah','Plain of Arafah'),39.99,21.374,1],[L('ke Jeddah ›','to Jeddah ›'),39.63,21.405,1],[L('ke Taif ›','to Taif ›'),39.985,21.43,1]],
+  mts:[[39.86,21.47],[39.84,21.375],[39.80,21.40],[39.79,21.44],[39.88,21.44],[39.90,21.40],[39.95,21.41],[39.93,21.47],[39.97,21.50],[39.72,21.43],[39.70,21.52],[39.76,21.36],[39.88,21.35],[40.0,21.45],[39.67,21.35],[39.99,21.33],[39.82,21.52],[39.91,21.53]],
+  route:{p:[[39.826,21.4225],[39.873,21.421],[39.89,21.415],[39.915,21.395],[39.936,21.383],[39.966,21.352],[39.984,21.355]], l:L('Laluan Masya\'ir','Mash\'ir route')},
+  pins:[
+   {lo:39.826,la:21.4225,n:L('Masjidil Haram & Kaabah','Masjid al-Haram & the Kaaba'),k:'kaabah',lab:'l',zs:['kaabah','makkah-intro']},
+   {lo:39.8282,la:21.4318,n:L('Masjid Jin','Mosque of the Jinn'),k:'site',lab:false,zs:['masjid-jin']},
+   {lo:39.8592,la:21.4575,n:L('Jabal Nur & Gua Hira\'','Jabal an-Nur & Hira\''),k:'site',lab:'r',zs:['hira']},
+   {lo:39.8497,la:21.3770,n:L('Jabal Thur','Mount Thawr'),k:'site',lab:'l',zs:['thur']},
+   {lo:39.872,la:21.422,n:L('Jamrah & Masjid Bai\'ah','Jamarat & Bay\'ah Mosque'),k:'site',lab:false,zs:['jamrah','baiah-aqabah']},
+   {lo:39.889,la:21.4148,n:L('Mina & Masjid al-Khaif','Mina & al-Khayf Mosque'),k:'site',lab:false,zs:['mina','khaif']},
+   {lo:39.915,la:21.395,n:L('Wadi Muhassir','Wadi Muhassir'),k:'site',lab:false,zs:['muhassir']},
+   {lo:39.936,la:21.383,n:L('Muzdalifah','Muzdalifah'),k:'site',lab:false,zs:['muzdalifah']},
+   {lo:39.9666,la:21.3522,n:L('Masjid Namirah','Namirah Mosque'),k:'site',lab:'l',zs:['namirah']},
+   {lo:39.9842,la:21.3549,n:L('Jabal Rahmah','Jabal ar-Rahmah'),k:'site',lab:'b',zs:['jabal-rahmah','arafah']},
+   {lo:39.9553,la:21.5622,n:L('Masjid Ji\'ranah','Ji\'ranah Mosque'),k:'miqat',lab:'l',zs:['jiranah'],d:L('Miqat umrah dari Makkah (Tanah Halal).','Miqat for umrah from Makkah (outside the Haram).')},
+   {lo:39.792,la:21.466,n:L('Tan\'im (Masjid Aisyah)','Tan\'im (Aishah Mosque)'),k:'miqat',lab:'t',d:L('Tanah Halal terdekat (±5 km), tempat ramai jemaah berniat untuk umrah kedua dan seterusnya.','The nearest point outside the Haram (~5 km), where many make intention for further umrahs.')},
+   {lo:39.615,la:21.443,n:L('Masjid Hudaibiah','Hudaybiyah Mosque'),k:'miqat',lab:'r',zs:['hudaibiah']},
+   {lo:39.745,la:21.455,n:L('Muzium Dua Masjid Suci & Kompleks Kiswah','Two Holy Mosques Museum & Kiswah Complex'),k:'site',lab:false,zs:['muzium-makkah','kiswah'],d:L('Kawasan Umm al-Jud; kedudukan anggaran.','Umm al-Jud area; position approximate.')}
+  ]},
+ madinah:{ e:'🌴', t:L('Peta Kota Madinah','Madinah City Map'), tt:L('Kota Madinah al-Munawwarah','Al-Madinah al-Munawwarah'),
+  d:L('Masjid Nabawi, Baqi\', Quba\', Qiblatain, Masjid Tujuh, Uhud dan masjid-masjid sekitar.','The Prophet\'s Mosque, Baqi\', Quba\', Qiblatain, the Seven Mosques, Uhud and nearby mosques.'),
+  box:[39.55,39.665,24.425,24.541], km:2, o:[39.6112,24.4672], oName:L('Masjid Nabawi','the Prophet\'s Mosque'),
+  lava:[[39.645,24.465,7,13],[39.562,24.468,5,12]],
+  tx:[[L('Bukit Uhud','Mount Uhud'),39.625,24.5115,1],[L('Harrah Waqim','Harrat Waqim'),39.648,24.448,1],[L('Harrah al-Wabrah','Harrat al-Wabrah'),39.568,24.4505,1],[L('Jabal Sal\'','Mount Sal\''),39.607,24.4805,1]],
+  mts:[[39.59,24.518],[39.60,24.521],[39.61,24.522],[39.62,24.524],[39.63,24.523],[39.64,24.522],[39.65,24.519],[39.598,24.479],[39.582,24.508]],
+  route:{p:[[39.586,24.4845],[39.598,24.4875],[39.61,24.488],[39.622,24.4855]], l:L('Parit Khandaq (anggaran)','Trench (approx.)'), cls:'kh', lp:[39.604,24.4905]},
+  pins:[
+   {lo:39.6112,la:24.4672,n:L('Masjid Nabawi & Raudhah','The Prophet\'s Mosque & Raudhah'),k:'kaabah',lab:'r',ldx:7,zs:['masjid-asal','raudhah','makam','madinah-intro']},
+   {lo:39.6165,la:24.4665,n:L('Perkuburan Baqi\'','Al-Baqi\' Cemetery'),k:'site',lab:false,zs:['baqi']},
+   {lo:39.6085,la:24.4652,n:L('Masjid Ghamamah, Abu Bakar, Umar & Ali','Ghamamah, Abu Bakr, Umar & Ali Mosques'),k:'site',lab:false,zs:['ghamamah','m-abubakar','m-umar','m-ali','manakhah']},
+   {lo:39.6096,la:24.4694,n:L('Saqifah Bani Sa\'idah','Saqifah of Bani Sa\'idah'),k:'site',lab:false,zs:['saqifah']},
+   {lo:39.6173,la:24.4393,n:L('Masjid Quba\'','Quba\' Mosque'),k:'site',lab:'r',zs:['quba']},
+   {lo:39.6046,la:24.4566,n:L('Masjid al-Jumu\'ah','Al-Jumu\'ah Mosque'),k:'site',lab:'l',zs:['jumuah']},
+   {lo:39.5791,la:24.4842,n:L('Masjid Qiblatain','Masjid al-Qiblatayn'),k:'site',lab:'l',zs:['qiblatain']},
+   {lo:39.5962,la:24.478,n:L('Masjid Tujuh (al-Fath)','The Seven Mosques (al-Fath)'),k:'site',lab:'l',zs:['jabal-fath','khandak']},
+   {lo:39.6127,la:24.503,n:L('Syuhada Uhud & Bukit Rumat','Uhud Martyrs & Mount Rumat'),k:'site',lab:'r',zs:['uhud','maharis']}
+  ]}
+};
+const PETA_ORDER=['saudi','makkah','madinah'];
+
+/* ---------- Peta gaya atlas (gambar bukit sebenar + lapisan SVG). Tanpa zum; kawasan padat dibesarkan, bukan skala tepat. ---------- */
+const AM_LAY={ziarah:1,miqat:1,laluan:1};
+const AM_DIR=[L('utara','north'),L('timur laut','north-east'),L('timur','east'),L('tenggara','south-east'),L('selatan','south'),L('barat daya','south-west'),L('barat','west'),L('barat laut','north-west')];
+function amDir(a,b){ const dx=(b[0]-a[0])*Math.cos((a[1]+b[1])/2*Math.PI/180), dy=b[1]-a[1]; return T(AM_DIR[Math.round(((Math.atan2(dx,dy)*180/Math.PI+360)%360)/45)%8]); }
+const amKm=k=>k<10?k.toFixed(1):String(Math.round(k));
+function amDist(from,to,name){ const km=PK_KM(from,to); return S.lang==='en' ? `±${amKm(km)} km ${amDir(from,to)} of ${name}` : `±${amKm(km)} km arah ${amDir(from,to)} dari ${name}`; }
+const HJ_LL=[[39.826,21.4225],[39.8497,21.377],[39.10,21.78],[39.06,22.30],[39.28,22.78],[39.6173,24.4393],[39.6046,24.4566],[39.6112,24.4672]];
+function amKind(id,i){ return id==='hijrah' ? (i===0||i===7?'city':'site') : PETA[id].pins[i].k; }
+function amLayer(id,i){ return amKind(id,i)==='miqat'?'miqat':'ziarah'; }
+function amTitle(id){ return id==='hijrah' ? T(L('Jalan Hijrah · 622M','The Hijrah Route · 622 CE')) : T(PETA[id].tt); }
+function amMap(id){
+  const Q=PETA_LAY[id], hasM=id!=='hijrah'&&PETA[id].pins.some(p=>p.k==='miqat');
+  const b=(l,t)=>`<button data-aml="${l}" class="${AM_LAY[l]?'on':''}">${t}</button>`;
+  return `<div class="amlay">${b('ziarah',id==='hijrah'?'📍 '+T(L('Hentian','Stops')):'📍 '+T(L('Ziarah','Places')))}${hasM?b('miqat','🔷 Miqat'):''}${Q.route?b('laluan','〰️ '+T(L('Laluan','Route'))):''}</div>
+   <div class="amap" id="amap"><img src="${fotoSrc(Q.img)}" width="${Q.W}" height="${Q.H}" alt="${esc(amTitle(id))}"><svg id="amov" viewBox="0 0 ${Q.W} ${Q.H}" role="img" aria-label="${esc(amTitle(id))}"></svg></div>`;
+}
+function amDraw(id, sel, cam){
+  const Q=PETA_LAY[id], W=Q.W, H=Q.H, en=S.lang==='en'?1:0, svg=$('#amov'); if(!svg) return; let h='';
+  if(Q.route&&AM_LAY.laluan){ const d='M'+Q.route.map(p=>p.join(' ')).join(' L');
+    h+=`<path d="${d}" class="amr0"/><path d="${d}" class="amr"/>`;
+    if(Q.rl) h+=`<text class="amlb amrl" x="${Q.rl[2]}" y="${Q.rl[3]}" text-anchor="middle" font-size="32">${esc(Q.rl[en])}</text>`; }
+  Q.areas.forEach(a=>{ const [tb,te,x,y,rot,c,fs,dx,dy]=a, t=en?te:tb;
+    h+= c==='town' ? `<circle cx="${dx}" cy="${dy}" r="7" class="amdot"/><text class="amar town" x="${x+14}" y="${y+12}" font-size="${fs}">${esc(t)}</text>`
+      : `<text class="amar ${c}" x="${x}" y="${y}" text-anchor="middle" font-size="${fs}"${rot?` transform="rotate(${rot} ${x} ${y})"`:''}>${esc(t)}</text>`; });
+  let pH='', lH='';
+  Q.pins.forEach((p,i)=>{ if(i!==sel && !AM_LAY[amLayer(id,i)]) return; const [x,y]=p, k=amKind(id,i), s=i===sel, n=i+1;
+    const r=k==='city'||k==='kaabah'?30:27, fs=+(r*1.1).toFixed(1); let mk='';
+    if(k==='kaabah') mk=`<circle cx="${x}" cy="${y}" r="${r+10}" class="amring"/><rect x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" class="amkb"/><text class="amn inv" x="${x}" y="${y+fs*.36}" font-size="${fs}">${n}</text>`;
+    else if(k==='miqat') mk=`<rect x="${x-r*.82}" y="${y-r*.82}" width="${(r*1.64).toFixed(1)}" height="${(r*1.64).toFixed(1)}" transform="rotate(45 ${x} ${y})" class="ammq"/><text class="amn mq" x="${x}" y="${y+fs*.34}" font-size="${(fs*.92).toFixed(1)}">${n}</text>`;
+    else mk=`${k==='city'?`<circle cx="${x}" cy="${y}" r="${r+9}" class="amring thin"/>`:''}<circle cx="${x}" cy="${y}" r="${r}" class="amc"/><text class="amn" x="${x}" y="${y+fs*.36}" font-size="${fs}">${n}</text>`;
+    pH+=`<g class="amp${s?' sel':''}" data-am="${i}">${s?`<circle cx="${x}" cy="${y}" r="${r+22}" class="amhalo"/>`:''}${mk}<circle cx="${x}" cy="${y}" r="${r+24}" fill="transparent"/></g>`;
+    const lb=p[4+en]; lH+=`<text class="amlb ${k}${s?' sel':''}" x="${lb[0]}" y="${lb[1]}" text-anchor="${({s:'start',e:'end',m:'middle'})[lb[2]]}" font-size="${lb[3]}">${esc(p[2+en])}</text>`; });
+  const tt=amTitle(id);
+  h+=pH+lH+`<rect x="${W/2-290}" y="16" width="580" height="66" class="amtt"/><text x="${W/2}" y="62" class="amttx" text-anchor="middle" font-size="40">${esc(tt)}</text>`
+   +`<g transform="translate(72 ${H-80})"><circle r="40" class="amcp"/><path d="M0 -34 L9 0 L0 34 L-9 0Z" fill="#2b1a0e"/><path d="M0 -34 L9 0 L-9 0Z" fill="#9b2a1a"/><text y="-50" text-anchor="middle" class="amlb" font-size="34">${en?'N':'U'}</text></g>`
+   +(cam?`<text id="amcam" font-size="76" text-anchor="middle" transform="translate(${cam[0].toFixed(1)} ${(cam[1]-40).toFixed(1)})">🐪</text>`:'');
+  svg.innerHTML=h;
+}
+function amBindLayers(redraw, onList){ $$('[data-aml]').forEach(b=>b.onclick=()=>{ const l=b.dataset.aml; AM_LAY[l]=AM_LAY[l]?0:1; b.classList.toggle('on',!!AM_LAY[l]); onList&&onList(); redraw(); }); }
+function amThumb(id){ return `<div class="pkth amth"><img src="${fotoSrc(PETA_LAY[id].img)}" alt="" loading="lazy"><span>${esc(amTitle(id))}</span></div>`; }
+
+function pkCard(id,i){
+  const M=PETA[id], q=M.pins[i]; if(!q) return '';
+  const km=PK_KM(M.o,[q.lo,q.la]); const zs=(q.zs||[]).map(zById).filter(Boolean);
+  const dist = km<0.3 ? '' : `<span class="chip">📏 ${amDist(M.o,[q.lo,q.la],esc(T(M.oName)))} <small class="muted">(${T(L('garis lurus','straight line'))})</small></span>`;
+  const moved = PETA_LAY[id].pins[i][6] ? `<div class="small muted" style="margin-top:6px">ℹ️ ${T(L('Di peta, nombor ini dianjak sedikit supaya tidak bertindih dengan tempat lain.','On the map this number is shifted slightly so it does not overlap other places.'))}</div>` : '';
+  return `<div class="row" style="gap:8px;flex-wrap:wrap"><span class="chip on">${i+1}</span><b>${esc(T(q.n))}</b>${q.k==='miqat'?`<span class="chip">🔷 ${T(L('Miqat / Tanah Halal','Miqat / outside Haram'))}</span>`:''}</div>
+   ${q.d?`<div class="small" style="margin-top:6px">${esc(T(q.d))}</div>`:zs[0]?`<div class="small" style="margin-top:6px">${esc(T(zs[0].lead))}</div>`:''}
+   <div style="margin-top:8px">${dist}</div>${moved}
+   ${(zs.length||q.go)?`<div class="pkz">${q.go?`<button class="btn sm" data-go="${q.go}">${q.go.includes('peta/')?'🗺️':'›'} ${T(L('Buka','Open'))} ${esc(T(q.go.includes('peta/')?PETA[q.go.split('/').pop()].t:q.n))}</button>`:''}${zs.map(z=>`<div class="srz" data-go="ziarah/p/${z.id}"><div class="srzp">${photo(z.f,z.e,'fill','')}</div><b>${esc(T(z.t))}</b></div>`).join('')}</div>`:''}`;
+}
+
+function petaView(id){
+  const M=PETA[id]; if(!M) return petaHome(); const R=ZREG.find(x=>x.id==='hijrah');
+  const key='_pk_'+id; const sel=Math.min(S[key]??0, M.pins.length-1);
+  after(()=>{ let cur=sel;
+    const dim=()=>$$('.pkli').forEach((x,j)=>x.classList.toggle('dim',!AM_LAY[amLayer(id,j)]));
+    const setSel=i=>{ cur=i; S[key]=i; amDraw(id,i); $$('.pkli').forEach((x,j)=>x.classList.toggle('on',i===j)); const c=$('#pkcard'); if(c) c.innerHTML=pkCard(id,i); bindAmPins(); };
+    const bindAmPins=()=>$$('#amov .amp').forEach(g=>g.onclick=()=>setSel(+g.dataset.am));
+    $$('.pkli').forEach((x,i)=>x.onclick=()=>{ setSel(i); $('#amap').scrollIntoView({behavior:'smooth',block:'nearest'}); });
+    amBindLayers(()=>setSel(cur),dim); dim(); setSel(sel); });
+  const others=PETA_ORDER.filter(x=>x!==id);
+  return `${zBar(R)}<div class="h1" style="margin:4px 0 8px">${M.e} ${esc(T(M.t))}</div>
+   <div class="hwrap2"><div class="hjcol">${amMap(id)}
+     <div class="card" id="pkcard" style="border-color:var(--acc);margin-top:10px"></div>
+     <div class="small muted" style="text-align:center;margin-top:6px">${T(L('Peta ikut arah sebenar, bukan skala tepat. Jarak sebenar ada dalam kad. Tekan nombor pada peta atau senarai.','The map follows real directions but is not to scale; real distances are in the card. Tap a number on the map or in the list.'))}</div></div>
+   <div><div class="tipbox">${esc(T(M.d))}</div>
+    <div class="tl stag pklist">${M.pins.map((q,i)=>`<div class="pkli tli ${q.k}"><span class="tln">${i+1}</span><div><b>${esc(T(q.n))}</b>${q.k==='miqat'?` <span class="small muted">🔷 ${T(L('miqat','miqat'))}</span>`:''}</div></div>`).join('')}</div></div></div>
+   <div class="h2">🗺️ ${T(L('Peta lain','Other maps'))}</div><div class="pkgrid">${others.map(petaCard).join('')}${petaHijrahCard()}</div>`;
+}
+function petaCard(id){ const M=PETA[id]; return `<div class="pkcd" data-go="ziarah/peta/${id}">${amThumb(id)}<div class="at"><b>${M.e} ${esc(T(M.t))}</b><small>${M.pins.length} ${T(L('tempat','places'))}</small></div></div>`; }
+function petaHijrahCard(){ return `<div class="pkcd" data-go="ziarah/hijrah">${amThumb('hijrah')}<div class="at"><b>🐪 ${T(L('Jalan Hijrah 622M','The Hijrah route, 622 CE'))}</b><small>${T(L('8 hentian · ±450 km','8 stops · ~450 km'))}</small></div></div>`; }
+function petaTeaser(){ return `<div class="pkgrid">${PETA_ORDER.map(petaCard).join('')}${petaHijrahCard()}</div>`; }
+function petaHome(){ const R=ZREG.find(x=>x.id==='hijrah'); return `${zBar(R)}<div class="h1" style="margin:4px 0 8px">🗺️ ${T(L('Peta & Hijrah','Maps & Hijrah'))}</div><div class="pkgrid">${PETA_ORDER.map(petaCard).join('')}${petaHijrahCard()}</div>`; }
+
+/* Hijrah: peta atlas baharu + unta (menggantikan hijrahView2 lama) */
+hijrahView2 = function(){
+  const Q=PETA_LAY.hijrah, N=HIJRAH.steps.length; const sel=Math.min(S._hj??0,N-1);
+  after(()=>{ let cur=sel, anim=null, cam=[...Q.pins[sel]];
+    const draw=()=>{ amDraw('hijrah',cur,cam); $$('#amov .amp').forEach(g=>g.onclick=()=>{ stop(); setSel(+g.dataset.am); }); };
+    const card=i=>{ const s=HIJRAH.steps[i]; const c=$('#hjcard'); if(!c) return;
+      const chips = i ? `<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap"><span class="chip">📏 ${amDist(HJ_LL[0],HJ_LL[i],'Makkah')}</span><span class="chip">↔ ±${amKm(PK_KM(HJ_LL[i-1],HJ_LL[i]))} km ${T(L('dari hentian','from stop'))} ${i}</span></div>` : '';
+      const mv = Q.pins[i][6] ? `<div class="small muted" style="margin-top:6px">ℹ️ ${T(L('Di peta, nombor ini dianjak sedikit supaya tidak bertindih.','On the map this number is shifted slightly to avoid overlap.'))}</div>` : '';
+      c.innerHTML=`<div class="row"><span class="chip on">${i+1}</span><b>${s.e} ${esc(T(s.t))}</b></div><div class="small" style="margin-top:6px">${esc(T(s.d))}</div>${chips}${mv}`; };
+    const setSel=(i,moveCam=true)=>{ cur=i; S._hj=i; if(moveCam) cam=[...Q.pins[i]]; $$('.hstep').forEach((x,j)=>x.classList.toggle('on',i===j)); card(i); draw(); };
+    const playTxt=()=>'▶ '+T(L('Perjalanan penuh','Full journey'));
+    const stop=()=>{ if(anim){ cancelAnimationFrame(anim); anim=null; const b=$('#hjPlay'); if(b) b.textContent=playTxt(); } };
+    $$('.hstep').forEach((x,i)=>x.onclick=()=>{ stop(); setSel(i); $('#amap').scrollIntoView({behavior:'smooth',block:'nearest'}); });
+    $('#hjPrev').onclick=()=>{ stop(); setSel(Math.max(0,cur-1)); };
+    $('#hjNext').onclick=()=>{ stop(); setSel(Math.min(N-1,cur+1)); };
+    amBindLayers(draw);
+    $('#hjPlay').onclick=()=>{ if(anim){ stop(); return; }
+      const pts=Q.route, seg=[0]; for(let i=1;i<pts.length;i++) seg.push(seg[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1])); const len=seg[seg.length-1];
+      const at=l=>{ let i=1; while(i<seg.length-1&&seg[i]<l) i++; const t=(l-seg[i-1])/((seg[i]-seg[i-1])||1); return [pts[i-1][0]+(pts[i][0]-pts[i-1][0])*t, pts[i-1][1]+(pts[i][1]-pts[i-1][1])*t]; };
+      const stopL=Q.pins.map(p=>{ let best=0,bd=1e18; for(let l=0;l<=len;l+=2){ const q=at(l), d=(q[0]-p[0])**2+(q[1]-p[1])**2; if(d<bd){bd=d;best=l;} } return best; });
+      const dur=15000, t0=performance.now(); $('#hjPlay').textContent='⏸ '+T(L('Berhenti','Stop')); setSel(0);
+      const step=t=>{ if(!$('#amov')){ anim=null; return; } const k=Math.min(1,(t-t0)/dur), l=k*len; cam=at(l); let c=0; stopL.forEach((s,i)=>{ if(l>=s-2) c=i; });
+        if(c!==cur) setSel(c,false); const e=$('#amcam'); if(e) e.setAttribute('transform',`translate(${cam[0].toFixed(1)} ${(cam[1]-40).toFixed(1)})`);
+        if(k<1) anim=requestAnimationFrame(step); else { anim=null; $('#hjPlay').textContent=playTxt(); } };
+      anim=requestAnimationFrame(step); };
+    setSel(sel);
+  });
+  const R=ZREG.find(x=>x.id==='hijrah');
+  return `${zBar(R)}<div class="h1" style="margin:4px 0 8px">🐪 ${T(L('Hijrah Rasulullah ﷺ','The Hijrah of the Prophet ﷺ'))}</div>
+   <div class="hwrap2"><div class="hjcol">${amMap('hijrah')}
+     <div class="segx hjbtn"><button id="hjPrev">◀ ${T(L('Sebelum','Prev'))}</button><button class="on" id="hjPlay">▶ ${T(L('Perjalanan penuh','Full journey'))}</button><button id="hjNext">${T(L('Seterus','Next'))} ▶</button></div>
+     <div class="card" id="hjcard" style="border-color:var(--acc)"></div>
+     <div class="small muted" style="text-align:center;margin-top:6px">${T(L('Peta ikut arah sebenar, bukan skala tepat; laluan tepat ialah anggaran ahli sirah.','The map follows real directions but is not to scale; the exact route is the sirah historians\' estimate.'))}</div></div>
+   <div><div class="tipbox">${esc(T(HIJRAH.intro))}</div>
+   <div class="tl stag">${HIJRAH.steps.map((s,i)=>`<div class="hstep tli"><span class="tln">${i+1}</span><div><b>${s.e} ${esc(T(s.t))}</b><div class="small">${esc(T(s.d))}</div></div></div>`).join('')}</div></div></div>
+   <div class="h2">🌱 ${T(L('Pengajaran','Lessons'))}</div><div class="card list">${HIJRAH.lesson.map(x=>`<div class="li"><span class="ic">✨</span><div>${esc(T(x))}</div></div>`).join('')}</div>
+   <div class="h2">📍 ${T(L('Tempat berkaitan','Related places'))}</div>
+   <div class="zrow">${['thur','quba','jumuah','abu-ayub','iziq'].map(zById).filter(Boolean).map(zCard).join('')}</div>
+   <div class="h2">🗺️ ${T(L('Peta lain','Other maps'))}</div><div class="pkgrid">${PETA_ORDER.map(petaCard).join('')}</div>`;
+};
+
+/* sambung laluan: #ziarah/peta, #ziarah/peta/<id> */
+const _ziarahV3 = VIEWS.ziarah;
+VIEWS.ziarah = r => r.a==='peta' ? (r.b?petaView(r.b):petaHome()) : _ziarahV3(r);
+/* butang peta pada kad pengenalan kota */
+const _zPlace2b = zPlace2;
+zPlace2 = id => { let h=_zPlace2b(id); const z=zById(id); if(z && z.go) h=h.replace('<div class="zmas">', `<div class="card pkcta" data-go="${z.go}"><span>🗺️</span><div><b>${T(L('Lihat di peta','See on the map'))}</b><div class="small muted">${esc(T(PETA[z.go.split('/').pop()]?.t||''))}</div></div><span class="chev">›</span></div><div class="zmas">`); return h; };
 
 /* ============================================================
    PWA: service worker, muat turun offline (dengan bar kemajuan),
