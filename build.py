@@ -3,7 +3,7 @@
 import base64, json, os, sys
 R=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(R,'src')
 rd=lambda f: open(os.path.join(S,f),encoding='utf-8').read()
-js='\n'.join(rd(f) for f in ['prelude.js','data_doa.js','data_steps.js','data_check.js','data_tips.js','data_quiz.js','data_foto.js','data_kredit.js','data_ziarah1.js','data_ziarah2.js','data_ziarah3.js','data_belajar.js','data_fiqh.js','app.js','app_ziarah.js','app_jalan.js','app_fiqh.js','app_cari.js','app_v360.js','app_ziarah2.js','pwa.js'])
+js='\n'.join(rd(f) for f in ['prelude.js','data_doa.js','data_steps.js','data_check.js','data_tips.js','data_quiz.js','data_foto.js','data_kredit.js','data_ziarah1.js','data_ziarah2.js','data_ziarah3.js','data_sirah.js','data_belajar.js','data_fiqh.js','app.js','app_ziarah.js','app_jalan.js','app_fiqh.js','app_cari.js','app_v360.js','app_ziarah2.js','app_sirah.js','pwa.js'])
 emb={'audio':{},'img':{},'foto':{}}
 if '--embed' in sys.argv:
   for k,d,mime in [('audio','media/audio','audio/mpeg'),('img','media/img','image/png')]:
