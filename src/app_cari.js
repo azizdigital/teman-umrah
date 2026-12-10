@@ -49,13 +49,15 @@ function srIndex(){
   FIQH.forEach(f=>add('belajar',f.ic,T(f.t), srCollect([f.s,f.sec,f.table]).join(' · '), {go:f.go||'learn/fiqh/'+f.id}));
   Object.values(FIELD).forEach(F=>F.li.forEach(x=>add('belajar',x.ic,`${T(F.t)} · ${T(x.q)}`, T(x.a), {go:'learn/fiqh/masalah'})));
   GLOSS.forEach(g=>add('belajar','📖',`${T(L('Glosari','Glossary'))} · ${T(g.t)}`, T(g.d)+' '+(g.v||[]).join(' '), {go:'learn/glosari/'+g.k}));
-  if(typeof LEARN_NEW!=='undefined'){ const src={jq:JQ,veh:VEH,jenazah:JENAZAH,arab:ARAB};
+  if(typeof LEARN_NEW!=='undefined'){ const src={jq:JQ,veh:VEH,jenazah:JENAZAH,sujud:SUJUD,arab:ARAB};
     Object.entries(LEARN_NEW).forEach(([k,x])=>add('belajar',x.e,T(x.t), srCollect([x.d, src[k]]).join(' · '), {go:'learn/'+k})); }
   MUSTAJAB.forEach(m=>add('belajar','🤲',T(L('Tempat mustajab doa','Places where dua is answered')), T(m), {go:'learn/mustajab'}));
   TIPS.forEach(t=>add('tips','💡',T(t.t),'', {tip:t}));
   NEWS.forEach(n=>add('tips',n.icon,T(n.t),T(n.d),{go:'news'}));
   SCAMS.forEach(n=>add('tips',n.icon,T(n.t),T(n.d),{go:'mod/scam'}));
-  CHECK.forEach(c=>add('check','✅',T(c.t), c.tip?T(c.tip):'', {go:'check/'+c.cat}));
+  PREP.forEach(c=>add('check','✅',T(c.t), c.tip?T(c.tip):'', {go:'check/prep/'+c.g}));
+  PACK.forEach(c=>add('check','🧳',T(c.t), c.tip?T(c.tip):'', {go:'check/pack'}));
+  LEGS.forEach(l=>l.groups.forEach(g=>g.items.forEach(x=>{ if(x!==FINAL) add('check','🛫',`${l.code} · ${T(x.t)}`, x.tip?T(x.tip):'', {go:'check/leg/'+l.id}); })));
   ZIARAH.forEach(z=>add('ziarah',z.e||'📍',T(z.t), srCollect(z).join(' · '), {go:'ziarah/p/'+z.id}));
   _srIdx=I; _srLang=S.lang; return I;
 }

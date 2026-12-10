@@ -6,6 +6,7 @@ const TIP_CATS = [
  {id:'makkah',    icon:'🕋', t:L('Di Makkah','In Makkah')},
  {id:'madinah',   icon:'🌙', t:L('Di Madinah','In Madinah')},
  {id:'sihat',     icon:'🩺', t:L('Kesihatan','Health')},
+ {id:'sejuk',     icon:'❄️', t:L('Musim sejuk','Winter')},
  {id:'keluarga',  icon:'👨‍👩‍👧', t:L('Keluarga & warga emas','Family & elderly')},
  {id:'duit',      icon:'🛍️', t:L('Duit, makan & belanja','Money, food & shopping')},
  {id:'hati',      icon:'💚', t:L('Adab & hati','Manners & heart')}
@@ -23,6 +24,8 @@ const TIPS = [
  ['persiapan','web',L('Sampai di airport 4 jam sebelum penerbangan pulang. Power bank dalam hand carry; air zamzam jangan dalam bagasi check-in.','Arrive at the airport 4 hours before departure. Power banks in hand carry; no Zamzam in checked bags.')],
  ['persiapan','buku',L('Simpan Riyal & Ringgit dalam dompet berasingan; duit kecil dalam pouch sendiri.','Keep Riyal & Ringgit in separate wallets; small notes in their own pouch.')],
  ['persiapan','buku',L('Jangan guna beg rafia/plastik — mudah koyak semasa pengendalian bagasi.','Avoid raffia/plastic bags — they tear in baggage handling.')],
+ ['persiapan','buku',L("Bawa 1–2 telekung sahaja; jubah atau abaya yang menutup aurat sah untuk solat.","Bring just 1–2 telekung; a modest jubah or abaya is valid for prayer.")],
+ ['persiapan','buku',L("Tidur cukup pada minggu terakhir; jangan berjaga malam untuk siapkan beg.","Sleep well in the final week; don't stay up late packing.")],
  // MAKKAH
  ['makkah','fb',L('Tawaf paling lengang: tengah malam, 2–4 pagi, selepas Subuh, atau waktu panas selepas Zuhur.','Quietest tawaf: midnight, 2–4am, after Fajr, or in the heat after Dhuhr.')],
  ['makkah','fb',L('Datang ke masjid ~1–1.5 jam awal. Lewat = tak dapat dataran (Makkah) / tak dapat masuk dalam (wanita, Madinah).','Arrive ~1–1.5 hours early. Late = no courtyard (Makkah) / no space inside (women, Madinah).')],
@@ -55,6 +58,20 @@ const TIPS = [
  ['sihat','web',L('Garam rehidrasi setiap hari — air biasa tidak menggantikan elektrolit dalam cuaca panas. Kurangkan kopi/teh.','Rehydration salts daily — plain water does not replace electrolytes in the heat. Limit coffee/tea.')],
  ['sihat','buku',L('Urut kaki dengan minyak sebelum tidur & tukar stokin setiap hari.','Massage your feet with oil before bed & change socks daily.')],
  ['sihat','buku',L('Tidur sebentar selepas Zuhur/Asar untuk tenaga ibadah malam.','Nap after Dhuhr/Asr to save energy for night worship.')],
+ ['sihat','fb',L("Basuh kurma, kismis dan buah kering sebelum dimakan.","Wash dates, raisins and dried fruit before eating.")],
+ ['sihat','fb',L("Minum air dari dispenser atau zamzam; jangan masak air dari paip sinki bilik.","Drink from dispensers or Zamzam; don't boil water from the room's sink tap.")],
+ // MUSIM SEJUK (Nov–Feb)
+ ['sejuk','fb',L("Madinah boleh turun bawah 10°C pada waktu malam. Angin kering dan tajam — jaket nipis tidak cukup.","Madinah can drop below 10°C at night. The wind is dry and sharp — a thin jacket isn't enough.")],
+ ['sejuk','fb',L("Pakai berlapis: baju thermal, jubah, kemudian jaket tahan angin. Senang buka bila masuk masjid yang berhawa dingin.","Layer up: thermal top, jubah, then a windproof jacket. Easy to remove inside the air-conditioned mosque.")],
+ ['sejuk','fb',L("Waktu paling sejuk: sebelum Subuh dan lepas Isyak. Jangan keluar hotel tanpa jaket; tutup leher dan telinga.","Coldest times: before Fajr and after Isha. Don't leave the hotel without a jacket; cover your neck and ears.")],
+ ['sejuk','buku',L("Lelaki dalam ihram tidak boleh pakai thermal, beanie atau stokin. Bawa kain ihram yang lebih tebal dan selimut kecil untuk dibalut.","Men in ihram can't wear thermals, beanies or socks. Bring a thicker ihram and a small blanket to wrap up.")],
+ ['sejuk','buku',L("Wanita dalam ihram boleh pakai stokin tebal dan inner panas, tetapi tidak boleh pakai sarung tangan.","Women in ihram may wear thick socks and warm inners, but not gloves.")],
+ ['sejuk','fb',L("Lantai masjid dan marmar dataran sangat sejuk. Pakai stokin tebal (di luar ihram bagi lelaki) dan tukar bila basah.","Mosque floors and courtyard marble get very cold. Wear thick socks (outside ihram for men) and change them when wet.")],
+ ['sejuk','fb',L("Bibir merekah, tumit pecah, kulit tangan menggelupas. Pakai pelembap tanpa wangian setiap hari walaupun kulit rasa OK.","Cracked lips, split heels, peeling hands. Use fragrance-free moisturiser daily even if your skin feels fine.")],
+ ['sejuk','fb',L("Minum air walaupun tidak dahaga — udara sejuk tetap mengeringkan badan.","Drink water even if you're not thirsty — cold air still dehydrates you.")],
+ ['sejuk','fb',L("Cuaca sejuk buat jemaah rasa kuat dan terus paksa diri. Otot tegang dan kaki kebas lebih mudah terseliuh — rehat antara tawaf, saie dan ziarah.","Cool weather makes pilgrims feel strong and push too hard. Tight muscles and numb feet sprain easily — rest between tawaf, sa'i and ziyarah.")],
+ ['sejuk','fb',L("Rasa tidak sihat? Beritahu mutawwif dan rehat di hotel. Tinggalkan ziarah jika perlu.","Feeling unwell? Tell your mutawwif and rest at the hotel. Skip a ziyarah if you need to.")],
+ ['sejuk','buku',L("Jalan ke Taif dan al-Hada lebih sejuk daripada Makkah — bawa jaket.","Taif and al-Hada are colder than Makkah — bring a jacket.")],
  // KELUARGA
  ['keluarga','fb',L('Jangan lepaskan ibu bapa uzur pergi seorang — rakan sebilik yang terpaksa menjaga.','Do not send frail parents alone — roommates end up caring for them.')],
  ['keluarga','fb',L('Ibu bapa 60+: upah awal servis mutawwif + kerusi roda (~350–550 riyal) — susah cari saat akhir.','Parents 60+: book a mutawwif + wheelchair service early (~350–550 riyal) — hard to find last minute.')],
@@ -76,6 +93,7 @@ const TIPS = [
  ['hati','fb',L('Hajar Aswad & Raudhah itu sunat — jangan sampai menyakiti orang atau berasak dengan bukan mahram.','The Black Stone & Rawdah are Sunnah — do not hurt others or push against non-mahram.')],
  ['hati','fb',L('Hadkan hari untuk shopping; kurangkan media sosial — data cukup untuk keluarga, bank & Nusuk.','Limit shopping days; cut social media — enough data for family, banking & Nusuk.')],
  ['hati','fb',L('Rindu Tanah Suci selepas pulang ("umrah blues") itu normal — tanda hati yang hidup.','Missing the Holy Land after returning ("Umrah blues") is normal — a sign of a living heart.')],
+ ['hati','buku',L("Jangan termakan cerita “balasan di Tanah Suci” yang menakutkan. Pergi dengan bersangka baik kepada Allah.","Don't be swayed by scary “retribution in the Holy Land” stories. Go with good thoughts of Allah.")],
  ['hati','buku',L('Senyum, beri salam, tolong angkat kerusi roda orang tua, sedekah kurma/air — amalan kecil, pahala besar.','Smile, greet, help with wheelchairs, share dates/water — small deeds, big rewards.')],
  ['hati','buku',L('Bila ditolak/dihimpit: ingat semua datang untuk ibadah. Baca "Allahumma inni a\'uzu bika minal hammi wal hazan".','When pushed: everyone came to worship. Recite "Allahumma inni a\'uzu bika minal hammi wal hazan".')]
 ].map((r,i)=>({id:'t'+i, cat:r[0], src:r[1], t:r[2]}));

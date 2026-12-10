@@ -950,3 +950,34 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 .pkth.amth{position:relative;display:block;background:#e9dcb6}
 .pkth.amth img{width:100%;height:100%;object-fit:cover;display:block}
 .pkth.amth span{position:absolute;left:4px;right:4px;bottom:6px;text-align:center;font-family:Fell,Georgia,serif;font-style:italic;color:#2b1a0e;font-size:14px;text-shadow:0 0 4px #f4eacc,0 0 6px #f4eacc,0 0 8px #f4eacc}
+/* ---------- 3 CHECKLIST (app_check.js) ---------- */
+.cktabs{margin:8px 0 12px}
+.cktabs button{font-size:13.5px}
+.cktrip{margin-bottom:10px}
+.ckstep{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:var(--tx);font-size:20px;font-weight:700;cursor:pointer;flex:none}
+.ckdays{min-width:66px;text-align:center}
+.ckqty{flex:none;margin-left:4px;padding-top:2px;color:var(--acc);font-size:14px;max-width:38%;text-align:right}
+.cktags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.cktag{font-size:10.5px;font-weight:800;padding:2px 6px;border-radius:6px;background:var(--card2);color:var(--tx2)}
+.ci.on .ckqty,.ci.on .cktag{text-decoration:none}
+.cklinks{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.cksub{font-size:12px;font-weight:800;color:var(--acc);letter-spacing:.4px;text-transform:uppercase;padding:12px 12px 4px}
+.ckdate{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.ckdate span{flex:1}.ckdate input{width:auto;min-width:150px}
+.ckleg{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:2px;border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:14px;padding:9px 12px;cursor:pointer;min-width:128px;text-align:left}
+.ckleg b{font-size:12px;opacity:.8}.ckleg span{font-size:13.5px;font-weight:700}
+.ckleg.on{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.ckfinal{color:var(--acc)}.ckfinal .box{border-color:var(--acc);color:var(--acc)}
+.ckhead{border:1.5px solid var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--card));border-radius:16px;padding:12px 14px}
+.ckhead b.small{color:var(--acc);letter-spacing:.4px}
+.ckfin .box{border-radius:50%;border-color:var(--acc)}
+.ckfin.on .box{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.ckfin.on .txt{text-decoration:none}
+.ckgo{background:var(--acc);color:var(--acc-ink);border-radius:var(--radius);padding:16px;margin:14px 0 10px;box-shadow:var(--shadow)}
+.ckgo-t{font-size:20px;font-weight:800;margin:4px 0 2px;line-height:1.25}
+.ckgo .ckgo-b{background:var(--acc-ink);color:var(--acc)}
+.ckgo .ckgo-g{background:transparent;color:var(--acc-ink);border:1.5px solid var(--acc-ink)}
+.ckhome{margin-top:10px}
+.ckmrow{display:flex;align-items:center;gap:10px;padding:9px 2px;border-top:1px solid var(--line);font-size:14px;cursor:pointer}
+.ckmrow>span{width:108px;flex:none}.ckmrow b{min-width:52px;text-align:right}
+.lnew .lnt:last-child:nth-child(odd){grid-column:1/-1}

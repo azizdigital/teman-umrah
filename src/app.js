@@ -1,7 +1,7 @@
 /* ============================================================
    TEMAN UMRAH — enjin app (satu fail, offline)
    ============================================================ */
-const APP_VER = '2.1';
+const APP_VER = '2.2';
 const KEY = 'temanUmrah.v1';
 const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => [...r.querySelectorAll(s)];
@@ -138,8 +138,6 @@ function ring(pct, label, val, go){
    <circle cx="37" cy="37" r="${r}" fill="none" stroke="var(--acc)" stroke-width="8" stroke-linecap="round" stroke-dasharray="${c}" style="stroke-dashoffset:${c}" data-to="${off}" class="rarc" transform="rotate(-90 37 37)"/>
    <text x="37" y="38" text-anchor="middle" dominant-baseline="middle" class="val">${val}</text></svg>${label}</div>`;
 }
-function checkVisible(){ return CHECK.filter(c=> c.who==='a' || S.profile[c.who]); }
-function checkStats(){ const vis=checkVisible(); const all=[...vis, ...S.custom]; const done=all.filter(c=>S.check[c.id]).length; return {done,total:all.length}; }
 function stepStats(){ return {done:STEPS.filter(s=>S.done[s.id]).length,total:STEPS.length}; }
 function dayIndex(){ return Math.floor(Date.now()/86400000); }
 const KAABAH_SVG = `<svg viewBox="0 0 120 120" class="kaabah" aria-hidden="true"><defs><linearGradient id="kg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b1b"/><stop offset="1" stop-color="#000"/></linearGradient></defs>
@@ -153,7 +151,6 @@ const VIEWS = {};
 
 /* ---------- HOME ---------- */
 VIEWS.home = () => {
-  const cs=checkStats();
   let cd = `<div class="small" style="margin-top:12px;opacity:.9">${u('noDate')}</div>`;
   if(S.depart){
     const ms = new Date(S.depart+'T00:00:00') - Date.now();
@@ -184,6 +181,7 @@ VIEWS.home = () => {
       <div class="row" style="margin-top:12px"><small id="slideCap" class="cap">${T(FOTO_HERO[0].t)}</small><div class="spacer"></div><div class="dots">${FOTO_HERO.map((_,i)=>`<i class="${i===0?'on':''}"></i>`).join('')}</div></div>
     </div>
   </div>
+  ${typeof chkHomeCards==='function'?chkHomeCards():''}
 
   <div class="h2">🧭 ${u('explore')}</div>
   ${typeof ziarahHomeTile==='function'?ziarahHomeTile():''}
@@ -200,9 +198,6 @@ VIEWS.home = () => {
   <div class="h2">💡 ${u('tipDay')} <span class="sub"><button class="mini" id="nextTip">↻ ${u('another')}</button></span></div>
   <div class="tipbox pop">${esc(T(tip.t))}</div>
 
-  <div class="card hcl" data-go="check"><div class="row"><b>✅ ${T(L('Senarai persiapan','Preparation checklist'))}</b><div class="spacer"></div><b class="small">${cs.done}/${cs.total}</b><span class="chev">›</span></div>
-   <div class="bar" style="margin-top:8px"><i style="width:${cs.total?cs.done/cs.total*100:0}%"></i></div>
-   <div class="small muted" style="margin-top:6px">${cs.total&&cs.done===cs.total?T(L('🎉 Semua siap! Semoga dipermudahkan.','🎉 All done! May it be made easy.')):T(L('Tekan untuk tanda dokumen, pakaian, ubat & lain-lain.','Tap to tick documents, clothing, medicine & more.'))}</div></div>
   ${footer()}`;
 };
 function ptile(go,f,ic,b,s){ return `<div class="tile ptile" data-go="${go}">${photo(f,ic,'thumb')}<div class="pt"><b>${tx(b)}</b><small>${tx(s)}</small></div></div>`; }
@@ -314,30 +309,7 @@ function audioNote(k){ if(!k || !MEDIA.audio[k] || typeof AUDIO_CREDIT==='undefi
   return `<div class="small muted" style="margin-top:6px">🔊 ${esc(c[1])}${jm?' — '+T(L('versi panduan Indonesia; lafaz mungkin berbeza sedikit daripada teks di atas','Indonesian guide version; wording may differ slightly from the text above')):''}${c[0]==='doa-maqam-ibrahim'||c[0]==='doa-multazam'?' — '+T(L('ayat penuh','full verse')):''}</div>`; }
 function openDoa(id){ const d=DOA.find(x=>x.id===id); if(!d) return; openSheet(doaCard(d)); }
 
-/* ---------- CHECKLIST ---------- */
-VIEWS.check = (r) => {
-  const cat = r.a || CHECK_CATS[0].id;
-  const items = checkVisible().filter(c=>c.cat===cat);
-  const cust = S.custom.filter(c=>c.cat===cat);
-  const st = checkStats();
-  after(()=>{
-    $('#addBtn').onclick=()=>{ const v=$('#addIn').value.trim(); if(!v) return; S.custom.push({id:'u'+Date.now(), cat, t:{bm:v,en:v}, mine:true}); save(); render(); };
-    $$('[data-prof]').forEach(b=>b.onclick=()=>{ const k=b.dataset.prof; S.profile[k]=!S.profile[k]; save(); render(); });
-  });
-  const catStat = c => { const all=[...checkVisible().filter(x=>x.cat===c), ...S.custom.filter(x=>x.cat===c)]; return all.length? `${all.filter(x=>S.check[x.id]).length}/${all.length}`:'0'; };
-  return `
-  <div class="h1">✅ ${T(L('Senarai persiapan','Preparation checklist'))}</div>
-  <div class="row" style="margin:6px 0 12px"><div class="bar" style="flex:1"><i style="width:${st.total?st.done/st.total*100:0}%"></i></div><b class="small">${st.done}/${st.total}</b></div>
-  <div class="small muted" style="margin-bottom:6px">${u('profile')}</div>
-  <div class="chips">${[['m',u('men'),'👳'],['f',u('women'),'🧕'],['k',u('kids'),'👶'],['o',u('elder'),'👴']].map(([k,l,ic])=>`<button class="chip ${S.profile[k]?'on':''}" data-prof="${k}">${ic} ${l}</button>`).join('')}</div>
-  <div class="chips">${CHECK_CATS.map(c=>`<button class="chip ${cat===c.id?'on':''}" data-go="check/${c.id}">${c.icon} ${T(c.t)} <span style="opacity:.7">${catStat(c.id)}</span></button>`).join('')}</div>
-  <div class="card" style="padding:4px 6px">
-   ${[...items,...cust].map(c=>`<div class="ci ${S.check[c.id]?'on':''}" data-chk="${c.id}"><div class="box">${S.check[c.id]?'✓':''}</div>
-     <div class="txt" style="flex:1">${esc(T(c.t))}${c.who&&c.who!=='a'?`<span class="who">${{m:u('men'),f:u('women'),k:u('kids'),o:u('elder')}[c.who]}</span>`:''}
-     ${c.tip?`<span class="tip">💡 ${esc(T(c.tip))}</span>`:''}</div>${c.mine?`<button class="mini" data-del="${c.id}">✕</button>`:''}</div>`).join('') || `<div class="empty">—</div>`}
-  </div>
-  <div class="row" style="margin-top:10px"><input type="text" id="addIn" placeholder="${u('addItem')}"><button class="btn" id="addBtn">${u('add')}</button></div>`;
-};
+/* ---------- CHECKLIST: lihat app_check.js ---------- */
 
 /* ---------- TOOLS ---------- */
 /* ============ MOD TANAH SUCI (skrin penuh, berasingan) ============ */
@@ -760,8 +732,8 @@ VIEWS.settings = () => {
     $$('[data-lang-set]').forEach(b=>b.onclick=()=>{ S.lang=b.dataset.langSet; save(); render(); });
     $('#ars').oninput=e=>{ S.arSize=+e.target.value; save(); document.documentElement.style.setProperty('--ar-size',S.arSize+'px'); $('#arPrev').style.fontSize=S.arSize+'px'; };
     $('#exp').onclick=()=>{ const b=new Blob([JSON.stringify(S,null,1)],{type:'application/json'}); const a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download='teman-umrah-data.json'; a.click(); };
-    $('#impF').onchange=e=>{ const f=e.target.files[0]; if(!f) return; const rd=new FileReader(); rd.onload=()=>{ try{ S=Object.assign(structuredClone(DEF),JSON.parse(rd.result)); save(); toast('✓ Import'); render(); }catch(x){ toast('✗ JSON'); } }; rd.readAsText(f); };
-    $('#wipe').onclick=()=>{ if(confirm(S.lang==='bm'?'Padam semua data app ini?':'Erase all app data?')){ localStorage.removeItem(KEY); S=load(); render(); } };
+    $('#impF').onchange=e=>{ const f=e.target.files[0]; if(!f) return; const rd=new FileReader(); rd.onload=()=>{ try{ S=Object.assign(structuredClone(DEF),JSON.parse(rd.result)); if(typeof chkMigrate==='function') chkMigrate(); save(); toast('✓ Import'); render(); }catch(x){ toast('✗ JSON'); } }; rd.readAsText(f); };
+    $('#wipe').onclick=()=>{ if(confirm(S.lang==='bm'?'Padam semua data app ini?':'Erase all app data?')){ localStorage.removeItem(KEY); S=load(); if(typeof chkMigrate==='function') chkMigrate(); render(); } };
   });
   const aKeys=[...new Set(DOA.filter(d=>d.audio).map(d=>d.audio))];
   const nA=aKeys.filter(k=>MEDIA.audio[k]).length, nI=QURAN_IMAGES.filter(q=>MEDIA.img[q.file]).length;

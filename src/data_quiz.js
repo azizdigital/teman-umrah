@@ -1,5 +1,8 @@
 /* ===== KUIZ ===== a = indeks jawapan betul */
 const QUIZ = [
+ {q:L('Di Haramain, imam terus turun sujud selepas membaca satu ayat tanpa rukuk. Apa yang makmum perlu buat?','At the Haramain the imam goes straight into sujud after a verse, without bowing. What should you do?'),
+  o:[L('Rukuk dahulu','Bow first'),L('Kekal berdiri','Stay standing'),L('Ikut sujud sekali (sujud tilawah)','Follow with one sujud (sujud tilawah)'),L('Beri salam','Give salam')], a:2,
+  e:L("Itu sujud tilawah. Mazhab Syafi'i: makmum wajib ikut; sengaja tidak ikut membatalkan solat.","That is sujud tilawah. Shafi'i: followers must follow; deliberately not following invalidates the prayer.")},
  {q:L('Berapakah rukun umrah?','How many pillars of Umrah are there?'),
   o:[L('3','3'),L('4','4'),L('5','5'),L('6','6')], a:2,
   e:L('Niat ihram, tawaf, saie, bergunting/bercukur dan tertib.','Ihram intention, tawaf, sa\'i, trimming/shaving and order.')},

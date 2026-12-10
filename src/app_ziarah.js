@@ -134,6 +134,7 @@ const LEARN_NEW = {
  jq:{e:'🔗',f:'z-unta.jpg',t:L('Panduan Solat Jamak & Qasar','Guide to Jama\' & Qasr Prayers'),d:L('Pemeriksa + niat','Checker + intentions'),c:'#2f9a68'},
  veh:{e:'✈️',f:'z-taif.jpg',t:L('Solat dalam Kenderaan','Praying in a Vehicle'),d:L('Pesawat & bas','Plane & bus'),c:'#3b7fd1'},
  jenazah:{e:'🤍',f:'hero-1-kaabah.jpg',t:L('Panduan Solat Jenazah','Funeral Prayer Guide'),d:L('4 takbir di Haramain','4 takbirs at the Haramain'),c:'#7a5bc4'},
+ sujud:{e:'🙇',f:'hero-1-kaabah.jpg',t:L('Sujud Tilawah','Sujud Tilawah'),d:L('Bila imam terus sujud','When the imam prostrates'),c:'#c2862f'},
  arab:{e:'🗣️',f:'z-manakhah.jpg',t:L('Bahasa Arab Mudah','Easy Arabic'),d:L('Kad imbas 8 kategori','Flashcards, 8 topics'),c:'#d9628f'}
 };
 function learnNewTiles(){
@@ -204,6 +205,23 @@ function jenazahView(){
    ${doaChip('jenazah')}
    <div class="warnbox small">${u('disclaimer')}</div>`;
 }
+function sujudView(){
+  const J=SUJUD;
+  return `${lHead('sujud')}
+   <div class="tipbox">${esc(T(J.why))}</div>
+   <div class="h2">🕋 ${T(L('Apa berlaku di Haramain','What happens at the Haramain'))}</div>
+   <div class="tl stag">${J.steps.map((s,i)=>`<div class="tli"><span class="tln">${i+1}</span><div>${esc(T(s))}</div></div>`).join('')}</div>
+   <div class="h2">⚖️ ${T(L("Hukum makmum (mazhab Syafi'i)","Rulings for followers (Shafi'i)"))}</div>
+   <div class="card"><table class="jqt"><tr><th>${T(L('Keadaan','Situation'))}</th><th>${T(L('Hukum','Ruling'))}</th></tr>
+    ${J.rules.map(([a,b,c])=>`<tr><td>${esc(T(a))}</td><td><b style="color:var(--${c})">${esc(T(b))}</b></td></tr>`).join('')}</table>
+    <div class="small muted" style="margin-top:6px">${esc(T(J.rulesSrc))}</div></div>
+   <div class="h2">🤲 ${T(L('Doa sujud tilawah','Dua of sujud tilawah'))}</div>
+   ${niatCard({t:L('Dibaca semasa sujud','Recited in sujud'),ar:J.doa.ar,r:J.doa.r,m:J.doa.m})}
+   <div class="h2">📖 ${T(L("Ayat sajdah (mazhab Syafi'i, 14 tempat)","Verses of prostration (Shafi'i, 14)"))}</div>
+   <div class="small muted" style="margin-bottom:6px">${esc(T(J.mushaf))}</div>
+   <div class="card"><table class="jqt"><tr><th>Surah</th><th>${T(L('Ayat','Verse'))}</th></tr>${J.ayat.map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</table></div>
+   <div class="warnbox small">${u('disclaimer')}</div>`;
+}
 function arabView(){
   const c = S.arCat || ARAB[0].id; const cat = ARAB.find(x=>x.id===c)||ARAB[0];
   after(()=>{ $$('.fc').forEach(x=>x.onclick=()=>{ x.classList.toggle('flip'); vib(10); }); $$('[data-arcat]').forEach(b=>b.onclick=()=>{ S.arCat=b.dataset.arcat; save(); render(); });
@@ -217,7 +235,7 @@ function arabView(){
 }
 const _learnOrig = VIEWS.learn;
 VIEWS.learn = (r) => {
-  if(r.a==='jq') return jqView(); if(r.a==='veh') return vehView(); if(r.a==='jenazah') return jenazahView(); if(r.a==='arab') return arabView();
+  if(r.a==='jq') return jqView(); if(r.a==='veh') return vehView(); if(r.a==='jenazah') return jenazahView(); if(r.a==='arab') return arabView(); if(r.a==='sujud') return sujudView();
   const html=_learnOrig(r); if(r.a) return html;
   const i=html.indexOf('<div class="grid2 stag"');
   return html.slice(0,i) + learnNewTiles() + `<div class="h2">📚 ${T(L('Topik lain','More topics'))}</div>` + html.slice(i);

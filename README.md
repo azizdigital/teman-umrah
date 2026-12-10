@@ -6,9 +6,10 @@ Panduan umrah interaktif dalam Bahasa Melayu dan Inggeris. Ia boleh dipasang di 
 
 ## Kandungan app
 
-- Panduan langkah umrah, doa beserta audio, dan senarai persiapan
+- Panduan langkah umrah, doa beserta audio
+- Senarai: Persiapan (tugasan ikut masa), Barang (kuantiti ikut tempoh trip & dobi) dan Hari bertolak (5 perjalanan, jadual tarikh, semakan akhir beg)
 - Ziarah & Sirah: 81 tempat di Makkah, Taif, Madinah, Badar dan Al-'Ula, peta Hijrah, dan Pasport Ziarah
-- Belajar: jamak & qasar, solat dalam kenderaan, solat jenazah, Bahasa Arab mudah
+- Belajar: jamak & qasar, solat dalam kenderaan, solat jenazah, sujud tilawah, Bahasa Arab mudah
 - Mod Tanah Suci: kaunter tawaf & saie, kiblat, kecemasan
 - 3 tema warna; data pengguna disimpan dalam peranti sahaja
 
@@ -37,14 +38,16 @@ Pada kali pertama dibuka (dengan internet), app memuat turun semua foto dan audi
 3. Jalankan `python3 build_pwa.py`.
 4. Commit dan push. GitHub Pages akan menerbitkan versi baru dalam beberapa minit.
 
-Pengguna akan nampak bar "Versi baru tersedia" dan boleh tekan **Kemas kini sekarang**. Dalam Tetapan juga ada butang **Semak versi baru** dan **Paksa kemas kini**. Foto dan audio yang berubah sahaja akan dimuat turun semula.
+App dikemas kini **secara automatik** untuk semua pengguna (termasuk yang pasang di skrin utama): bila app dibuka atau dikembalikan ke skrin dan ada internet, versi baru dipasang dan app dimuat semula sendiri. Data pengguna tidak terjejas. Dalam Tetapan masih ada butang **Semak versi baru** dan **Paksa kemas kini**. Foto dan audio yang berubah sahaja akan dimuat turun semula.
 
 ## Ujian
 
 ```bash
 pip install playwright pillow && python3 -m playwright install chromium
 python3 build.py && python3 tests/objscan.py     # semak semua skrin (BM & EN)
-python3 build_pwa.py && python3 tests/pwa_test.py # muat turun offline, mod tanpa internet, kemas kini
+python3 tests/check_test.py                         # 3 checklist (migrasi, kuantiti, jadual, semakan akhir)
+python3 build_pwa.py && python3 tests/pwa_test.py # muat turun offline, mod tanpa internet
+python3 tests/force_update_test.py                  # kemas kini automatik dari versi dalam git HEAD
 ```
 
 ## Kredit & lesen

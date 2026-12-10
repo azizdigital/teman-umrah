@@ -82,6 +82,9 @@ window.addEventListener('online',()=>{ if(!pwaAutoOK()) return; pwaStatus().then
 
 /* ---- kemas kini versi ---- */
 function pwaShowUpdate(){
+  // FORCE UPDATE: semua pengguna (termasuk app di skrin utama) terus dikemas kini
+  if(PWA.reg && PWA.reg.waiting){ pwaApplyUpdate(); return; }
+  if(pwaForceOnce()) return;
   pwaBar(`🆕 <b>${PL('Versi baru Teman Umrah tersedia.','A new version of Teman Umrah is available.')}</b> <button class="mini" id="pwaUpd">${PL('Kemas kini sekarang','Update now')}</button>`,null,'upd');
   const b=document.getElementById('pwaUpd'); if(b) b.onclick=pwaApplyUpdate;
   if(route().v==='settings') render();
@@ -97,12 +100,24 @@ async function pwaCheckUpdate(manual){
   try{ await PWA.reg.update(); }catch(e){ if(manual) toast('📴 '+PL('Tiada internet','No internet')); return; }
   await new Promise(r=>setTimeout(r,1500));
   if(PWA.reg.waiting || PWA.reg.installing){ if(PWA.reg.installing) await new Promise(r=>PWA.reg.installing.addEventListener('statechange',e=>{ if(e.target.state==='installed'||e.target.state==='redundant') r(); })); pwaShowUpdate(); return; }
+  if(!manual) pwaVersionCheck();
   if(manual){
     try{ const v=await (await fetch('version.json',{cache:'no-store'})).json();
       if(v.build && v.build!==PWA.build){ pwaShowUpdate(); return; } }catch(e){}
     toast('✓ '+PL('Anda sudah guna versi terkini','You have the latest version'));
   }
   if(pwaAutoOK()){ const st=await pwaStatus(); if(st && st.need.length) pwaDownload(); }
+}
+/* versi.json lain daripada versi yang sedang berjalan tetapi tiada SW baru menunggu:
+   paksa muat semula SEKALI sahaja bagi setiap versi (elak gelung). */
+function pwaForceOnce(build){
+  const k='temanUmrah.forced';
+  try{ if(build && sessionStorage.getItem(k)===build) return false; sessionStorage.setItem(k, build||'1'); }catch(e){}
+  pwaHardRefresh(); return true;
+}
+async function pwaVersionCheck(){
+  try{ const v=await (await fetch('version.json',{cache:'no-store'})).json();
+    if(v.build && PWA.build && v.build!==PWA.build){ if(PWA.reg && (PWA.reg.waiting||PWA.reg.installing)) return; pwaForceOnce(v.build); } }catch(e){}
 }
 async function pwaHardRefresh(){
   // paksa: buang cache teras & daftar semula, kekalkan data pengguna & foto/audio
@@ -169,6 +184,8 @@ async function pwaRefreshPanel(){
 if(PWA.on){
   window.addEventListener('load', async ()=>{
     try{
+      const lb=localStorage.getItem('temanUmrah.lastBuild');
+      if(PWA.build){ if(lb && lb!==PWA.build) setTimeout(()=>toast('✅ '+PL('Teman Umrah dikemas kini ke versi ','Teman Umrah updated to version ')+APP_VER),900); localStorage.setItem('temanUmrah.lastBuild',PWA.build); }
       PWA.reg = await navigator.serviceWorker.register('sw.js');
       if(PWA.reg.waiting && navigator.serviceWorker.controller) pwaShowUpdate();
       PWA.reg.addEventListener('updatefound',()=>{ const nw=PWA.reg.installing; nw && nw.addEventListener('statechange',()=>{ if(nw.state==='installed' && navigator.serviceWorker.controller) pwaShowUpdate(); }); });
@@ -178,6 +195,7 @@ if(PWA.on){
       if(pwaAutoOK()){ const st=await pwaStatus(); if(st && st.need.length) pwaDownload(); }
       // semak versi baru setiap kali app dibuka semula
       document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') pwaCheckUpdate(false); });
+      setTimeout(()=>pwaCheckUpdate(false), 3000);
     }catch(e){ console.warn('SW', e); }
   });
 }

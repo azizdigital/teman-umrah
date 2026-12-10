@@ -166,3 +166,25 @@ const ARAB = [
   ['سُطُوح','Sutuh',L('Bumbung (tingkat atas)','Rooftop (upper level)')]
  ]}
 ];
+
+/* ---------- SUJUD TILAWAH ---------- */
+const SUJUD = {
+ why:L("Imam Masjidil Haram dan Masjid Nabawi kerap membaca ayat sajdah dalam solat jahar. Pada Subuh Jumaat, imam biasanya membaca Surah As-Sajdah dalam rakaat pertama. Jemaah yang tidak tahu mungkin rukuk sedangkan imam terus sujud.",
+  "The imams of the Haram and the Prophet's Mosque often recite a verse of prostration in audible prayers. At Fajr on Fridays the imam usually recites Surah As-Sajdah in the first rakaat. Pilgrims who don't know may bow while the imam goes straight into sujud."),
+ steps:[
+  L("Selepas ayat sajdah dibaca, imam bertakbir dan terus turun sujud dari berdiri, tanpa rukuk.","After the verse is recited, the imam says takbir and goes straight down into sujud from standing, without bowing."),
+  L("Makmum ikut sujud sekali, kemudian bangun berdiri semula bersama takbir imam.","Follow with one sujud, then stand back up with the imam's takbir."),
+  L("Imam menyambung bacaan, kemudian rukuk seperti biasa.","The imam continues reciting, then bows as usual."),
+  L("Jangan rukuk sendiri dan jangan kekal berdiri. Ikut imam.","Don't bow on your own and don't stay standing. Follow the imam.")
+ ],
+ rules:[
+  [L("Imam sujud tilawah, makmum tahu tetapi sengaja tidak ikut","The imam prostrates; you know but deliberately don't follow"),L("Solat makmum batal","Your prayer is invalid"),'bad'],
+  [L("Makmum tidak sedar imam sujud, baru tahu selepas imam bangun","You didn't realise until the imam stood up again"),L("Solat sah. Jangan sujud; tunggu imam dalam keadaan berdiri","Valid. Don't prostrate; wait for the imam standing"),'ok'],
+  [L("Imam tidak sujud tilawah, tetapi makmum sujud sendiri","The imam doesn't prostrate but you do on your own"),L("Solat makmum batal","Your prayer is invalid"),'bad']
+ ],
+ rulesSrc:L("Mazhab Syafi'i — Imam an-Nawawi dan Fathul Mu'in (Syeikh Zainuddin al-Malibari). Ringkasnya: dalam solat berjemaah, ikut sahaja imam.","Shafi'i school — Imam an-Nawawi and Fath al-Mu'in (Shaykh Zainuddin al-Malibari). In short: in congregation, just follow the imam."),
+ doa:{ar:'سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ بِحَوْلِهِ وَقُوَّتِهِ', r:"Sajada wajhiya lillazi khalaqahu wa syaqqa sam'ahu wa basarahu bihaulihi wa quwwatih",
+  m:L("Wajahku sujud kepada Tuhan yang menciptakannya, dan membuka pendengaran serta penglihatannya dengan daya dan kekuatan-Nya. (HR Abu Daud & Tirmizi)","My face prostrates to the One who created it and gave it hearing and sight by His might and power. (Abu Dawud & Tirmidhi)")},
+ mushaf:L("Dalam mushaf Madinah, ayat sajdah ditanda dengan simbol ۩.","In the Madinah mushaf, verses of prostration are marked with ۩."),
+ ayat:[["Al-A'raf",206],["Ar-Ra'd",15],["An-Nahl",50],["Al-Isra'",109],["Maryam",58],["Al-Hajj",18],["Al-Hajj",77],["Al-Furqan",60],["An-Naml",26],["As-Sajdah",15],["Fussilat",38],["An-Najm",62],["Al-Insyiqaq",21],["Al-'Alaq",19]]
+};
