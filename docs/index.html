@@ -1015,7 +1015,7 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 <nav class="bnav" id="bnav"></nav>
 <div class="modal" id="modal"><div class="sheet"><div class="grab"></div><div style="text-align:right"><button class="mini" id="closeSheet">✕</button></div><div id="sheetBody"></div></div></div>
 <div class="toast" id="toast"></div>
-<script>window.APP_BUILD="2.2.076af6";</script>
+<script>window.APP_BUILD="2.2.1.f8591b";</script>
 <script>/* L(bm,en) — teks dwibahasa */
 function L(bm,en){ return {bm, en: en ?? bm}; }
 
@@ -1128,7 +1128,7 @@ const DOA = [
   t:L('Niat tawaf umrah','Intention of tawaf for Umrah'),
   ar:'نَوَيْتُ طَوَافَ الْعُمْرَةِ لِلَّهِ تَعَالَى',
   rumi:'Nawaitu tawafal \'umrati lillahi ta\'ala.',
-  m:L('Sahaja aku tawaf di Baitullah tujuh keliling, tawaf umrah kerana Allah Taala.','I intend the tawaf of Umrah, seven rounds around the House, for Allah.'),
+  m:L('Sahaja aku tawaf umrah kerana Allah Taala.','I intend the tawaf of Umrah for Allah the Exalted.'),
   note:L('Niat cukup di dalam hati, dalam apa jua bahasa.','The intention in the heart, in any language, is enough.')},
  {id:'tawaf-p1', cat:'haram', key:true,
   t:L('Doa tawaf pusingan 1','Tawaf dua — round 1'),
@@ -1263,7 +1263,7 @@ const DOA = [
   ar:'السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَلَاحِقُونَ، أَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ',
   rumi:'Assalamu \'alaikum ahlad diyari minal mu\'minina wal muslimin, wa inna insya Allahu bikum lalahiqun, as\'alullaha lana wa lakumul \'afiyah.',
   m:L('Salam sejahtera ke atas kamu wahai penghuni kubur daripada kalangan mukminin dan muslimin. Kami, insya-Allah, akan menyusul kamu. Aku memohon kepada Allah keselamatan untuk kami dan kamu.','Peace be upon you, O believing and Muslim dwellers of these abodes. We will, Allah willing, join you. I ask Allah for wellbeing for us and for you.'),
-  note:L('Riwayat Muslim. Juga untuk ziarah syuhada Uhud.','Narrated by Muslim. Also for visiting the martyrs of Uhud.')},
+  note:L('Riwayat Muslim, an-Nasa\'i & Ahmad (lafaz "bikum" daripada riwayat an-Nasa\'i & Ahmad). Juga untuk ziarah syuhada Uhud.','Narrated by Muslim, an-Nasa\'i & Ahmad (the word "bikum" is from the an-Nasa\'i & Ahmad narrations). Also for visiting the martyrs of Uhud.')},
  {id:'uhud', cat:'madinah', audio:'salam-syuhada-uhud',
   t:L('Salam kepada syuhada Uhud','Greeting the martyrs of Uhud'),
   quran:{img:'q-13-24.png', ref:'Ar-Ra\'d 13:24'},
@@ -1331,7 +1331,7 @@ const STEPS = [
   ],
   tips:[
    L('Lelaki: sapu Vaseline TANPA wangian di celah peha sebelum berihram untuk elak melecet.','Men: apply fragrance-free Vaseline to inner thighs before ihram to prevent chafing.'),
-   L('Wanita: pakai anak tudung sepanjang ihram — elak rambut gugur yang boleh dikenakan dam.','Women: wear an under-scarf throughout ihram — avoid hair falling, which may incur dam.'),
+   L('Wanita: pakai anak tudung sepanjang ihram — elak menggaru atau menyikat kuat hingga rambut tercabut (boleh dikenakan dam). Rambut yang gugur sendiri tiada dam.','Women: wear an under-scarf throughout ihram — avoid scratching or combing hard enough to pull hair out (may incur dam). Hair that falls out by itself incurs no dam.'),
    L('Bawa kain ihram dalam hand carry, bukan bagasi check-in.','Keep your ihram in hand carry, not checked luggage.')
   ]},
 
@@ -1343,7 +1343,7 @@ const STEPS = [
      L('KL → Jeddah: dalam pesawat sebelum melintasi Qarnul Manazil (krew/mutawwif akan umumkan ~1 jam sebelum mendarat).','KL → Jeddah: on board before crossing Qarn al-Manazil (crew/mutawwif announce ~1 hour before landing).'),
      L('Madinah → Makkah: Masjid Zulhulaifah (Bir Ali).','Madinah → Makkah: Dhul Hulaifah mosque (Bir Ali).'),
      L('Dari Taif: Qarnul Manazil (Masjid al-Sail al-Kabir).','From Taif: Qarn al-Manazil (al-Sail al-Kabir mosque).'),
-     L('Sudah di Makkah (umrah kedua): keluar ke Tanah Halal — Tan\'im (Masjid Aisyah, ~5 km) atau Ji\'ranah (~22 km).','Already in Makkah (2nd Umrah): go out to the halal land — Tan\'im (Aisha mosque, ~5 km) or Ji\'ranah (~22 km).')
+     L('Sudah di Makkah (umrah kedua): keluar ke Tanah Halal — Tan\'im (Masjid Aisyah, ~7.5 km) atau Ji\'ranah (~22 km).','Already in Makkah (2nd Umrah): go out to the halal land — Tan\'im (Aisha mosque, ~7.5 km) or Ji\'ranah (~22 km).')
    ]},
    {h:L('Ingat','Remember'), li:[
      L('Berniat di miqat atau SEBELUMNYA. Terlepas miqat tanpa niat = wajib dam (atau patah balik ke miqat).','Intend at or BEFORE the miqat. Passing it without intention = dam (or go back to the miqat).'),
@@ -1408,7 +1408,7 @@ const STEPS = [
    ]}
   ],
   tips:[
-   L('Ikut pandangan yang dipegang buku panduan tempatan: tersentuh kulit bukan mahram semasa tawaf tanpa sengaja/syahwat tidak membatalkan wuduk (untuk memudahkan jemaah).','Local guidebooks hold that unintentional touching of the opposite sex during tawaf does not break wudu (to ease pilgrims).'),
+   L('⚠️ Khilaf: pendapat muktamad mazhab Syafie — bersentuh kulit dengan bukan mahram membatalkan wuduk. Ketika sesak tawaf, buku panduan tempatan membenarkan berpegang kepada pendapat tidak batal jika tanpa sengaja dan tanpa syahwat. Rujuk ustaz/mutawwif.','⚠️ Differing views: the relied-upon Shafi\'i position is that skin contact with a non-mahram breaks wudu. In crowded tawaf, local guidebooks allow following the view that it does not, if unintentional and without desire. Ask your ustaz/mutawwif.'),
    L('Jika berpisah dan berjalan semata-mata untuk mencari kumpulan, pusingan itu sahaja batal — sambung semula.','If separated and walking only to find your group, only that round is void — resume.'),
    L('Penat? Boleh berhenti dan sambung dari tempat berhenti (afdal dari Hajar Aswad).','Tired? You may stop and resume from where you stopped (better from the Black Stone).'),
    L('Jangan ambil gambar/video semasa tawaf — fokus pada doa.','Do not take photos/videos during tawaf — focus on dua.')
@@ -1493,8 +1493,8 @@ const IHRAM_RULES = [
   ok:L('Dibenarkan: payung, berteduh di bangunan/kenderaan, meletak tangan di kepala.','Allowed: umbrella, shade of buildings/vehicles, placing a hand on the head.')},
  {who:'f', t:L('Menutup muka (niqab) & memakai sarung tangan.','Covering the face (niqab) & wearing gloves.'),
   ok:L('Tangan boleh disorok dalam telekung. Menutup hidung dengan tangan dari habuk dibenarkan. Pelitup muka (face mask): asalnya dilarang, tetapi harus tanpa dam jika ada keperluan kesihatan, risiko penularan penyakit atau arahan pihak berkuasa.','Hands may be tucked inside the telekung. Covering the nose with a hand against dust is allowed. Face mask: forbidden in principle, but permissible without dam for a health need, risk of infection or an instruction from the authorities.')},
- {who:'a', t:L('Memakai / menghidu wangian pada badan, pakaian, makanan.','Applying/smelling perfume on body, clothes, food.'),
-  ok:L('Dibenarkan (niat kebersihan): ubat gigi, sabun, syampu biasa, minyak angin. Pilih produk tanpa wangian bila boleh — semak label: "parfum/fragrance".','Allowed (for hygiene): toothpaste, regular soap, shampoo, ointment. Prefer fragrance-free — check labels for "parfum/fragrance".')},
+ {who:'a', t:L('Memakai wangian pada badan, pakaian, makanan.','Applying perfume to body, clothes, food.'),
+  ok:L('Terhidu bau wangi tanpa sengaja (cth. lalu di kedai minyak wangi): tiada dam. ⚠️ Sengaja menghidu wangian (cth. bunga, minyak wangi): ada khilaf — rujuk ustaz. Dibenarkan (niat kebersihan): ubat gigi, sabun, syampu biasa, minyak angin. Pilih produk tanpa wangian bila boleh — semak label: "parfum/fragrance".','Catching a scent unintentionally (e.g. passing a perfume shop): no dam. ⚠️ Deliberately sniffing perfume (e.g. flowers, perfume oil): views differ — ask your ustaz. Allowed (for hygiene): toothpaste, regular soap, shampoo, ointment. Prefer fragrance-free — check labels for "parfum/fragrance".')},
  {who:'a', t:L('Memakai minyak pada rambut kepala / janggut.','Applying oil to head hair / beard.'),
   ok:L('Losyen pelindung matahari tanpa wangian dibenarkan (niat kesihatan).','Fragrance-free sunscreen is allowed (for health).')},
  {who:'a', t:L('Mencabut / memotong rambut atau bulu.','Removing/cutting hair.'),
@@ -1503,7 +1503,7 @@ const IHRAM_RULES = [
   ok:L('Kuku pecah yang menyakitkan boleh dibuang tanpa dam.','A broken, painful nail may be removed without dam.')},
  {who:'a', t:L('Memburu binatang darat / memotong pokok di Tanah Haram.','Hunting land animals / cutting trees in the Haram.'),
   ok:L('Membunuh nyamuk/lalat yang mengganggu dibenarkan.','Killing bothersome mosquitoes/flies is allowed.')},
- {who:'a', t:L('Bernikah / menikahkan / meminang.','Marrying / officiating / proposing.'), ok:null},
+ {who:'a', t:L('Bernikah / menikahkan / meminang. (⚠️ Khilaf: meminang dalam mazhab Syafie hukumnya makruh, bukan haram — rujuk ustaz.)','Marrying / officiating / proposing. (⚠️ Views differ: in the Shafi\'i school proposing is disliked (makruh), not forbidden — ask your ustaz.)'), ok:null},
  {who:'a', t:L('Bersetubuh & pendahuluannya (bercumbu bersyahwat).','Intercourse & foreplay.'),
   ok:L('Suami isteri boleh berpimpin tangan ketika melintas jalan.','Spouses may hold hands when crossing the road.')},
  {who:'a', t:L('Bertengkar, berbantah, bercakap kotor (rafath, fusuq, jidal).','Quarrelling, arguing, obscene talk.'), ok:null}
@@ -1524,7 +1524,7 @@ const WOMEN_INFO = [
  L('Catat kitaran haid secara terperinci (tarikh mula/berhenti, warna, banyak/sedikit, tempoh suci) — membantu membezakan haid dan istihadah. Hadiri kelas haid sebelum pergi.','Record your cycle in detail (start/end dates, colour, flow, clean days) — it helps distinguish menses from istihadah. Attend a class beforehand.'),
  L('Pil tahan haid: dapatkan nasihat doktor dan mula beberapa minggu awal. Ada jemaah alami pendarahan berlebihan sebagai kesan sampingan. Di farmasi Saudi pil ini mahal (~SAR50–69).','Period-delay pills: see a doctor and start weeks earlier. Some experience heavy bleeding as a side effect. They are expensive in Saudi pharmacies (~SAR50–69).'),
  L('Wanita haid tetap berniat ihram di miqat dan kekal dalam ihram sehingga suci, kemudian mandi wajib dan tawaf.','Menstruating women still enter ihram at the miqat and remain in it until pure, then bathe and perform tawaf.'),
- L('Haid datang semula selepas tawaf, saie & gunting: jika lebih 24 jam selepas kering — sah; kurang 24 jam — tidak sah (ikut buku panduan tempatan, mazhab Syafie).','If bleeding returns after tawaf, sa\'i & trim: after more than 24 hours of dryness — valid; under 24 hours — not valid (local Shafi\'i guide).'),
+ L('Naqa\' (darah berhenti seketika dalam tempoh haid): tawaf yang dibuat semasa naqa\' adalah sah dengan syarat ketujuh-tujuh pusingan dibuat dalam keadaan yakin suci — tidak perlu tunggu 24 jam. Jika darah datang semula selepas itu, tawaf tetap sah (Muzakarah Haji Kebangsaan ke-40/1445H, Tabung Haji). Mandi wajib dahulu sebelum tawaf.','Naqa\' (a pause in bleeding within the menstrual period): tawaf done during naqa\' is valid provided all seven rounds are done while certain of being clean — no need to wait 24 hours. If bleeding returns afterwards, the tawaf remains valid (Malaysia\'s 40th National Hajj Muzakarah, 1445H, Tabung Haji). Take the obligatory bath before tawaf.'),
  L('Haid berterusan hingga hari pulang: jika berniat bersyarat — tahallul tanpa dam. Jika tidak — tahallul ihsar (sembelih kambing di tanah air & bergunting). Umrah wajib perlu diqada.','Still menstruating on departure day: with a conditional intention — exit without dam. Without it — tahallul ihsar (slaughter at home & trim). An obligatory Umrah must be made up.'),
  L('Bawa pad mencukupi walaupun sudah putus haid — ada kes darah keluar semula. Pad di sana mahal.','Bring enough pads even if menopausal — bleeding may return. Pads are expensive there.'),
  L('Semasa haid: banyakkan zikir, doa, selawat, dengar Quran & tadabbur, tazkirah, sedekah, bantu jemaah lain. Jangan rasa rugi.','During menses: dhikr, dua, salawat, listen to Quran, attend talks, give charity, help others. It is not a loss.'),
@@ -1532,8 +1532,8 @@ const WOMEN_INFO = [
 ];
 
 const REPEAT_INFO = [
- L('Umrah kedua dan seterusnya: keluar ke Tanah Halal (Tan\'im ~5 km / Ji\'ranah ~22 km), pakai ihram, niat, kemudian tawaf, saie, bergunting — wajib disempurnakan walaupun umrah sunat.','2nd and later Umrah: go to the halal land (Tan\'im ~5 km / Ji\'ranah ~22 km), wear ihram, intend, then tawaf, sa\'i, trim — must be completed even though it is voluntary.'),
- L('Ke Tan\'im: Makkah Bus percuma (bas no. 2 & 12), teksi sapu ~SR50, Uber ~SR30.','To Tan\'im: free Makkah Bus (routes 2 & 12), shared taxi ~SR50, Uber ~SR30.'),
+ L('Umrah kedua dan seterusnya: keluar ke Tanah Halal (Tan\'im ~7.5 km / Ji\'ranah ~22 km), pakai ihram, niat, kemudian tawaf, saie, bergunting — wajib disempurnakan walaupun umrah sunat.','2nd and later Umrah: go to the halal land (Tan\'im ~7.5 km / Ji\'ranah ~22 km), wear ihram, intend, then tawaf, sa\'i, trim — must be completed even though it is voluntary.'),
+ L('Ke Tan\'im: Makkah Bus SR4 sehala (bas no. 2 & 12; beli tiket di app Makkah Bus atau mesin di hentian), teksi sapu ~SR50, Uber ~SR30.','To Tan\'im: Makkah Bus SR4 one way (routes 2 & 12; buy tickets in the Makkah Bus app or at stop machines), shared taxi ~SR50, Uber ~SR30.'),
  L('Boleh buat umrah untuk orang lain (yang telah meninggal / uzur) selepas umrah sendiri selesai.','You may perform Umrah on behalf of others (deceased / unable) after completing your own.'),
  L('Umrah banyak = kurang masa iktikaf. Ikut tenaga; ada ulama berpandangan lebih baik perbanyakkan tawaf sunat.','More Umrahs = less i\'tikaf. Follow your stamina; some scholars prefer more voluntary tawaf.'),
  L('Tawaf wada\': buku panduan Malaysia (mazhab Syafie) mewajibkannya bagi yang meninggalkan Makkah ≥2 marhalah; ada pandangan lain mengatakan sunat bagi umrah. Ikut nasihat ustaz/mutawwif anda.','Farewell tawaf: Malaysian (Shafi\'i) guides make it obligatory when leaving Makkah ≥2 marhalah; other views say it is Sunnah for Umrah. Follow your ustaz/mutawwif.'),
@@ -1561,7 +1561,7 @@ const PREP_GROUPS = [
 ];
 const PREP = [
  // 3 bulan
- ['p-motac','m3','a',L("Semak lesen agensi (MOTAC) & senarai syarikat diiktiraf Tabung Haji","Check the agency licence (MOTAC) & Tabung Haji approved list")],
+ ['p-motac','m3','a',L("Semak lesen umrah agensi dengan MOTAC (carian agensi umrah berlesen)","Check the agency's Umrah licence with MOTAC (licensed Umrah agency search)"),L("Lesen umrah dikeluarkan oleh MOTAC, bukan Tabung Haji.","Umrah licences are issued by MOTAC, not Tabung Haji.")],
  ['p-pasport','m3','a',L("Pastikan pasport sah ≥ 6 bulan; perbaharui jika perlu","Make sure your passport is valid ≥ 6 months; renew if needed")],
  ['p-medcheck','m3','a',L("Pemeriksaan kesihatan menyeluruh","Full medical check-up"),L("Penting bagi pesakit kencing manis, darah tinggi atau jantung.","Important for diabetes, high blood pressure or heart patients.")],
  ['p-jalan','m3','a',L("Mula latihan jalan kaki 30–60 min sehari","Start walking 30–60 min a day"),L("Tawaf + saie boleh mencecah 6–7 km.","Tawaf + sa'i can reach 6–7 km.")],
@@ -1574,6 +1574,7 @@ const PREP = [
  ['p-haid','m1','f',L("Rancang pil tahan haid dengan doktor (jika perlu)","Plan period-delay pills with a doctor (if needed)")],
  ['p-memo','m1','o',L("Memo doktor (sakit kronik) & senarai ubat","Doctor's memo (chronic illness) & medication list")],
  ['p-dokubat','m1','a',L("Maklumkan doktor tentang perjalanan; dapatkan preskripsi / surat doktor untuk ubat & alat perubatan","Tell your doctor about the trip; get prescriptions / a letter for medicines & devices"),L("Jika ada penyakit kronik. Termasuk insulin, CPAP, auto-injector.","If you have a chronic illness. Includes insulin, CPAP, auto-injector.")],
+ ['p-sfda','m1','a',L("Ubat terkawal? Mohon permit SFDA di cds.sfda.gov.sa sebelum terbang","Controlled medicine? Apply for an SFDA permit at cds.sfda.gov.sa before flying"),L("Wajib sejak 1 Nov 2025 untuk ubat mengandungi narkotik/psikotropik (cth. kodeina, tramadol, pregabalin/gabapentin, ubat tidur, ubat ADHD). Muat naik preskripsi, laporan perubatan & pasport. Preskripsi sahaja tidak cukup — tanya doktor.","Required since 1 Nov 2025 for medicines with narcotic/psychotropic substances (e.g. codeine, tramadol, pregabalin/gabapentin, sleeping pills, ADHD medicine). Upload prescription, medical report & passport. A prescription alone is not enough — ask your doctor.")],
  ['p-insurans','m1','a',L("Insurans perjalanan / perubatan","Travel / medical insurance")],
  ['p-insanak','m1','k',L("Insurans untuk anak / bayi","Insurance for children / babies")],
  ['p-kursus','m1','a',L("Hadiri kursus umrah (fizikal / online)","Attend an Umrah course (in person / online)")],
@@ -1713,9 +1714,10 @@ const PACK = [
  ['b-baldi','bersih','B','1','a',L("Baldi lipat","Folding bucket"),L("Basuh pakaian di bilik.","To wash clothes in the room.")],
  ['b-ziplock','bersih','B','10','a',L("Beg plastik / ziplock","Plastic / ziplock bags"),L("Pakaian kotor & cecair.","Dirty clothes & liquids.")],
  // Kesihatan & ubat — harian
- ['b-ubatpreskripsi','ubat','KB','p3','a',L("Ubat preskripsi: darah tinggi, kencing manis, jantung, kolesterol, tiroid, dll.","Prescription medicines: blood pressure, diabetes, heart, cholesterol, thyroid, etc."),L("Jika ada. Bekas asal berlabel; jangan berhenti tanpa nasihat doktor. Sebahagian dalam kabin.","If any. Original labelled packs; don't stop without your doctor's advice. Keep some in the cabin."),'harian'],
+ ['b-ubatpreskripsi','ubat','KB','p3','a',L("Ubat preskripsi: darah tinggi, kencing manis, jantung, kolesterol, tiroid, dll.","Prescription medicines: blood pressure, diabetes, heart, cholesterol, thyroid, etc."),L("Jika ada. Bekas asal berlabel; jangan berhenti tanpa nasihat doktor. Sebahagian dalam kabin. Ubat terkawal (narkotik/psikotropik) perlu permit SFDA — lihat item di bawah.","If any. Original labelled packs; don't stop without your doctor's advice. Keep some in the cabin. Controlled (narcotic/psychotropic) medicines need an SFDA permit — see item below."),'harian'],
  ['b-inhaler','ubat','K','p3','a',L("Inhaler / ubat asma","Inhaler / asthma medicine"),L("Jika ada.","If any."),'harian'],
  ['b-suratdoktor','ubat','K','1','a',L("Salinan preskripsi / surat doktor","Prescription copy / doctor's letter"),L("Jika ambil ubat preskripsi, insulin atau suntikan.","If you take prescription medicine, insulin or injections."),'harian'],
+ ['b-permitsfda','ubat','K','1','a',L("Cetakan permit SFDA ubat terkawal","Printed SFDA controlled-medicine permit"),L("Jika bawa ubat terkawal (cth. kodeina, tramadol, pregabalin, ubat tidur, ubat ADHD). Mohon di cds.sfda.gov.sa sebelum terbang; tanpa permit ubat boleh dirampas.","If you carry controlled medicine (e.g. codeine, tramadol, pregabalin, sleeping pills, ADHD medicine). Apply at cds.sfda.gov.sa before flying; without it the medicine may be confiscated."),'harian'],
  ['b-epipen','ubat','K',L("1–2","1–2"),'a',L("Auto-injector epinefrin","Epinephrine auto-injector"),L("Jika ada alahan serius. Sentiasa dibawa.","If you have a serious allergy. Always carry it."),'harian'],
  ['b-alatmed','ubat','K',L("1 set","1 set"),'a',L("Glukometer + jalur, pen insulin, CPAP + aksesori","Glucometer + strips, insulin pen, CPAP + accessories"),L("Jika guna. Maklumkan syarikat penerbangan awal.","If used. Tell the airline early."),'harian'],
  ['b-pillbox','ubat','K','1','a',L("Bekas ubat berlabel / pill organizer","Labelled pill box / organiser"),L("Asingkan ubat harian & kecemasan.","Keep daily & emergency medicines apart."),'harian'],
@@ -1763,7 +1765,7 @@ const PACK = [
  // Elektronik
  ['b-telefon','elek','K','1','a',L("Telefon & pengecas","Phone & charger")],
  ['b-kabel','elek','K','1','a',L("Kabel panjang / spare","Long / spare cable")],
- ['b-powerbank','elek','K','1','a',L("Power bank","Power bank"),L("Maksimum 2; dilarang dalam bagasi; tidak boleh dicas atau digunakan dalam pesawat (Saudia & MAS).","Max 2; banned in checked bags; no charging or use on board (Saudia & MAS).")],
+ ['b-powerbank','elek','K','1','a',L("Power bank","Power bank"),L("Maksimum 2, dalam hand carry sahaja (dilarang dalam bagasi). ≤100 Wh dibenarkan; 100–160 Wh perlu kelulusan syarikat penerbangan; >160 Wh dilarang. Dilarang mengecas power bank dalam pesawat; elak guna untuk cas peranti.","Max 2, hand carry only (banned in checked bags). ≤100 Wh allowed; 100–160 Wh needs airline approval; >160 Wh banned. No recharging power banks on board; avoid using them to charge devices.")],
  ['b-extension','elek','B','1','a',L("Extension plug","Extension plug"),L("Soket hotel jarang cukup untuk sebilik.","Hotel sockets are rarely enough for a shared room.")],
  ['b-adapter','elek','B','1','a',L("Adapter universal","Universal adapter")],
  ['b-earbuds','elek','M','1','a',L("Earbuds","Earbuds"),L("Dengar penerangan mutawwif.","To hear the mutawwif.")],
@@ -1779,7 +1781,7 @@ const PACK = [
  ['b-begsilang','guna','P','1','a',L("Beg silang kecil (pakai di depan)","Small cross-body bag (worn in front)")],
  ['b-begpinggang','guna','M','1','a',L("Beg pinggang / beg serut","Waist bag / drawstring bag")],
  ['b-begkasut','guna','M','1','a',L("Beg kasut / uncang jaring","Shoe bag / mesh pouch")],
- ['b-botol','guna','M','1','a',L("Botol air lipat","Collapsible water bottle"),L("Isi zamzam.","For Zamzam.")],
+ ['b-botol','guna','M','1','a',L("Botol air lipat","Collapsible water bottle"),L("Isi zamzam untuk diminum di sana. Untuk dibawa pulang: hanya 1 botol zamzam 5 L bermeterai seorang, dibeli di kaunter rasmi lapangan terbang / ditempah melalui Nusuk — bukan botol isi sendiri. Ikut peraturan syarikat penerbangan.","Fill with Zamzam to drink there. To take home: only 1 sealed 5 L Zamzam bottle per person, bought at the official airport counter / booked via Nusuk — not self-filled bottles. Follow your airline's rules.")],
  ['b-payung','guna','M','1','a',L("Payung lipat warna cerah","Light-coloured folding umbrella")],
  ['b-cerminhitam','guna','M','1','a',L("Cermin mata hitam UV, topi, kipas tangan","UV sunglasses, hat, hand fan"),L("Topi: lelaki di luar ihram.","Hat: men outside ihram.")],
  ['b-nota','guna','M','1','a',L("Buku nota + pen","Notebook + pen")],
@@ -1821,13 +1823,14 @@ const LEGS = [
     ['A7','a',L("Kad bank untuk luar negara diaktifkan","Bank card enabled for overseas use")],
     ['A8','a',L("Riyal ditukar (sebahagian) + duit kecil 1–5 riyal","Some riyal changed + small 1–5 riyal notes")],
     ['A9','a',L("Ubat peribadi cukup untuk seluruh trip + 3 hari lebih","Personal medicine for the whole trip + 3 extra days")],
+    ['A9s','a',L("Permit SFDA dicetak/disimpan jika bawa ubat terkawal","SFDA permit printed/saved if carrying controlled medicine"),L("Mohon di cds.sfda.gov.sa. Preskripsi sahaja tidak cukup.","Apply at cds.sfda.gov.sa. A prescription alone is not enough.")],
     ['A10','o',L("Kerusi roda di airport ditempah","Airport wheelchair booked"),L("Perlu tempah awal.","Book early.")],
     ['A11','m',L("Kain ihram dicuba cara pakai di rumah","Ihram practised at home")]]},
    {id:'n', t:L("Malam sebelum","The night before"), items:[
     ['A12','a',L("Bagasi ditimbang; tidak melebihi had","Bags weighed; within the limit")],
     ['A13','a',L("Label nama + nombor telefon pada setiap beg","Name + phone label on every bag")],
     ['A14','a',L("Gunting kecil, cecair > 100 ml dan benda tajam dalam bagasi check-in","Scissors, liquids > 100 ml & sharp items in checked bag")],
-    ['A15','a',L("Power bank (maksimum 2) dalam hand carry, BUKAN bagasi check-in","Power banks (max 2) in hand carry, NOT checked bag"),L("Tidak boleh dicas atau digunakan dalam pesawat.","No charging or use on board.")],
+    ['A15','a',L("Power bank (maksimum 2) dalam hand carry, BUKAN bagasi check-in","Power banks (max 2) in hand carry, NOT checked bag"),L("Dilarang mengecas power bank dalam pesawat; elak guna untuk cas peranti. ≤100 Wh; 100–160 Wh perlu kelulusan syarikat penerbangan.","No recharging power banks on board; avoid using them to charge devices. ≤100 Wh; 100–160 Wh needs airline approval.")],
     ['A16','a',L("Hand carry: pasport, ubat, baju salin, kain ihram, pengecas, makanan ringan","Hand carry: passport, medicine, change of clothes, ihram, charger, snacks")],
     ['A17','a',L("Pouch dokumen disusun: pasport, tiket, vaksin, duit","Document pouch sorted: passport, tickets, vaccine, money")],
     ['A18','a',L("Telefon, power bank dan earbuds dicas penuh","Phone, power bank & earbuds fully charged")],
@@ -1868,7 +1871,7 @@ const LEGS = [
    {id:'n', t:L("Malam sebelum","The night before"), items:[
     ['B7','a',L("Bagasi dikunci, dilabel dan diletak di tempat kutipan pada masa yang ditetapkan","Bags locked, labelled & put out for collection on time")],
     ['B8','a',L("Cecair > 100 ml, gunting dan benda tajam dalam bagasi check-in","Liquids > 100 ml, scissors & sharp items in checked bag")],
-    ['B9','a',L("Power bank (maksimum 2) dalam hand carry","Power banks (max 2) in hand carry"),L("Tidak boleh dicas atau digunakan dalam pesawat.","No charging or use on board.")],
+    ['B9','a',L("Power bank (maksimum 2) dalam hand carry","Power banks (max 2) in hand carry"),L("Dilarang mengecas power bank dalam pesawat; elak guna untuk cas peranti. ≤100 Wh; 100–160 Wh perlu kelulusan syarikat penerbangan.","No recharging power banks on board; avoid using them to charge devices. ≤100 Wh; 100–160 Wh needs airline approval.")],
     ['B10','a',L("Hand carry: pasport, tiket, ubat, baju salin, pengecas, makanan ringan","Hand carry: passport, tickets, medicine, change of clothes, charger, snacks")],
     ['B11','a',L("Telefon dan power bank dicas penuh","Phone & power bank fully charged")],
     FINAL]},
@@ -1919,12 +1922,12 @@ const LEGS = [
     ['D2','a',L("Ambil semua pakaian dari dobi","Collect all laundry")],
     ['D3','a',L("Selesaikan belian kurma & buah tangan","Finish buying dates & souvenirs")],
     ['D4','a',L("Timbang bagasi; agih barang berat antara beg","Weigh bags; spread heavy items between bags")],
-    ['D5','a',L("Batalkan permit Raudhah yang tidak akan digunakan","Cancel Rawdah permits you won't use"),L("Tidak hadir tanpa batal = tidak boleh tempah setahun.","No-show without cancelling = no booking for a year.")],
+    ['D5','a',L("Batalkan permit Raudhah yang tidak akan digunakan","Cancel Rawdah permits you won't use"),L("Tempahan biasa sekali setiap 365 hari — permit yang tidak digunakan tetap dikira. Batalkan supaya slot boleh digunakan orang lain.","Regular booking is once every 365 days — an unused permit still counts. Cancel so others can use the slot.")],
     ['D6','a',L("Simpan baki riyal untuk airport","Keep some riyal for the airport")]]},
    {id:'n', t:L("Malam sebelum","The night before"), items:[
     ['D7','a',L("Bagasi dikunci, dilabel dan diletak di tempat kutipan","Bags locked, labelled & put out for collection")],
     ['D8','a',L("Cecair > 100 ml, gunting dan benda tajam dalam bagasi check-in","Liquids > 100 ml, scissors & sharp items in checked bag")],
-    ['D9','a',L("Power bank (maksimum 2) dalam hand carry","Power banks (max 2) in hand carry"),L("Tidak boleh dicas atau digunakan dalam pesawat.","No charging or use on board.")],
+    ['D9','a',L("Power bank (maksimum 2) dalam hand carry","Power banks (max 2) in hand carry"),L("Dilarang mengecas power bank dalam pesawat; elak guna untuk cas peranti. ≤100 Wh; 100–160 Wh perlu kelulusan syarikat penerbangan.","No recharging power banks on board; avoid using them to charge devices. ≤100 Wh; 100–160 Wh needs airline approval.")],
     ['D10','a',L("Hand carry: pasport, tiket, ubat, baju salin, pengecas, makanan ringan","Hand carry: passport, tickets, medicine, change of clothes, charger, snacks")],
     ['D11','a',L("Telefon dan power bank dicas penuh","Phone & power bank fully charged")],
     FINAL]},
@@ -2020,7 +2023,7 @@ const TIPS = [
  ['persiapan','fb',L('Penerbangan terus lebih sesuai untuk warga emas & anak kecil — transit memenatkan sebelum ibadah bermula.','Direct flights suit the elderly & kids — transits drain energy before worship starts.')],
  ['persiapan','fb',L('Bilik selalunya belum siap jika tiba awal pagi — simpan baju salin, air & keperluan bayi dalam hand carry.','Rooms are often not ready on early arrival — keep a change of clothes, water & baby needs in hand carry.')],
  ['persiapan','web',L('Muat turun peta offline & screenshot QR permit Nusuk — QR boleh diimbas tanpa internet.','Download offline maps & screenshot Nusuk QR codes — they scan offline.')],
- ['persiapan','web',L('Sampai di airport 4 jam sebelum penerbangan pulang. Power bank dalam hand carry; air zamzam jangan dalam bagasi check-in.','Arrive at the airport 4 hours before departure. Power banks in hand carry; no Zamzam in checked bags.')],
+ ['persiapan','web',L('Sampai di airport 4 jam sebelum penerbangan pulang. Power bank dalam hand carry. Zamzam: jangan isi sendiri dalam bagasi — hanya 1 botol 5 L bermeterai seorang, dibeli di kaunter rasmi / ditempah melalui Nusuk; ikut peraturan syarikat penerbangan.','Arrive at the airport 4 hours before departure. Power banks in hand carry. Zamzam: no self-filled bottles in luggage — only 1 sealed 5 L bottle per person, bought at the official counter / booked via Nusuk; follow your airline\'s rules.')],
  ['persiapan','buku',L('Simpan Riyal & Ringgit dalam dompet berasingan; duit kecil dalam pouch sendiri.','Keep Riyal & Ringgit in separate wallets; small notes in their own pouch.')],
  ['persiapan','buku',L('Jangan guna beg rafia/plastik — mudah koyak semasa pengendalian bagasi.','Avoid raffia/plastic bags — they tear in baggage handling.')],
  ['persiapan','buku',L("Bawa 1–2 telekung sahaja; jubah atau abaya yang menutup aurat sah untuk solat.","Bring just 1–2 telekung; a modest jubah or abaya is valid for prayer.")],
@@ -2032,7 +2035,7 @@ const TIPS = [
  ['makkah','fb',L('Pegang Kaabah: jangan dalam ihram (berwangian), pergi sejurus lepas solat fardu, tengah malam atau waktu terik; pergi berdua.','To touch the Kaabah: not in ihram (perfumed), go right after a fard prayer, at midnight or in the heat; go in pairs.')],
  ['makkah','fb',L('Keluar dari kesesakan di Hajar Aswad dengan MENGUNDUR — jangan pusing badan melawan arus.','Leave the Black Stone crush by STEPPING BACK — do not turn against the flow.')],
  ['makkah','fb',L('Hijr Ismail untuk wanita: berkumpul di pintu 74/75 selepas Maghrib, ikut sistem kumpulan; masuk keesokan pagi. Bawa sweater, makanan, power bank.','Hijr Ismail for women: gather at gates 74/75 after Maghrib, follow the group system; entry next morning. Bring a sweater, food, power bank.')],
- ['makkah','fb',L('Makkah Bus PERCUMA 24 jam, bas datang <5 minit. Bas 2 & 12 ke Tan\'im.','Makkah Bus is FREE 24h, buses every <5 min. Routes 2 & 12 go to Tan\'im.')],
+ ['makkah','fb',L('Makkah Bus 24 jam, SR4 sehala — beli tiket di app Makkah Bus atau mesin di hentian. Bas 2 & 12 ke Tan\'im.','Makkah Bus runs 24h, SR4 one way — buy tickets in the Makkah Bus app or at stop machines. Routes 2 & 12 go to Tan\'im.')],
  ['makkah','fb',L('Guna Careem/Uber — ada pemandu teksi jalanan menaikkan tambang sehingga 10 kali.','Use Careem/Uber — some street taxis inflate fares up to 10×.')],
  ['makkah','fb',L('Bercukur di Safwah: tawar ke ~SR10. Ada khidmat percuma keluar kawasan saie.','Haircut at Safwah: bargain to ~SR10. Free service near the sa\'i exit.')],
  ['makkah','web',L('Buggy tawaf/saie ~SR100 setiap satu: scan barkod di dinding (perlu nombor Saudi) atau tempah guna WiFi hotel; hadir 45 min awal.','Tawaf/sa\'i buggy ~SR100 each: scan the wall barcode (needs a Saudi number) or book on hotel WiFi; arrive 45 min early.')],
@@ -2040,13 +2043,13 @@ const TIPS = [
  ['makkah','web',L('Buat tawaf "tinjauan" hari pertama (lewat pagi) untuk kenal laluan & pintu.','Do a "recce" tawaf on day one (late morning) to learn routes & gates.')],
  ['makkah','buku',L('Jika sesat: tenang, cari papan tanda / menara jam, tanya petugas masjid. Sentiasa tetapkan titik jumpa.','If lost: stay calm, look for signs / the clock tower, ask mosque staff. Always set a meeting point.')],
  // MADINAH
- ['madinah','fb',L('Raudhah lelaki: slot 18:00–18:29 — boleh kekal sehingga Isyak (~1 jam).','Rawdah for men: the 18:00–18:29 slot — you may stay until Isha (~1 hour).')],
+ ['madinah','fb',L('Raudhah lelaki: slot 18:00–18:29 — boleh kekal sehingga Isyak (~1 jam). Waktu rasmi lelaki: 2 pagi–Subuh & 11:20 pagi–Isyak; wanita: selepas Subuh–11 pagi & selepas Isyak–2 pagi (Jumaat berbeza).','Rawdah for men: the 18:00–18:29 slot — you may stay until Isha (~1 hour). Official hours — men: 2am–Fajr & 11:20am–Isha; women: after Fajr–11am & after Isha–2am (Fridays differ).')],
  ['madinah','fb',L('Instant Track Nusuk: simbol kilat hijau = slot baru. Mula cari ~2 jam awal; standby 1–2 minit sebelum; cuba berulang kali.','Nusuk Instant Track: a green lightning icon = new slot. Search ~2 hours ahead; be ready 1–2 min early; keep retrying.')],
- ['madinah','fb',L('Wanita: pinggir Raudhah melalui pintu 32 selepas Subuh & Isyak tanpa Nusuk; nampak mimbar.','Women: the Rawdah edge via gate 32 after Fajr & Isha without Nusuk; you can see the minbar.')],
+ ['madinah','fb',L('Wanita (tanpa permit): pinggir Raudhah melalui pintu 32 selepas Subuh & Isyak; nampak mimbar (dikongsi jemaah). Masuk Raudhah dengan permit: dataran selatan, depan Pintu 37.','Women (without a permit): the Rawdah edge via gate 32 after Fajr & Isha; you can see the minbar (shared by pilgrims). Entering the Rawdah with a permit: southern courtyards, in front of Gate 37.')],
  ['madinah','fb',L('Ambil gambar nombor & warna pintu masjid sebagai titik jumpa. Pintu 25 (tepi Baqi\') kurang sesak untuk wanita.','Photograph gate numbers & colours as meeting points. Gate 25 (by Baqi\') is less crowded for women.')],
  ['madinah','fb',L('Ke Masjid Quba: keluar gate 309, van putih sekitar Masjid Ghamamah ~2 riyal; atau Careem Bike. Wuduk dari hotel = pahala seperti umrah.','To Quba: exit gate 309, white vans near Ghamamah mosque ~2 riyal; or Careem Bike. Wudu from your hotel = reward like Umrah.')],
  ['madinah','fb',L('Ziarah makam Nabi ﷺ lebih lapang waktu Dhuha.','Visiting the Prophet\'s ﷺ grave is easier at Dhuha time.')],
- ['madinah','web',L('Dalam Raudhah ~10 minit sahaja; permit sekali setiap 365 hari. Batalkan jika tidak dapat hadir.','~10 minutes inside the Rawdah; one permit every 365 days. Cancel if you cannot attend.')],
+ ['madinah','web',L('Dalam Raudhah ~10 minit sahaja. Tempahan biasa sekali setiap 365 hari; Instant Track boleh digunakan bila berada dekat masjid. Batalkan slot yang tidak digunakan.','~10 minutes inside the Rawdah. Regular booking once every 365 days; Instant Track is available when you are near the mosque. Cancel slots you won\'t use.')],
  ['madinah','buku',L('Kunjungi pameran percuma di perkarangan Masjid Nabawi (Asma\'ul Husna, sirah, Al-Quran).','Visit the free exhibitions around the Prophet\'s Mosque (Names of Allah, seerah, Quran).')],
  // SIHAT
  ['sihat','fb',L('Minum zamzam "NOT COLD" — ramai kata kurang sakit tekak.','Drink "NOT COLD" Zamzam — many say it helps the throat.')],
@@ -2102,15 +2105,15 @@ const NEWS = [
  {icon:'📱', t:L('Permit umrah Nusuk wajib','Nusuk Umrah permit is mandatory'),
   d:L('Setiap jemaah perlu permit bertarikh & bermasa dalam app Nusuk sebelum ke Masjidil Haram. Tanpa permit boleh dihalang masuk.','Every pilgrim needs a dated, timed permit in the Nusuk app before going to Masjid al-Haram. Without it you may be refused.')},
  {icon:'🌿', t:L('Raudhah: sekali setiap 365 hari, ~10 minit','Rawdah: once every 365 days, ~10 minutes'),
-  d:L('Permit percuma melalui Nusuk. Tidak hadir & tidak batal = tidak boleh tempah selama setahun. Jangan beli tasreh daripada sesiapa.','Free permit via Nusuk. No-show without cancelling = no booking for a year. Never buy a permit from anyone.')},
+  d:L('Permit percuma melalui Nusuk. Tempahan biasa: sekali setiap 365 hari (permit yang tidak digunakan tetap dikira — batalkan jika tidak dapat hadir). Bila berada dekat Masjid Nabawi, boleh cuba Instant Track dalam Nusuk. Masuk melalui dataran selatan, depan Pintu 37 (Bab Makkah). Jangan beli tasreh daripada sesiapa.','Free permit via Nusuk. Regular booking: once every 365 days (an unused permit still counts — cancel if you cannot attend). When near the Prophet\'s Mosque, try Instant Track in Nusuk. Entry via the southern courtyards, in front of Gate 37 (Bab Makkah). Never buy a permit from anyone.')},
  {icon:'💉', t:L('Vaksin meningococcal ACWY wajib','Meningococcal ACWY vaccine required'),
   d:L('Untuk umur 1 tahun ke atas, sekurang-kurangnya 10 hari sebelum tiba. Vaksin lain disyorkan.','For age 1+, at least 10 days before arrival. Others recommended.')},
  {icon:'🛂', t:L('Visa pelancong boleh untuk umrah','Tourist visas can be used for Umrah'),
   d:L('Ramai jemaah DIY menggunakan visa pelancong Saudi. Namun ia tidak sah untuk masuk Makkah dalam musim haji.','Many DIY pilgrims use a Saudi tourist visa. It is not valid for entering Makkah in Hajj season.')},
  {icon:'🚄', t:L('Keretapi laju Haramain','Haramain high-speed train'),
   d:L('Makkah–Madinah ~2 j 20 min (bas 5–6 jam). Stesen di Terminal 1 Jeddah. Tempah di sar.hhr.sa; naik dibuka 60 min, ditutup 10 min sebelum bertolak.','Makkah–Madinah ~2h20 (bus 5–6h). Station at Jeddah Terminal 1. Book at sar.hhr.sa; boarding opens 60 min and closes 10 min before.')},
- {icon:'🚌', t:L('Makkah Bus percuma & app teksi','Free Makkah Bus & ride apps'),
-  d:L('Bas awam Makkah 24 jam dengan laluan bernombor. Careem/Uber berharga tetap — lebih selamat daripada teksi jalanan.','Makkah public buses run 24h on numbered routes. Careem/Uber have fixed fares — safer than street taxis.')},
+ {icon:'🚌', t:L('Makkah Bus SR4 & app teksi','Makkah Bus SR4 & ride apps'),
+  d:L('Makkah Bus bukan lagi percuma: SR4 sehala sejak Nov 2023 (beli di app Makkah Bus atau mesin di hentian). Bas awam Makkah 24 jam dengan laluan bernombor. Careem/Uber berharga tetap — lebih selamat daripada teksi jalanan.','Makkah Bus is no longer free: SR4 one way since Nov 2023 (buy in the Makkah Bus app or at stop machines). Makkah public buses run 24h on numbered routes. Careem/Uber have fixed fares — safer than street taxis.')},
  {icon:'🛃', t:L('E-gate di Jeddah','E-gates in Jeddah'),
   d:L('Imbasan muka & cap jari mempercepat imigresen (bergantung pada kaunter).','Face & fingerprint scanning speeds up immigration (depends on counter).')},
  {icon:'🕋', t:L('Dataran mataf untuk yang berihram','Mataf courtyard for those in ihram'),
@@ -2154,7 +2157,7 @@ const SCAMS = [
   a:L('Tempah sendiri dalam Nusuk sahaja.','Book only yourself in Nusuk.')},
  {icon:'🏢', t:L('Agensi tidak berlesen / lari','Unlicensed or absconding agencies'),
   d:L('Banyak kes jemaah tidak diterbangkan walaupun bayar penuh, atau refund tergantung.','Many pilgrims were not flown despite paying in full, or refunds stalled.'),
-  a:L('Semak lesen MOTAC & senarai diiktiraf Tabung Haji; simpan semua bukti bayaran.','Check MOTAC licence & Tabung Haji list; keep all payment proof.')},
+  a:L('Semak lesen umrah agensi dengan MOTAC (lesen umrah dikeluarkan MOTAC, bukan Tabung Haji); simpan semua bukti bayaran.','Check the agency\'s Umrah licence with MOTAC (Umrah licences come from MOTAC, not Tabung Haji); keep all payment proof.')},
  {icon:'🍫', t:L('Barang tiruan','Counterfeit goods'),
   d:L('Coklat "Konafetto" tiruan (nama hampir sama) dijual sebagai "paling murah".','Fake "Konafetto" chocolate (near-identical name) sold as "cheapest".'),
   a:L('Baca pembungkusan dengan teliti.','Read packaging carefully.')}
@@ -2188,8 +2191,13 @@ const NUMBERS = [
  ['998',L('Bomba','Fire')],
  ['1966',L('Kementerian Haji & Umrah — pertanyaan & aduan (dalam Saudi)','Ministry of Hajj & Umrah — enquiries & complaints (in Saudi)')],
  ['+966 920002814',L('Kementerian Haji & Umrah (dari luar Saudi)','Ministry of Hajj & Umrah (from abroad)')],
- ['8001111935',L('Pondok bimbingan agama (soalan fiqh)','Religious guidance booths (fiqh questions)')],
- ['8001222100',L('Perkhidmatan Masjid Nabawi (percuma)','Prophet\'s Mosque services (free)')]
+ ['937',L('Kementerian Kesihatan Saudi — nasihat perubatan & laporan kesihatan (24 jam)','Saudi Ministry of Health — medical advice & health reports (24h)')],
+ ['+966 12 672 7740',L('Konsulat Jeneral Malaysia, Jeddah (pasport hilang, bantuan konsular). Juga +966 12 672 8019 · mwjeddah@kln.gov.my · Ahad–Khamis 8 pagi–3 petang','Consulate General of Malaysia, Jeddah (lost passport, consular help). Also +966 12 672 8019 · mwjeddah@kln.gov.my · Sun–Thu 8am–3pm')],
+ ['+966 57 309 9589',L('Konsulat Malaysia Jeddah — talian 24 jam (Bilik Operasi)','Malaysian Consulate Jeddah — 24-hour line (Operations Room)')],
+ ['+966 11 488 7100',L('Kedutaan Besar Malaysia, Riyadh. Juga +966 11 488 7098','Embassy of Malaysia, Riyadh. Also +966 11 488 7098')],
+ ['8001111935',L('Bimbingan agama Masjid Nabawi (soalan fiqh, percuma 24 jam)','Prophet\'s Mosque religious guidance (fiqh questions, free 24h)')],
+ ['8001222100',L('Bimbingan agama Masjidil Haram (soalan fiqh, percuma)','Masjid al-Haram religious guidance (fiqh questions, free)')],
+ ['8001222400',L('Bimbingan agama Masjidil Haram — talian bersepadu (percuma)','Masjid al-Haram religious guidance — unified line (free)')]
 ];
 
 /* ===== TEMPAT MUSTAJAB DOA ===== */
@@ -2229,7 +2237,7 @@ const QUIZ = [
   e:L('Sunat. Menyakiti orang atau berasak dengan bukan mahram untuk perkara sunat dilarang.','Sunnah. Harming others or pushing against non-mahram for a Sunnah act is prohibited.')},
  {q:L('Mengapa jemaah berihram dinasihatkan tidak melekap pada dinding Kaabah?','Why should a pilgrim in ihram avoid pressing against the Kaabah?'),
   o:[L('Dinding panas','The wall is hot'),L('Kiswah & Hajar Aswad diwangikan','The kiswah & Black Stone are perfumed'),L('Dilarang sama sekali','Totally forbidden'),L('Membatalkan wuduk','It breaks wudu')], a:1,
-  e:L('Menghidu/terkena wangian semasa ihram boleh dikenakan dam.','Contact with perfume in ihram may incur dam.')},
+  e:L('Sengaja memakai atau terkena wangian semasa ihram boleh dikenakan dam. Terhidu bau tanpa sengaja tiada dam.','Deliberately applying or getting perfume on you in ihram may incur dam. Catching a scent unintentionally does not.')},
  {q:L('Saie bermula di ___ dan berakhir di ___.','Sa\'i starts at ___ and ends at ___.'),
   o:[L('Marwah, Safa','Marwah, Safa'),L('Safa, Marwah','Safa, Marwah'),L('Safa, Safa','Safa, Safa'),L('Hajar Aswad, Marwah','Black Stone, Marwah')], a:1,
   e:L('Safa → Marwah dikira 1, Marwah → Safa dikira 2… perjalanan ke-7 tamat di Marwah.','Safa → Marwah = 1, Marwah → Safa = 2… the 7th ends at Marwah.')},
@@ -2377,7 +2385,7 @@ Z({id:'dar-khadijah', grp:'mk-haram', e:'💐', f:'z-khadijah.jpg', t:L('Dar Sit
  lesson:[L('Isteri yang menyokong ialah kekuatan besar dalam perjuangan.','A supportive spouse is a great strength in any struggle.'),L('Kenali Khadijah RA — wanita pertama yang beriman.','Know Khadijah RA — the first person to believe.')]});
 
 Z({id:'rumah-lahir', grp:'mk-haram', e:'🌟', f:'z-maktabah-makkah.jpg', t:L('Tapak Rumah Kelahiran Nabi Muhammad ﷺ','Birthplace of the Prophet Muhammad ﷺ'),
- lead:L('Tempat Rasulullah ﷺ dilahirkan pada Tahun Gajah (±570M) — kini berdiri bangunan Maktabah Makkah al-Mukarramah (perpustakaan).','Where the Prophet ﷺ was born in the Year of the Elephant (~570 CE) — now the site of the Makkah al-Mukarramah Library.'),
+ lead:L('Tempat Rasulullah ﷺ dilahirkan pada Tahun Gajah (570/571M) — kini berdiri bangunan Maktabah Makkah al-Mukarramah (perpustakaan).','Where the Prophet ﷺ was born in the Year of the Elephant (570/571 CE) — now the site of the Makkah al-Mukarramah Library.'),
  story:[L('Baginda lahir di kawasan Syi\'b Bani Hasyim, di sebelah timur Masjidil Haram, dalam keadaan yatim — bapanya Abdullah telah wafat sebelum baginda lahir.','He was born in the Shi\'b Bani Hashim area east of the Haram, already an orphan — his father Abdullah had died before his birth.'),
   L('Baginda kemudian disusukan oleh Halimah as-Sa\'diyah di perkampungan Bani Sa\'ad (kawasan Taif) seperti adat keluarga Quraisy ketika itu.','He was then nursed by Halimah as-Sa\'diyah among Bani Sa\'d (Taif area), as was the custom of Quraysh families.')],
  fact:L('Bangunan perpustakaan ini terletak di dataran timur Masjidil Haram, berhampiran pintu masuk ke arah Safa. Ia biasanya ditutup kepada orang ramai.','The library stands on the eastern plaza of Masjid al-Haram, near the Safa side. It is usually closed to the public.'),
@@ -2395,8 +2403,8 @@ Z({id:'kaabah', grp:'mk-haram', e:'🕋', f:'hero-1-kaabah.jpg', t:L('Kaabah','T
  tip:L('Memandang Kaabah juga satu ibadah — banyakkan berdoa sambil menghadapnya.','Looking at the Kaabah is itself worship — make plenty of dua facing it.')});
 
 Z({id:'multazam', grp:'mk-haram', e:'🤲', f:'tempat-multazam.jpg', t:L('Multazam','Multazam'),
- lead:L('Dinding Kaabah di antara Hajar Aswad dan pintu Kaabah — antara tempat paling mustajab untuk berdoa.','The wall of the Kaabah between the Black Stone and its door — among the best places to make dua.'),
- story:[L('Diriwayatkan bahawa Ibnu Abbas RA berdiri di Multazam dengan dada dan muka menghadap Kaabah, tangannya dihulur ke atas kepala menekap Kaabah, lalu berkata: "Aku melihat Rasulullah ﷺ melakukannya." (Riwayat Abu Daud)','Ibn Abbas RA is reported to have stood at the Multazam with chest and face against the Kaabah and arms stretched above, saying: "I saw the Messenger of Allah ﷺ do this." (Abu Dawud)')],
+ lead:L('Dinding Kaabah di antara Hajar Aswad dan pintu Kaabah — dianjurkan berdoa di sini menurut amalan para sahabat.','The wall of the Kaabah between the Black Stone and its door — making dua here is encouraged, following the practice of the Companions.'),
+ story:[L('Diriwayatkan bahawa Abdullah bin \'Amr RA berdiri di antara Hajar Aswad dan pintu Kaabah, meletakkan dada, muka dan kedua-dua tangannya pada Kaabah, lalu berkata: "Beginilah aku melihat Rasulullah ﷺ melakukannya." (Riwayat Abu Daud — sanad dipertikai)','Abdullah ibn \'Amr RA is reported to have stood between the Black Stone and the door, placing his chest, face and arms on the Kaabah, saying: "This is how I saw the Messenger of Allah ﷺ do it." (Abu Dawud — chain disputed)')],
  fact:L('Ramai tersilap menyangka pintu Kaabah itu Multazam. Kedudukan tepat Multazam ialah di antara penjuru Hajar Aswad dengan pintu Kaabah.','Many mistake the Kaabah door for the Multazam. Its exact position is between the Black Stone corner and the door.'),
  lesson:[L('Doa dengan penuh rendah diri — dada dan hati "melekat" kepada Allah.','Make dua with humility — heart and chest "clinging" to Allah.')],
  tip:L('Jika sesak, berdoalah dari jauh sambil menghadap Multazam — jangan menolak orang lain atau menyakiti wanita dan warga emas.','If crowded, make dua from a distance facing the Multazam — never push others or hurt women and the elderly.')});
@@ -2407,14 +2415,14 @@ Z({id:'hajar-aswad', grp:'mk-haram', e:'⚫', f:'tempat-hajar-aswad.jpg', t:L('H
   L('Sebelum kenabian, ketika Quraisy membina semula Kaabah, mereka bertelagah siapa layak meletakkan Hajar Aswad. Rasulullah ﷺ menyelesaikannya dengan meletakkan batu itu di atas kain dan meminta setiap ketua kabilah memegang hujungnya.','Before prophethood, when Quraysh rebuilt the Kaabah they quarrelled over who would place the Stone. The Prophet ﷺ solved it by placing it on a cloth held by every clan leader.')],
  fact:L('Waktu paling sesuai untuk cuba mendekati Hajar Aswad ialah 1–2 jam sebelum Subuh. Mencium Hajar Aswad sunat — menyakiti orang lain haram.','The best time to approach the Stone is 1–2 hours before Fajr. Kissing it is sunnah — hurting others is haram.'),
  lesson:[L('Kebijaksanaan Rasulullah ﷺ menyatukan kabilah yang bertelagah.','The Prophet\'s wisdom united quarrelling clans.')],
- tip:L('jangan masuk dari arah bertentangan; bergerak perlahan dari Rukun Yamani sambil berzikir. Jika tidak dapat, cukup isyarat dari jauh dengan tangan kanan.','don\'t enter from the opposite side; move slowly from the Yemeni Corner with dhikr. If you can\'t reach it, simply gesture from afar.')});
+ tip:L('Jangan masuk dari arah bertentangan; bergerak perlahan dari Rukun Yamani sambil berzikir. Jika tidak dapat, cukup isyarat dari jauh dengan tangan kanan.','Don\'t enter from the opposite side; move slowly from the Yemeni Corner with dhikr. If you can\'t reach it, simply gesture from afar.')});
 
 Z({id:'maqam-ibrahim', grp:'mk-haram', e:'👣', f:'tempat-maqam-ibrahim.jpg', t:L('Maqam Ibrahim','Maqam Ibrahim'),
  lead:L('Batu tempat Nabi Ibrahim AS berdiri ketika membina Kaabah — kesan kedua-dua tapak kaki baginda masih jelas kelihatan.','The stone Prophet Ibrahim AS stood on while building the Kaabah — both his footprints are still visible.'),
  story:[L('Maqam Ibrahim bukanlah makam (kubur) Nabi Ibrahim AS, tetapi sebiji batu yang dipijak baginda ketika meninggikan binaan Kaabah bersama Nabi Ismail AS.','Maqam Ibrahim is not a grave but the stone Ibrahim AS stood on while raising the Kaabah with Ismail AS.'),
   L('Pada asalnya ia bersambung dengan Kaabah; Khalifah Umar al-Khattab RA memindahkannya ke tempat sekarang supaya tidak menyempitkan kawasan tawaf dan solat.','It was originally next to the Kaabah; Caliph Umar RA moved it to its current position so it would not narrow the tawaf and prayer area.')],
  ayah:{ar:'وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى', m:L('"Dan jadikanlah Maqam Ibrahim itu tempat solat."','"And take the station of Ibrahim as a place of prayer."'), ref:'Al-Baqarah 2:125'},
- fact:L('Maqam Ibrahim terletak di sebelah timur Kaabah, di dalam bekas kaca berbingkai emas.','It lies east of the Kaabah inside a gold-framed glass casing.'),
+ fact:L('Maqam Ibrahim terletak di sebelah timur laut Kaabah, berhadapan pintu Kaabah, di dalam bekas kaca berbingkai emas.','It lies north-east of the Kaabah, facing its door, inside a gold-framed glass casing.'),
  lesson:[L('Amalan yang ikhlas kekal dikenang ribuan tahun.','Sincere deeds are remembered for thousands of years.')],
  tip:L('Solat sunat tawaf di belakang Maqam Ibrahim jika mudah; jika sesak, solat di mana-mana dalam masjid sudah memadai.','Pray the tawaf sunnah behind the Maqam if easy; if crowded, anywhere in the mosque is fine.')});
 
@@ -2438,7 +2446,7 @@ Z({id:'kunci-kaabah', grp:'mk-haram', e:'🗝️', f:'z-kunci-kaabah.jpg', t:L('
  story:[L('Ketika Pembukaan Makkah (8H), Rasulullah ﷺ mengambil kunci Kaabah daripada Uthman bin Talhah dan masuk ke dalamnya.','At the Conquest of Makkah (8 AH), the Prophet ﷺ took the key from Uthman ibn Talhah and entered the Kaabah.'),
   L('Selepas itu baginda memulangkan kunci tersebut kepada Uthman bin Talhah, dan menurut ahli tafsir, turunlah ayat tentang menunaikan amanah. Sejak itu kunci kekal dalam keluarga Bani Syaibah.','He then returned the key to Uthman ibn Talhah, and according to the exegetes the verse on fulfilling trusts was revealed. The key has remained with Banu Shaybah since.')],
  ayah:{ar:'إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا', m:L('"Sesungguhnya Allah menyuruh kamu menyerahkan amanah kepada yang berhak menerimanya."','"Indeed Allah commands you to render trusts to whom they are due."'), ref:'An-Nisa\' 4:58'},
- fact:L('Kaabah dibuka untuk dibasuh beberapa kali setahun; penjaga kuncinya dikenali sebagai "Sadin".','The Kaabah is opened for washing a few times a year; its key keeper is called the "Sadin".'),
+ fact:L('Kaabah dibuka untuk dibasuh sekali setahun (sekitar 15 Muharram); penjaga kuncinya dikenali sebagai "Sadin".','The Kaabah is opened for washing once a year (around 15 Muharram); its key keeper is called the "Sadin".'),
  lesson:[L('Walaupun berkuasa, Rasulullah ﷺ tetap memulangkan amanah kepada pemiliknya.','Even at the height of power, the Prophet ﷺ returned a trust to its owner.')]});
 
 Z({id:'zamzam', grp:'mk-haram', e:'💧', f:'step-6-maqam-zamzam.jpg', t:L('Telaga Zam-Zam','The Well of Zamzam'),
@@ -2450,7 +2458,7 @@ Z({id:'zamzam', grp:'mk-haram', e:'💧', f:'step-6-maqam-zamzam.jpg', t:L('Tela
  tip:L('Sunat minum sambil menghadap kiblat dan berdoa dengan hajat masing-masing. Lihat "Doa minum zamzam" dalam tab Doa.','It is sunnah to drink facing the qiblah and pray for your needs. See "Zamzam dua" in the Duas tab.')});
 
 Z({id:'safa-marwah', grp:'mk-haram', e:'⛰️', f:'tempat-safa.jpg', t:L('Bukit Safa & Marwah','Mounts Safa & Marwah'),
- lead:L('Dua bukit di sebelah selatan dan utara Masjidil Haram — tempat ibadah saie, mengenang Siti Hajar.','Two hills south and north of Masjid al-Haram — site of the sa\'i, remembering Hajar.'),
+ lead:L('Dua bukit di sisi timur Masjidil Haram — Safa di hujung selatan Mas\'a dan Marwah di hujung utara. Tempat ibadah saie, mengenang Siti Hajar.','Two hills on the east side of Masjid al-Haram — Safa at the south end of the Mas\'a and Marwah at the north end. Site of the sa\'i, remembering Hajar.'),
  story:[L('Siti Hajar berlari mendaki Safa, kemudian turun menuju Marwah sebanyak 7 kali mencari air untuk anaknya, sehingga air Zamzam keluar.','Hajar climbed Safa then hurried to Marwah seven times seeking water for her son, until Zamzam appeared.'),
   L('Ketika dakwah mula dibuat secara terang-terangan, Rasulullah ﷺ naik ke Bukit Safa dan menyeru kabilah-kabilah Quraisy kepada Islam (Sahih al-Bukhari).','When open da\'wah began, the Prophet ﷺ climbed Safa and called the clans of Quraysh to Islam (Sahih al-Bukhari).')],
  ayah:{ar:'إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ', m:L('"Sesungguhnya Safa dan Marwah itu sebahagian daripada syiar Allah."','"Indeed Safa and Marwah are among the symbols of Allah."'), ref:'Al-Baqarah 2:158'},
@@ -2559,7 +2567,7 @@ Z({id:'baiah-aqabah', grp:'mk-luar1', e:'🤝', f:'z-baiah.jpg', t:L("Masjid Bai
 Z({id:'jamrah', grp:'mk-luar1', e:'🪨', f:'z-jamarat.jpg', t:L('Kawasan Melontar Jamrah','The Jamarat'), q:'Jamarat Bridge Mina',
  lead:L('Tiga tugu — Jamrah Ula (Sughra), Wusta dan Aqabah (Kubra) — tempat jemaah haji melontar 7 biji batu.','Three pillars — Jamrat al-Ula, al-Wusta and al-Aqabah — where pilgrims throw 7 pebbles.'),
  story:[L('Melontar mengingati Nabi Ibrahim AS yang menolak godaan syaitan untuk taat kepada perintah Allah.','Stoning recalls Ibrahim AS rejecting Satan\'s temptation to obey Allah.'),
-  L('Rasulullah ﷺ bertakbir setiap kali melontar sebiji batu (Hisn al-Muslim).','The Prophet ﷺ said takbir with each pebble (Hisn al-Muslim).')],
+  L('Rasulullah ﷺ bertakbir setiap kali melontar sebiji batu (Sahih Muslim, hadis Jabir).','The Prophet ﷺ said takbir with each pebble (Sahih Muslim, hadith of Jabir).')],
  fact:L('Kini Jamrat ialah jambatan berbilang tingkat yang dibina untuk keselamatan jutaan jemaah.','The Jamarat is now a multi-storey bridge built for the safety of millions of pilgrims.'),
  lesson:[L('"Lontarlah" syaitan dalam diri — hawa nafsu dan sifat buruk.','"Stone" the inner devil — desires and bad traits.')]});
 
@@ -2573,7 +2581,7 @@ Z({id:'jiranah', grp:'mk-luar1', e:'🕌', f:'z-jiranah.jpg', t:L("Masjid Ji'ran
 
 /* ---------------- MAKKAH: ZIARAH LUAR 2 ---------------- */
 Z({id:'ladang-unta', grp:'mk-luar2', e:'🐫', f:'z-unta.jpg', t:L('Ladang Unta','Camel Farm'),
- lead:L('Lawatan santai melihat unta — haiwan tunggangan para nabi dan sahabat. Boleh merasa susu unta segar.','A relaxing visit to see camels — the mounts of the prophets and companions. You can taste fresh camel milk.'),
+ lead:L('Lawatan santai melihat unta — haiwan tunggangan para nabi dan sahabat. Boleh merasa susu unta yang telah dimasak/dipasteur (elak susu mentah — risiko MERS).','A relaxing visit to see camels — the mounts of the prophets and companions. You can taste boiled/pasteurised camel milk (avoid raw milk — MERS risk).'),
  story:[L('Unta tunggangan Rasulullah ﷺ bernama al-Qaswa\'. Ketika hijrah, unta inilah yang berhenti sendiri di tapak Masjid Nabawi kerana "ia diperintahkan".','The Prophet\'s camel was named al-Qaswa\'. During the Hijrah it knelt by itself at the site of the Prophet\'s Mosque "because it was commanded".')],
  fact:L('Unta boleh bertahan berhari-hari tanpa air dan dipanggil "kapal padang pasir".','Camels can go days without water — the "ships of the desert".'),
  lesson:[L('Renungi ciptaan Allah: "Tidakkah mereka memerhati unta, bagaimana ia diciptakan?" (al-Ghasyiyah 88:17)','Reflect on creation: "Do they not look at the camels, how they are created?" (al-Ghashiyah 88:17)')],
@@ -2603,7 +2611,7 @@ Z({id:'hudaibiah', grp:'mk-luar2', e:'📜', f:'z-hudaibiah.jpg', t:L('Masjid Hu
   L('Apabila tersebar khabar Uthman RA dibunuh, para sahabat berbai\'ah di bawah sebatang pohon untuk mempertahankan Islam — Bai\'ah ar-Ridwan.','When a rumour spread that Uthman RA was killed, the companions pledged under a tree to defend Islam — the Pledge of Ridwan.'),
   L('Akhirnya Perjanjian Hudaibiah dimeterai. Walaupun syaratnya kelihatan merugikan, Allah menamakannya "kemenangan yang nyata".','Finally the Treaty was signed. Though its terms seemed unfavourable, Allah called it "a clear victory".')],
  ayah:{ar:'لَّقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ', m:L('"Sesungguhnya Allah reda terhadap orang beriman ketika mereka berjanji setia kepadamu di bawah pohon itu."','"Allah was pleased with the believers when they pledged to you under the tree."'), ref:'Al-Fath 48:18'},
- fact:L('Hudaibiah juga salah satu miqat bagi jemaah di Makkah (±29 km).','Hudaybiyah is also a miqat for those in Makkah (~29 km).'),
+ fact:L('Hudaibiah juga salah satu miqat bagi jemaah di Makkah (±24 km).','Hudaybiyah is also a miqat for those in Makkah (~24 km).'),
  lesson:[L('Kesabaran dan diplomasi kadangkala lebih besar daripada kemenangan perang.','Patience and diplomacy can be greater than a battlefield victory.')]});
 
 /* ============ ZIARAH & SIRAH — DATA (Bahagian 2: Taif + Hijrah) ============ */
@@ -2692,7 +2700,7 @@ const HIJRAH = {
   {e:'🧭', t:L('Ikut jalan pantai','Coastal route'), d:L('Dipandu Abdullah bin Uraiqit, mereka mengikut laluan luar biasa ke arah pantai Laut Merah untuk mengelak pemburu.','Guided by Abdullah ibn Urayqit, they took an unusual coastal route along the Red Sea to evade pursuers.'), x:30, y:70},
   {e:'🐎', t:L('Suraqah bin Malik','Suraqah ibn Malik'), d:L('Suraqah mengejar demi hadiah 100 ekor unta, tetapi kaki kudanya terbenam ke dalam pasir berulang kali. Dia akhirnya meminta jaminan keselamatan (Sahih al-Bukhari).','Suraqah chased them for a 100-camel reward, but his horse\'s legs sank into the sand repeatedly. He finally asked for safe-conduct (Sahih al-Bukhari).'), x:26, y:52},
   {e:'🐐', t:L('Khemah Ummu Ma\'bad','Tent of Umm Ma\'bad'), d:L('Kambing kurus Ummu Ma\'bad yang tidak bersusu mengeluarkan susu apabila diusap oleh baginda — kisah masyhur dalam kitab sirah.','Umm Ma\'bad\'s thin, dry goat gave milk when the Prophet stroked it — a famous sirah story.'), x:33, y:40},
-  {e:'🌴', t:L('Tiba di Quba\'','Arriving in Quba\''), d:L('Tiba pada hari Isnin, 12 Rabiul Awwal. Tinggal beberapa hari dan membina Masjid Quba\' — masjid pertama dalam Islam.','Arrived on Monday, 12 Rabi\' al-Awwal. Stayed several days and built Quba\' Mosque — the first mosque in Islam.'), x:57, y:23},
+  {e:'🌴', t:L('Tiba di Quba\'','Arriving in Quba\''), d:L('Tiba pada hari Isnin, 12 Rabiul Awwal (ada pendapat 8 haribulan). Tinggal beberapa hari (⚠️ 4 hari atau 14 malam — khilaf) dan membina Masjid Quba\' — masjid pertama dalam Islam.','Arrived on Monday, 12 Rabi\' al-Awwal (some say the 8th). Stayed several days (⚠️ 4 days or 14 nights — disputed) and built Quba\' Mosque — the first mosque in Islam.'), x:57, y:23},
   {e:'🕌', t:L('Jumaat pertama','First Jumu\'ah'), d:L('Dalam perjalanan dari Quba\' ke Madinah, baginda solat Jumaat pertama di perkampungan Bani Salim bin Auf — kini Masjid al-Jumu\'ah.','On the way from Quba\' to Madinah he led the first Jumu\'ah at Bani Salim ibn Awf — now Masjid al-Jumu\'ah.'), x:62, y:16},
   {e:'🐪', t:L('Unta berhenti — Madinah!','The camel kneels — Madinah!'), d:L('Penduduk Madinah menyambut dengan gembira. Unta al-Qaswa\' berhenti di tanah milik dua anak yatim; di situlah dibina Masjid Nabawi, dan baginda menumpang di rumah Abu Ayub al-Ansari RA.','Madinah welcomed him joyfully. Al-Qaswa\' knelt on land owned by two orphans; there the Prophet\'s Mosque was built, and he stayed with Abu Ayyub al-Ansari RA.'), x:67, y:8}
  ],
@@ -2716,7 +2724,7 @@ Z({id:'madinah-intro', grp:'md-dalam1', e:'🌴', f:'hero-2-nabawi.jpg', t:L('Ko
  story:[L('Sebelum Islam, Yathrib didiami kabilah Arab Aus dan Khazraj serta beberapa kabilah Yahudi, dan terkenal dengan ladang kurma.','Before Islam, Yathrib was home to the Arab tribes of Aws and Khazraj and several Jewish tribes, and famed for its date groves.'),
   L('Selepas Bai\'ah \'Aqabah, Rasulullah ﷺ berhijrah ke sini pada tahun 622M. Kota ini diberi nama Madinah an-Nabi (Kota Nabi).','After the \'Aqabah pledges the Prophet ﷺ migrated here in 622 CE, and it became Madinat an-Nabi, the City of the Prophet.'),
   L('Madinah menjadi pusat negara Islam pertama: Masjid Nabawi dibina, Piagam Madinah dimeterai, dan dari sinilah Islam tersebar ke seluruh Semenanjung Arab.','Madinah became the centre of the first Islamic state: the Prophet\'s Mosque was built, the Charter of Madinah agreed, and from here Islam spread across Arabia.'),
-  L('Rasulullah ﷺ wafat dan dimakamkan di Madinah. Masjid Nabawi kini diperluas berkali-kali dan menampung lebih sejuta jemaah.','The Prophet ﷺ died and was buried in Madinah; his mosque has been expanded many times and now holds over a million worshippers.')],
+  L('Rasulullah ﷺ wafat dan dimakamkan di Madinah. Masjid Nabawi kini diperluas berkali-kali dan menampung hingga ±2 juta jemaah.','The Prophet ﷺ died and was buried in Madinah; his mosque has been expanded many times and now holds up to ~2 million worshippers.')],
  fact:L('Rasulullah ﷺ berdoa agar Madinah diberkati dua kali ganda daripada Makkah (Sahih al-Bukhari & Muslim).','The Prophet ﷺ prayed for Madinah to have double the blessing of Makkah (Bukhari & Muslim).'),
  lesson:[L('Kota yang menerima Rasulullah ﷺ dengan kasih sayang dimuliakan Allah hingga ke hari ini.','The city that welcomed the Prophet ﷺ with love is honoured by Allah to this day.')],
  tip:L('Lihat Peta Kota Madinah dalam bab Peta & Hijrah untuk kedudukan Masjid Nabawi, Quba\', Uhud, Qiblatain dan tempat lain.','See the Madinah City Map in the Maps & Hijrah chapter for the Prophet\'s Mosque, Quba\', Uhud, Qiblatain and more.')});
@@ -2802,7 +2810,7 @@ Z({id:'pintu-abubakar', grp:'md-dalam2', e:'🚪', f:'z-bababubakar.jpg', t:L('P
 
 Z({id:'masjid-asal', grp:'md-dalam2', e:'📐', f:'hero-2-nabawi.jpg', t:L('Kawasan Masjid Asal','The Original Mosque Area'),
  lead:L('Masjid asal yang dibina Rasulullah ﷺ bersama Muhajirin dan Ansar di atas tanah dua anak yatim, Sahl dan Suhail.','The original mosque built by the Prophet ﷺ with the Muhajirin and Ansar on land of two orphans, Sahl and Suhayl.'),
- quick:[['📏',L('Keluasan asal','Original area'),L('±850 m²','~850 m²')],['🌴',L('Bumbung','Roof'),L('Pelepah tamar & tanah liat','Palm fronds & clay')],['🕌',L('Kini','Today'),L('±257,000 jemaah','~257,000 worshippers')]],
+ quick:[['📏',L('Keluasan asal','Original area'),L('±850 m²','~850 m²')],['🌴',L('Bumbung','Roof'),L('Pelepah tamar & tanah liat','Palm fronds & clay')],['🕌',L('Kini','Today'),L('±2 juta jemaah','~2 million worshippers')]],
  story:[L('Tanah itu tempat menjemur kurma. Abu Bakar RA membayar harganya 10 dinar.','The land was used for drying dates. Abu Bakr RA paid 10 dinars for it.'),
   L('Rasulullah ﷺ sendiri mengangkat batu dan bata bersama para sahabat.','The Prophet ﷺ himself carried stones and bricks with the companions.'),
   L('Pada zaman Nabi ﷺ dan Khulafa\' ar-Rasyidin tiada menara; menara pertama dibina oleh Umar bin Abdul Aziz pada tahun 93H.','There were no minarets in the time of the Prophet and the Rightly Guided Caliphs; Umar ibn Abd al-Aziz built the first ones in 93 AH.')],
@@ -2897,7 +2905,7 @@ Z({id:'jabal-fath', grp:'md-luar', e:'⛰️', f:'z-fath.jpg', t:L('Masjid Jabal
 
 Z({id:'quba', grp:'md-luar', e:'🤍', f:'tempat-quba.jpg', t:L("Masjid Quba'","Quba' Mosque"), q:'Quba Mosque',
  lead:L('Masjid pertama dalam sejarah Islam, ±3 km di selatan Masjid Nabawi.','The first mosque in Islamic history, ~3 km south of the Prophet\'s Mosque.'),
- story:[L('Dibina pada hari Isnin 12 Rabiul Awwal (622M), hari pertama baginda tiba di Quba\'. Baginda tinggal 4 hari di rumah Kalthum bin al-Hadm.','Built on Monday 12 Rabi\' al-Awwal (622 CE), the day he arrived. He stayed 4 days in the house of Kulthum ibn al-Hadm.'),
+ story:[L('Dibina pada hari Isnin 12 Rabiul Awwal (622M; ada pendapat 8 Rabiul Awwal), hari pertama baginda tiba di Quba\'. Baginda tinggal di rumah Kalthum bin al-Hadm — ⚠️ khilaf: 4 hari (Ibnu Ishaq) atau 14 malam (Sahih al-Bukhari).','Built on Monday 12 Rabi\' al-Awwal (622 CE; some say the 8th), the day he arrived. He stayed in the house of Kulthum ibn al-Hadm — ⚠️ disputed: 4 days (Ibn Ishaq) or 14 nights (Sahih al-Bukhari).'),
   L('Sahabat Ammar bin Yasir RA mencadangkan dibina tempat berehat dan solat.','The companion Ammar ibn Yasir RA proposed building a place to rest and pray.'),
   L('Rasulullah ﷺ menziarahinya setiap hari Sabtu, berjalan kaki atau menunggang.','The Prophet ﷺ visited it every Saturday, walking or riding.')],
  ayah:{ar:'لَّمَسْجِدٌ أُسِّسَ عَلَى التَّقْوَىٰ مِنْ أَوَّلِ يَوْمٍ أَحَقُّ أَن تَقُومَ فِيهِ', m:L('"Masjid yang didirikan atas dasar takwa sejak hari pertama lebih patut kamu solat di dalamnya."','"A mosque founded on righteousness from the first day is more worthy for you to stand in."'), ref:'At-Taubah 9:108'},
@@ -2906,8 +2914,8 @@ Z({id:'quba', grp:'md-luar', e:'🤍', f:'tempat-quba.jpg', t:L("Masjid Quba'","
  tip:L('Ambil wuduk di hotel sebelum bertolak untuk mendapat fadilat hadis ini.','Make wudu at your hotel before leaving to gain this hadith\'s virtue.')});
 
 Z({id:'jumuah', grp:'md-luar', e:'🕌', f:'z-jumuah.jpg', t:L("Masjid Al-Jumu'ah","Al-Jumu'ah Mosque"), q:'Masjid Al Jumuah Medina',
- lead:L('Tempat solat Jumaat pertama Rasulullah ﷺ — ±500 m dari Masjid Quba\', ±2.5 km dari Masjid Nabawi.','Where the Prophet ﷺ led his first Jumu\'ah — ~500 m from Quba\', ~2.5 km from the Prophet\'s Mosque.'),
- story:[L('Selepas 4 hari di Quba\', baginda bergerak ke Madinah pada pagi Jumaat. Apabila masuk waktu, baginda berhenti di Wadi Ranuna, perkampungan Bani Salim bin Auf, dan solat Jumaat.','After 4 days in Quba\' he set off for Madinah on Friday morning. When the time came he stopped in Wadi Ranuna among Bani Salim ibn Awf and prayed Jumu\'ah.')],
+ lead:L('Tempat solat Jumaat pertama Rasulullah ﷺ — ±900 m di utara Masjid Quba\', ±2.5 km dari Masjid Nabawi.','Where the Prophet ﷺ led his first Jumu\'ah — ~900 m north of Quba\', ~2.5 km from the Prophet\'s Mosque.'),
+ story:[L('Selepas beberapa hari di Quba\' (⚠️ 4 hari atau 14 malam — khilaf), baginda bergerak ke Madinah pada pagi Jumaat. Apabila masuk waktu, baginda berhenti di Wadi Ranuna, perkampungan Bani Salim bin Auf, dan solat Jumaat.','After some days in Quba\' (⚠️ 4 days or 14 nights — disputed) he set off for Madinah on Friday morning. When the time came he stopped in Wadi Ranuna among Bani Salim ibn Awf and prayed Jumu\'ah.')],
  fact:L('Juga dikenali sebagai Masjid Wadi dan Masjid Atikah.','Also known as Masjid al-Wadi and Masjid Atikah.'),
  lesson:[L('Jumaat — hari raya mingguan umat Islam.','Friday — the weekly festival of Muslims.')]});
 
@@ -2928,7 +2936,7 @@ Z({id:'qiblatain', grp:'md-luar', e:'🧭', f:'z-qiblatain.jpg', t:L('Masjid Al-
 
 Z({id:'uhud', grp:'md-luar', e:'⛰️', f:'tempat-uhud.jpg', t:L('Bukit Uhud & Perang Uhud','Mount Uhud & the Battle of Uhud'), q:'Mount Uhud',
  lead:L('Bukit granit merah setinggi 1,077 m di utara Madinah — medan Perang Uhud, 3H.','A red granite mountain 1,077 m high north of Madinah — site of the Battle of Uhud, 3 AH.'),
- quick:[['📅',L('Tarikh','Date'),L('Sabtu, 7 atau 11 Syawal 3H','Saturday, 7 or 11 Shawwal 3 AH')],['⚔️',L('Tentera','Armies'),L('Islam 700 vs Quraisy 3,000','Muslims 700 vs Quraysh 3,000')],['🌹',L('Syuhada','Martyrs'),L('70 sahabat','70 companions')]],
+ quick:[['📅',L('Tarikh','Date'),L('Sabtu, 7 atau 15 Syawal 3H','Saturday, 7 or 15 Shawwal 3 AH')],['⚔️',L('Tentera','Armies'),L('Islam 700 vs Quraisy 3,000','Muslims 700 vs Quraysh 3,000')],['🌹',L('Syuhada','Martyrs'),L('70 sahabat','70 companions')]],
  story:[L('1,000 tentera Islam keluar, tetapi 300 berpatah balik dihasut Abdullah bin Ubai, ketua munafiq.','1,000 Muslims set out, but 300 turned back incited by Abdullah ibn Ubayy, leader of the hypocrites.'),
   L('Rasulullah ﷺ meletakkan 50 pemanah di Bukit Rumat (Bukit Pemanah) dengan arahan tegas: jangan tinggalkan kedudukan walau apa pun berlaku.','The Prophet ﷺ placed 50 archers on Mount Rumat with strict orders never to leave their post.'),
   L('Apabila tentera Islam hampir menang, kebanyakan pemanah turun mengutip harta. Khalid bin al-Walid (ketika itu belum Islam) menyerang dari belakang.','As the Muslims neared victory, most archers came down for the spoils. Khalid ibn al-Walid (not yet Muslim) attacked from behind.'),
@@ -2976,7 +2984,7 @@ Z({id:'dira', grp:'md-tambah', e:'🛡️', f:'z-dira.jpg', t:L("Masjid Al-Dira'
 Z({id:'quraizah', grp:'md-tambah', e:'🏔️', f:'z-khuraidah.jpg', t:L('Bukit Khuraidah','"Bukit Khuraidah"'),
  lead:L('⚠️ Nama ini tidak ditemui dalam sumber kami. Kemungkinan merujuk kawasan Bani Quraizah di tenggara Madinah.','⚠️ This name was not found in our sources. It may refer to the Banu Qurayzah area in south-east Madinah.'),
  story:[L('Bani Quraizah ialah kabilah Yahudi yang mengkhianati perjanjian ketika Perang Khandak (5H), lalu dikepung oleh tentera Islam (lihat Tiang Taubah).','Banu Qurayzah were a Jewish tribe who broke their covenant during the Trench (5 AH) and were besieged by the Muslims (see the Pillar of Repentance).')],
- fact:L('📝 Sila sahkan dengan mutawwif nama sebenar tempat ini; kandungan akan dikemas kini.','📝 Please confirm the actual place name with your mutawwif; content will be updated.'),
+ fact:L('📝 Nama dan lokasi tepat tempat ini belum dapat disahkan. Tanya mutawwif anda sebelum ke sini.','📝 The exact name and location of this place could not be verified. Ask your mutawwif before visiting.'),
  lesson:[L('Semak sebelum sebar — termasuk nama tempat ziarah.','Verify before sharing — including ziarah names.')], unsure:true});
 
 Z({id:'ghars', grp:'md-tambah', e:'🪣', f:'z-ghars.jpg', t:L('Telaga Ghars','The Well of Ghars'),
@@ -2989,7 +2997,7 @@ Z({id:'ghars', grp:'md-tambah', e:'🪣', f:'z-ghars.jpg', t:L('Telaga Ghars','T
 Z({id:'musabbih', grp:'md-tambah', e:'🕌', f:'z-musabbih.jpg', t:L('Masjid Musobbih','"Masjid Musobbih"'),
  lead:L('⚠️ Maklumat sahih tentang masjid ini sangat terhad. Ia disebut dalam beberapa senarai ziarah sebagai masjid kecil di kawasan Quba\'.','⚠️ Reliable information on this mosque is very limited. Some ziarah lists name it as a small mosque in the Quba\' area.'),
  story:[L('Kami belum menemui riwayat atau sumber sejarah yang boleh dipercayai tentang peristiwa di sini.','We have not found a reliable narration or historical source about events here.')],
- fact:L('📝 Sila sahkan dengan mutawwif; kandungan akan dikemas kini.','📝 Please confirm with your mutawwif; content will be updated.'),
+ fact:L('📝 Maklumat tentang masjid ini belum dapat disahkan. Tanya mutawwif anda untuk butiran lanjut.','📝 Information about this mosque could not be verified. Ask your mutawwif for details.'),
  lesson:[L('Tidak semua yang masyhur ada sumbernya — itu tidak mengurangkan pahala solat di masjid.','Not everything popular is sourced — that doesn\'t reduce the reward of praying in a mosque.')], unsure:true});
 
 Z({id:'iziq', grp:'md-tambah', e:'🌴', f:'z-iziq.jpg', t:L("Mazra'ah Al-Mustazal & Telaga 'Iziq","Al-Mustazal Orchard & the Well of 'Ethq"),
@@ -3167,7 +3175,7 @@ const SIRAH = [
  src:[SR_IH,SR_RM], z:['dar-khadijah']},
 {id:'taif', a:49, ce:'619M', h:'3 SH', ph:'mk', c:'dak', e:'🌹',
  t:L('Dakwah ke Taif','Da\'wah in Taif'),
- d:L('Bersama Zaid bin Harithah, baginda menyeru Bani Thaqif tetapi dihalau dan dilempar batu. Di kebun milik \'Utbah dan Syaibah, Addas memeluk Islam. Baginda menolak tawaran malaikat untuk menghempap kota itu.','With Zayd ibn Harithah he invited Thaqif but was driven out and stoned. In a garden, Addas accepted Islam. He declined the angel\'s offer to crush the town.'),
+ d:L('Bersama Zaid bin Harithah, baginda menyeru Bani Thaqif tetapi dihalau dan dilempar batu. Di kebun milik \'Utbah dan Syaibah, Addas memeluk Islam. Malaikat penjaga gunung menawarkan untuk menghimpit penduduk Makkah di antara al-Akhsyabain (dua bukit Makkah), tetapi baginda menolak.','With Zayd ibn Harithah he invited Thaqif but was driven out and stoned. In a garden, Addas accepted Islam. The angel of the mountains offered to crush the people of Makkah between al-Akhshabayn (its two mountains), but he declined.'),
  src:[SR_BK+' (malaikat gunung)',SR_IH,SR_RM], z:['addas','ibn-abbas','qantara']},
 {id:'saudah', a:49, ce:'620M', h:'3 SH', ph:'mk', c:'kel', e:'💍',
  t:L('Berkahwin dengan Saudah binti Zam\'ah RA','Marriage to Sawdah bint Zam\'ah RA'),
@@ -3212,7 +3220,7 @@ const SIRAH = [
 {id:'quba', a:53, ce:'622M', h:'Rabiulawal 1H', ph:'md', c:'ib', e:'🕌',
  t:L('Tiba di Quba\' & membina Masjid Quba\'','Arrival at Quba\' & building Masjid Quba\''),
  d:L('Baginda tinggal beberapa hari di Quba\' dan membina masjid pertama dalam Islam.','He stayed some days in Quba\' and built the first mosque in Islam.'),
- kh:L('Tiba di Quba\' pada hari Isnin 8 Rabiulawal (Ar-Rahiq al-Makhtum) atau 12 Rabiulawal (Ibn Hisyam).','Reached Quba\' on Monday 8 Rabi\' al-Awwal (Ar-Rahiq) or the 12th (Ibn Hisham).'),
+ kh:L('Tiba di Quba\' pada hari Isnin 8 Rabiulawal (Ar-Rahiq al-Makhtum) atau 12 Rabiulawal (Ibn Hisyam). Tempoh di Quba\': 4 hari (Ibnu Ishaq) atau 14 malam (Sahih al-Bukhari).','Reached Quba\' on Monday 8 Rabi\' al-Awwal (Ar-Rahiq) or the 12th (Ibn Hisham). Stay in Quba\': 4 days (Ibn Ishaq) or 14 nights (Sahih al-Bukhari).'),
  src:[SR_BK,SR_IH,SR_RM], z:['quba']},
 {id:'jumaat', a:53, ce:'622M', h:'Rabiulawal 1H', ph:'md', c:'ib', e:'🕌',
  t:L('Solat Jumaat pertama','The first Jumu\'ah prayer'),
@@ -3269,11 +3277,6 @@ const SIRAH = [
  t:L('Berkahwin dengan Ummu Salamah RA','Marriage to Umm Salamah RA'),
  d:L('Balu Abu Salamah RA yang wafat akibat luka di Uhud. Ummu Salamah RA terkenal dengan kebijaksanaannya, termasuk nasihatnya di Hudaibiah.','Widow of Abu Salamah RA, who died of wounds from Uhud; renowned for her wisdom, including her advice at Hudaybiyah.'),
  src:[SR_MS,SR_IS]},
-{id:'zjahsy', a:57, ce:'627M', h:'Zulkaedah 5H', ph:'md', c:'kel', e:'💍',
- t:L('Berkahwin dengan Zainab binti Jahsy RA','Marriage to Zaynab bint Jahsh RA'),
- d:L('Perkahwinan ini dititahkan oleh Allah dalam al-Quran. Ayat hijab turun pada walimahnya.','This marriage was ordained by Allah in the Qur\'an; the verse of hijab was revealed at its feast.'),
- kh:L('Kebanyakan berpendapat 5H; ada yang menyebut 3H atau 4H.','Most say 5 AH; some say 3 or 4 AH.'),
- src:[SR_BK,'Surah al-Ahzab 37, 53']},
 {id:'juwairiyah', a:57, ce:'627M', h:'Syaaban 5H', ph:'md', c:'kel', e:'💍',
  t:L('Berkahwin dengan Juwairiyah binti al-Harith RA','Marriage to Juwayriyah bint al-Harith RA'),
  d:L('Puteri ketua Bani Mustaliq. Kerana perkahwinan ini, sahabat membebaskan ramai tawanan Bani Mustaliq.','Daughter of the chief of Banu al-Mustaliq; because of this marriage the companions freed many captives of her tribe.'),
@@ -3284,6 +3287,11 @@ const SIRAH = [
  d:L('Atas cadangan Salman al-Farisi RA, parit digali di utara Madinah. ±10,000 tentera bersekutu mengepung hampir sebulan, lalu bersurai akibat ribut.','On Salman al-Farisi\'s advice a trench was dug north of Madinah. About 10,000 allied troops besieged the city for nearly a month, then left after a storm.'),
  kh:L('Masyhur Syawal 5H; ada riwayat menyebut 4H.','Commonly Shawwal 5 AH; one report says 4 AH.'),
  src:[SR_BK,'Surah al-Ahzab 9–27',SR_RM], z:['khandak','jabal-fath']},
+{id:'zjahsy', a:57, ce:'627M', h:'Zulkaedah 5H', ph:'md', c:'kel', e:'💍',
+ t:L('Berkahwin dengan Zainab binti Jahsy RA','Marriage to Zaynab bint Jahsh RA'),
+ d:L('Perkahwinan ini dititahkan oleh Allah dalam al-Quran. Ayat hijab turun pada walimahnya.','This marriage was ordained by Allah in the Qur\'an; the verse of hijab was revealed at its feast.'),
+ kh:L('Kebanyakan berpendapat 5H; ada yang menyebut 3H atau 4H.','Most say 5 AH; some say 3 or 4 AH.'),
+ src:[SR_BK,'Surah al-Ahzab 37, 53']},
 {id:'hudaibiah', a:58, ce:'628M', h:'Zulkaedah 6H', ph:'md', c:'dak', e:'📜',
  t:L('Perjanjian Hudaibiah & Bai\'ah ar-Ridhwan','Treaty of Hudaybiyah & the Pledge of Ridwan'),
  d:L('Rombongan umrah 1,400 orang dihalang Quraisy. Para sahabat berbai\'ah di bawah pohon, lalu termeterai perjanjian damai 10 tahun yang Allah sebut sebagai "kemenangan yang nyata".','A 1,400-strong umrah party was blocked. The companions pledged beneath the tree, and a 10-year truce was signed, called by Allah "a clear victory".'),
@@ -3454,7 +3462,7 @@ const JENAZAH = {
  notes:[
   L('Tiada rukuk dan tiada sujud — semuanya dalam keadaan berdiri.','No ruku\' and no sujud — everything is done standing.'),
   L('Imam di Haramain biasanya memberi satu salam ke kanan. Dalam mazhab Syafie, salam kedua sunat — anda boleh menambahnya perlahan.','Haramain imams usually give one salam to the right. In the Shafi\'i school the second salam is sunnah — you may add it quietly.'),
-  L('Jika terlewat (masbuq): masuk dengan takbir, ikut imam, dan selepas imam salam sempurnakan takbir yang tertinggal dengan segera.','If late: join with a takbir, follow the imam, and after his salam quickly complete the missed takbirs.'),
+  L('Jika terlewat (masbuq): masuk dengan takbir, ikut imam, dan selepas imam salam sempurnakan takbir yang tertinggal berserta bacaannya (Fatihah, selawat, doa), kemudian salam.','If late: join with a takbir, follow the imam, and after his salam complete the missed takbirs together with their recitations (Fatihah, salawat, dua), then give salam.'),
   L('Wanita juga digalakkan menyertai solat jenazah di Haramain.','Women are also encouraged to join the funeral prayer at the Haramain.')
  ]
 };
@@ -3670,7 +3678,7 @@ const FIQH = [
   ]},
  {id:'beza', ic:'🔀', t:L('Beza haji & umrah','Hajj vs Umrah'), s:L('Jadual perbandingan','Comparison table'),
   table:{cols:[L('Perkara','Aspect'),L('Umrah','Umrah'),L('Haji','Hajj')], rows:[
-   [L('Waktu','Timing'),L('Sepanjang tahun','All year'),L('Musim haji (Syawal – 13 Zulhijjah)','Hajj season (Shawwal – 13 Dhul Hijjah)')],
+   [L('Waktu','Timing'),L('Sepanjang tahun','All year'),L('Ihram haji: 1 Syawal – sebelum fajar 10 Zulhijjah; amalan hingga 13 Zulhijjah','Hajj ihram: 1 Shawwal – before dawn of 10 Dhul Hijjah; rites until 13 Dhul Hijjah')],
    [L('Rukun','Pillars'),L('5: niat, tawaf, saie, bergunting, tertib','5: intention, tawaf, sa\'i, trimming, order'),L('6: tambah wukuf di Arafah','6: adds standing at Arafah')],
    [L('Wukuf di Arafah','Standing at Arafah'),L('Tiada','None'),L('Rukun utama — 9 Zulhijjah','The core pillar — 9 Dhul Hijjah')],
    [L('Mabit & melontar','Overnight stays & stoning'),L('Tiada','None'),L('Wajib: Muzdalifah, Mina, melontar jamrah','Obligatory: Muzdalifah, Mina, stoning')],
@@ -3740,7 +3748,7 @@ const GLOSS = [
  {k:'miqat', t:L('Miqat','Miqat'), ar:'مِيقَات', c:'ihram', d:L('Sempadan tempat wajib berniat ihram. Jemaah Malaysia: Qarnul Manazil (dalam pesawat) atau Bir Ali (dari Madinah).','The boundary where ihram must be made. Malaysians: Qarn al-Manazil (on the plane) or Bir Ali (from Madinah).'), v:['miqat','miqot']},
  {k:'qarnul-manazil', t:L('Qarnul Manazil','Qarn al-Manazil'), ar:'قَرْنُ الْمَنَازِل', c:'ihram', d:L('Miqat bagi yang datang dari arah Najd dan Taif. Penerbangan KL–Jeddah melintasinya — niat sebelum melintas.','The miqat for those coming via Najd and Taif. KL–Jeddah flights cross it — make the intention before.'), v:['qarnul manazil','qarn al-manazil']},
  {k:'bir-ali', t:L('Bir Ali (Zulhulaifah)','Bir Ali (Dhul Hulaifah)'), ar:'ذُو الْحُلَيْفَة', c:'ihram', d:L('Miqat bagi yang datang dari Madinah, kira-kira 10 km dari Masjid Nabawi.','The miqat for those coming from Madinah, about 10 km from the Prophet\'s Mosque.'), v:['bir ali','zulhulaifah','dhul hulaifah']},
- {k:'tanim', t:L('Tan\'im','Tan\'im'), ar:'التَّنْعِيم', c:'ihram', d:L('Tanah Halal terdekat (~5 km) dengan Masjid Aisyah — untuk berniat umrah kedua dari Makkah.','The nearest halal land (~5 km), with Aisha mosque — for a second Umrah from Makkah.'), v:['tan\'im','tanim']},
+ {k:'tanim', t:L('Tan\'im','Tan\'im'), ar:'التَّنْعِيم', c:'ihram', d:L('Tanah Halal terdekat (~7.5 km) dengan Masjid Aisyah — untuk berniat umrah kedua dari Makkah.','The nearest halal land (~7.5 km), with Aisha mosque — for a second Umrah from Makkah.'), v:['tan\'im','tanim']},
  {k:'jiranah', t:L('Ji\'ranah','Ji\'ranah'), ar:'الْجِعْرَانَة', c:'ihram', d:L('Tanah Halal kira-kira 22 km dari Makkah; Rasulullah ﷺ pernah berihram dari sini.','Halal land about 22 km from Makkah; the Prophet ﷺ once entered ihram here.'), v:['ji\'ranah','jiranah']},
  {k:'talbiah', t:L('Talbiah','Talbiyah'), ar:'تَلْبِيَة', c:'ihram', d:L('"Labbaikallahumma labbaik…" — dibaca selepas niat ihram hingga mula tawaf.','"Labbaykallahumma labbayk…" — recited from the intention until tawaf begins.'), v:['talbiah','talbiyah']},
  {k:'isytirat', t:L('Isytirat (niat bersyarat)','Ishtirat (conditional intention)'), ar:'اِشْتِرَاط', c:'ihram', d:L('Niat dengan syarat: jika terhalang (sakit, haid berpanjangan), boleh bertahallul tanpa dam.','A conditional intention: if prevented (illness, prolonged menses), you may exit ihram without dam.'), v:['isytirat','niat bersyarat']},
@@ -3822,7 +3830,7 @@ const IHRAM_WOMEN = [
 /* ============================================================
    TEMAN UMRAH — enjin app (satu fail, offline)
    ============================================================ */
-const APP_VER = '2.2';
+const APP_VER = '2.2.1';
 const KEY = 'temanUmrah.v1';
 const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => [...r.querySelectorAll(s)];
@@ -4236,11 +4244,12 @@ function raudhahTool(){
    <div class="chips" style="justify-content:center;margin:8px 0">${[10,20,30].map(v=>`<button class="chip ${S.slotInt===v?'on':''}" data-int="${v}">${v} min</button>`).join('')}</div>
    <div class="timer" id="slotT">--:--</div><div class="small muted">${T(L('ke pembukaan seterusnya pada','until the next opening at'))} <b id="slotN">--:--</b></div>
    <div class="small muted" style="margin-top:6px">${T(L('Bergetar 2 minit sebelum. Standby di skrin tempahan; cari simbol kilat hijau.','Vibrates 2 minutes before. Wait on the booking screen; look for the green lightning icon.'))}</div></div>
-  <div class="warnbox small">${T(L('Rasmi: permit PERCUMA melalui Nusuk sahaja · sekali setiap 365 hari · ~10 minit di dalam · batalkan jika tidak dapat hadir.','Official: FREE permit via Nusuk only · once every 365 days · ~10 minutes inside · cancel if you cannot attend.'))}</div>
+  <div class="warnbox small">${T(L('Rasmi: permit PERCUMA melalui Nusuk sahaja · tempahan biasa sekali setiap 365 hari · Instant Track bila berada dekat masjid · ~10 minit di dalam · batalkan slot yang tidak digunakan · masuk melalui dataran selatan, depan Pintu 37 (Bab Makkah).','Official: FREE permit via Nusuk only · regular booking once every 365 days · Instant Track when near the mosque · ~10 minutes inside · cancel slots you won\'t use · enter via the southern courtyards, in front of Gate 37 (Bab Makkah).'))}</div>
   <div class="card block small"><ul>
    <li>${T(L('Lokasi Nusuk: "Always". Tempahan secara individu.','Nusuk location: "Always". Bookings are individual.'))}</li>
    <li>${T(L('"Not enough capacity"? Undur & cuba lagi — ada yang cuba 10–15 kali.','"Not enough capacity"? Go back & retry — some try 10–15 times.'))}</li>
-   <li>${T(L('Lelaki: slot 18:00–18:29 boleh kekal hingga Isyak. Wanita: cuba dari 8 pagi.','Men: 18:00–18:29 slot lasts until Isha. Women: try from 8am.'))}</li>
+   <li>${T(L('Waktu rasmi — lelaki: 2 pagi–Subuh & 11:20 pagi–Isyak; wanita: selepas Subuh–11 pagi & selepas Isyak–2 pagi (Jumaat berbeza).','Official hours — men: 2am–Fajr & 11:20am–Isha; women: after Fajr–11am & after Isha–2am (Fridays differ).'))}</li>
+   <li>${T(L('Tips jemaah — lelaki: slot 18:00–18:29 boleh kekal hingga Isyak. Wanita: cuba dari 8 pagi.','Pilgrim tips — men: 18:00–18:29 slot lasts until Isha. Women: try from 8am.'))}</li>
    <li>${T(L('Beratur paling lewat 45 minit sebelum slot. Jangan tunjuk QR kepada orang lain.','Queue 45 minutes before. Never show your QR to strangers.'))}</li></ul></div>
   <button class="btn block" data-go="mod/qr">🔳 ${u('qr')}</button>`;
 }
@@ -4346,9 +4355,9 @@ VIEWS.madinah = () => {
   const rows=[[L('Lelaki — solat fardu dalam Raudhah','Men — fard prayer inside'),L('Slot ~30 min sebelum waktu solat','Slot ~30 min before prayer time')],
     [L('Lelaki — duduk lebih lama','Men — stay longer'),L('Slot 18:00–18:29 (lepas Maghrib) hingga Isyak','18:00–18:29 slot (after Maghrib) until Isha')],
     [L('Wanita','Women'),L('Cuba slot dari 8 pagi ke atas','Try slots from 8am onwards')],
-    [L('Wanita — slot Subuh','Women — Fajr slot'),L('Slot pertama ~5:40; solat Subuh di pintu 12/13','First slot ~5:40; pray Fajr near gates 12/13')]];
+    [L('Wanita — slot Subuh','Women — Fajr slot'),L('Slot pertama ~5:40 (selepas Subuh); masuk melalui dataran selatan depan Pintu 37','First slot ~5:40 (after Fajr); enter via the southern courtyards in front of Gate 37')]];
   return `<div class="banner">${photo(FOTO_HERO[1].f,'🕌','fill',T(FOTO_HERO[1].t))}<div class="bshade"></div><div class="btxt"><div class="h1" style="margin:0">🌙 ${u('madinah')}</div></div></div>
-  <div class="warnbox"><b>${T(L('Peraturan rasmi','Official rules'))}</b><br>${T(L('Permit Raudhah PERCUMA melalui Nusuk sahaja · sekali setiap 365 hari · ~10 minit di dalam · tidak hadir tanpa batal = tidak boleh tempah setahun.','Rawdah permit is FREE via Nusuk only · once every 365 days · ~10 minutes inside · no-show without cancelling = no booking for a year.'))}</div>
+  <div class="warnbox"><b>${T(L('Peraturan rasmi','Official rules'))}</b><br>${T(L('Permit Raudhah PERCUMA melalui Nusuk sahaja · tempahan biasa sekali setiap 365 hari (permit tidak digunakan tetap dikira — batalkan jika tidak dapat hadir) · Instant Track bila berada dekat Masjid Nabawi · ~10 minit di dalam · masuk melalui dataran selatan, depan Pintu 37 (Bab Makkah).','Rawdah permit is FREE via Nusuk only · regular booking once every 365 days (an unused permit still counts — cancel if you cannot attend) · Instant Track when near the Prophet\'s Mosque · ~10 minutes inside · enter via the southern courtyards, in front of Gate 37 (Bab Makkah).'))}<br><b>${T(L('Waktu rasmi','Official hours'))}</b>: ${T(L('lelaki 2 pagi–Subuh & 11:20 pagi–Isyak; wanita selepas Subuh–11 pagi & selepas Isyak–2 pagi. Jumaat berbeza — semak Nusuk.','men 2am–Fajr & 11:20am–Isha; women after Fajr–11am & after Isha–2am. Fridays differ — check Nusuk.'))}</div>
   <div class="banner short">${photo(FOTO_PLACE.nabawi[2],'🌿','fill',T(L('Raudhah','Rawdah')))}<div class="bshade"></div><div class="btxt"><b>${T(L('Pemasa slot ada dalam Mod Tanah Suci 🕋','The slot timer is in Holy Land Mode 🕋'))}</b></div></div>
   <div class="h2">📲 ${T(L('Langkah Nusuk','Nusuk steps'))}</div>
   <div class="card block"><ul>
@@ -4357,7 +4366,7 @@ VIEWS.madinah = () => {
    <li>${T(L('Pilih "Rawdah" (berasingan daripada permit umrah) → jantina → tarikh & masa.','Choose "Rawdah" (separate from the Umrah permit) → gender → date & time.'))}</li>
    <li>${T(L('Tempahan secara individu. "Not enough capacity"? Undur & cuba lagi — ada yang cuba 10–15 kali.','Bookings are individual. "Not enough capacity"? Go back & retry — some try 10–15 times.'))}</li>
    <li>${T(L('Simpan screenshot QR. Beratur paling lewat 45 minit sebelum slot; ikut arahan petugas.','Screenshot the QR. Queue at least 45 minutes before; follow staff.'))}</li></ul></div>
-  <div class="h2">🕰️ ${T(L('Waktu disyorkan jemaah','Times recommended by pilgrims'))}</div>
+  <div class="h2">🕰️ ${T(L('Waktu disyorkan jemaah (dalam waktu rasmi)','Times recommended by pilgrims (within official hours)'))}</div>
   <div class="card">${rows.map(([a,b])=>`<div class="numrow"><b class="small" style="min-width:45%">${T(a)}</b><span class="small">${T(b)}</span></div>`).join('')}</div>
   <div class="h2">🤍 ${T(L('Adab di Raudhah & makam','Etiquette at the Rawdah & grave'))}</div>
   <div class="card block"><ul>
@@ -4367,7 +4376,7 @@ VIEWS.madinah = () => {
    <li>${T(L('Jangan tunjuk QR kepada orang tidak dikenali; jangan beli permit.','Never show your QR to strangers; never buy a permit.'))}</li></ul></div>
   ${doaChip('salam-nabi')}${doaChip('masuk-madinah')}${doaChip('baqi')}
   <div class="h2">🌿 ${T(L('Jika belum dapat slot','If you cannot get a slot'))}</div>
-  <div class="tipbox">${T(L('Wanita: pinggir Raudhah melalui pintu 32 selepas Subuh & Isyak (dikongsi jemaah). Seluruh Masjid Nabawi tetap mulia — solat di mana-mana = 1,000 kali ganda.','Women: the Rawdah edge via gate 32 after Fajr & Isha (shared by pilgrims). The whole mosque is blessed — prayer anywhere = 1,000×.'))}</div>
+  <div class="tipbox">${T(L('Wanita (tanpa permit): pinggir Raudhah melalui pintu 32 selepas Subuh & Isyak (dikongsi jemaah; ikut papan tanda semasa). Seluruh Masjid Nabawi tetap mulia — solat di mana-mana = 1,000 kali ganda.','Women (without a permit): the Rawdah edge via gate 32 after Fajr & Isha (shared by pilgrims; follow current signage). The whole mosque is blessed — prayer anywhere = 1,000×.'))}</div>
   <div class="h2">🗺️ ${T(L('Ziarah sekitar Madinah','Sites around Madinah'))}</div>
   <div class="card list">
    <div class="li"><span class="ic">🕌</span><div><b>Masjid Quba</b><span class="small muted">${T(L('Berwuduk dari hotel & solat di sini = pahala seperti umrah. Van ~2 riyal dari gate 309.','Wudu at your hotel & pray here = reward like Umrah. Van ~2 riyal from gate 309.'))}</span></div></div>
@@ -4407,7 +4416,7 @@ const MAPS = {
   [2,196,226,L('Raudhah','Rawdah'),L('Antara rumah Nabi & mimbar — "taman dari taman-taman syurga". Permaidani hijau. Permit Nusuk diperlukan.','Between the Prophet\'s house & minbar — "a garden of Paradise". Green carpet. Nusuk permit required.')],
   [3,160,252,L('Mimbar','Minbar'),L('Mimbar Nabi ﷺ di hujung barat Raudhah.','The Prophet\'s ﷺ minbar at the west end of the Rawdah.')],
   [4,258,186,L('Kubah Hijau','Green Dome'),L('Penanda lokasi makam dari luar.','Marks the grave\'s location from outside.')],
-  [5,330,170,L('Pintu wanita ke Raudhah','Women\'s Rawdah entrance'),L('Jemaah berkongsi: pintu 25 (tepi Baqi\') & 37 untuk slot wanita; ikut papan tanda semasa.','Pilgrims report gates 25 (by Baqi\') & 37 for women\'s slots; follow current signage.')],
+  [5,130,264,L('Pintu masuk Raudhah (Pintu 37)','Rawdah entrance (Gate 37)'),L('Rasmi: masuk Raudhah (lelaki & wanita) melalui dataran selatan, depan Pintu 37 (Bab Makkah). Ikut papan tanda semasa.','Official: Rawdah entry (men & women) is via the southern courtyards, in front of Gate 37 (Bab Makkah). Follow current signage.')],
   [6,376,120,L('Perkuburan Baqi\'','Baqi\' cemetery'),L('Di sebelah timur masjid.','East of the mosque.')],
   [7,200,40,L('Dataran & payung gergasi','Courtyards & giant umbrellas'),L('Payung terbuka siang. Ambil gambar nombor pintu untuk titik jumpa.','Umbrellas open by day. Photograph gate numbers as meeting points.')],
   [8,200,286,L('Arah kiblat (selatan)','Qiblah (south)'),L('Masjid Quba ~3 km ke selatan.','Quba mosque ~3 km south.')]
@@ -4893,6 +4902,8 @@ function chkHomeCards(){
    ZIARAH & SIRAH + 4 PANDUAN BELAJAR BARU
    ============================================================ */
 if(!S.stamps) S.stamps = {};
+/* Label butang navigasi: potong teks asal DAHULU (ikut aksara Unicode), baru escape — elak '&am' / '&qu' terpotong */
+const navLbl = (s, n) => { const a = [...String(s ?? '')]; return esc(a.length > n ? a.slice(0, n).join('').trimEnd() + '…' : a.join('')); };
 UI.ziarah = L('Ziarah','Ziarah');
 TITLES.ziarah = 'ziarah';
 const ZCOL = {makkah:'#c99a2e', taif:'#d9628f', hijrah:'#e07b2a', madinah:'#2f9a68', lain:'#b5653d'};
@@ -5003,8 +5014,8 @@ function zPlace(id){
     </div>
    </div></div>
    <div class="row" style="margin-top:14px">
-    ${i>0?`<button class="btn ghost" data-go="ziarah/p/${list[i-1].id}">‹ ${esc(T(list[i-1].t)).slice(0,22)}</button>`:''}<div class="spacer"></div>
-    ${i<list.length-1?`<button class="btn ghost" data-go="ziarah/p/${list[i+1].id}">${esc(T(list[i+1].t)).slice(0,22)} ›</button>`:''}
+    ${i>0?`<button class="btn ghost" data-go="ziarah/p/${list[i-1].id}">‹ ${navLbl(T(list[i-1].t),22)}</button>`:''}<div class="spacer"></div>
+    ${i<list.length-1?`<button class="btn ghost" data-go="ziarah/p/${list[i+1].id}">${navLbl(T(list[i+1].t),22)} ›</button>`:''}
    </div>`;
 }
 function zDoaLinks(id){
@@ -5872,8 +5883,8 @@ function zPlace2(id){
    ${z.quick?`<div class="qfacts stag">${z.quick.map(([ic,a,b])=>`<div><span>${ic}</span><small>${esc(T(a))}</small><b>${esc(T(b))}</b></div>`).join('')}</div>`:''}
    <div class="zmas">${cards.join('')}</div>
    <div class="row" style="margin-top:6px">
-    ${i>0?`<button class="btn ghost" data-go="ziarah/p/${list[i-1].id}">‹ ${esc(T(list[i-1].t)).slice(0,24)}</button>`:''}<div class="spacer"></div>
-    ${i<list.length-1?`<button class="btn ghost" data-go="ziarah/p/${list[i+1].id}">${esc(T(list[i+1].t)).slice(0,24)} ›</button>`:''}
+    ${i>0?`<button class="btn ghost" data-go="ziarah/p/${list[i-1].id}">‹ ${navLbl(T(list[i-1].t),24)}</button>`:''}<div class="spacer"></div>
+    ${i<list.length-1?`<button class="btn ghost" data-go="ziarah/p/${list[i+1].id}">${navLbl(T(list[i+1].t),24)} ›</button>`:''}
    </div>`;
 }
 
@@ -6012,7 +6023,7 @@ function openSirah(id){
    ${(x.z||x.go)?`<div class="h3s">📍 ${T(L('Tempat ziarah berkaitan','Related ziarah sites'))}</div><div class="srs-z">${(x.z||[]).map(id=>{ const z=zById(id); return z?`<div class="srz" data-go="ziarah/p/${z.id}"><div class="srzp">${photo(z.f,z.e,'fill','')}</div><b>${esc(T(z.t))}</b></div>`:''; }).join('')}
      ${x.go?`<div class="srz srz-go" data-go="${x.go}"><div class="srzp">${typeof hijrahKitab==='function'?`<div class="hmini">${hijrahKitab(-1,true)}</div>`:'<div class="ph fill"><div class="phfb"><span>🗺️</span></div></div>'}</div><b>${T(L('Peta perjalanan Hijrah','Hijrah route map'))}</b></div>`:''}</div>`:''}
    <div class="h3s">📚 ${T(L('Sumber','Sources'))}</div><div class="srs-src">${x.src.map(s=>`<span>${esc(s)}</span>`).join('')}</div>
-   <div class="row" style="margin-top:14px">${pv?`<button class="btn ghost" data-srs="${pv.id}">‹ ${pv.a} · ${esc(T(pv.t)).slice(0,22)}…</button>`:''}<div class="spacer"></div>${nx?`<button class="btn ghost" data-srs="${nx.id}">${nx.a} · ${esc(T(nx.t)).slice(0,22)}… ›</button>`:''}</div>
+   <div class="row" style="margin-top:14px">${pv?`<button class="btn ghost" data-srs="${pv.id}">‹ ${pv.a} · ${navLbl(T(pv.t),22)}</button>`:''}<div class="spacer"></div>${nx?`<button class="btn ghost" data-srs="${nx.id}">${nx.a} · ${navLbl(T(nx.t),22)} ›</button>`:''}</div>
   </div>`);
   $('#sheetBody').scrollTop=0;
 }
@@ -6080,7 +6091,7 @@ const PETA = {
    {lo:39.9666,la:21.3522,n:L('Masjid Namirah','Namirah Mosque'),k:'site',lab:'l',zs:['namirah']},
    {lo:39.9842,la:21.3549,n:L('Jabal Rahmah','Jabal ar-Rahmah'),k:'site',lab:'b',zs:['jabal-rahmah','arafah']},
    {lo:39.9553,la:21.5622,n:L('Masjid Ji\'ranah','Ji\'ranah Mosque'),k:'miqat',lab:'l',zs:['jiranah'],d:L('Miqat umrah dari Makkah (Tanah Halal).','Miqat for umrah from Makkah (outside the Haram).')},
-   {lo:39.792,la:21.466,n:L('Tan\'im (Masjid Aisyah)','Tan\'im (Aishah Mosque)'),k:'miqat',lab:'t',d:L('Tanah Halal terdekat (±5 km), tempat ramai jemaah berniat untuk umrah kedua dan seterusnya.','The nearest point outside the Haram (~5 km), where many make intention for further umrahs.')},
+   {lo:39.792,la:21.466,n:L('Tan\'im (Masjid Aisyah)','Tan\'im (Aishah Mosque)'),k:'miqat',lab:'t',d:L('Tanah Halal terdekat (±7.5 km), tempat ramai jemaah berniat untuk umrah kedua dan seterusnya.','The nearest point outside the Haram (~7.5 km), where many make intention for further umrahs.')},
    {lo:39.615,la:21.443,n:L('Masjid Hudaibiah','Hudaybiyah Mosque'),k:'miqat',lab:'r',zs:['hudaibiah']},
    {lo:39.745,la:21.455,n:L('Muzium Dua Masjid Suci & Kompleks Kiswah','Two Holy Mosques Museum & Kiswah Complex'),k:'site',lab:false,zs:['muzium-makkah','kiswah'],d:L('Kawasan Umm al-Jud; kedudukan anggaran.','Umm al-Jud area; position approximate.')}
   ]},

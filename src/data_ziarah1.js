@@ -62,7 +62,7 @@ Z({id:'dar-khadijah', grp:'mk-haram', e:'💐', f:'z-khadijah.jpg', t:L('Dar Sit
  lesson:[L('Isteri yang menyokong ialah kekuatan besar dalam perjuangan.','A supportive spouse is a great strength in any struggle.'),L('Kenali Khadijah RA — wanita pertama yang beriman.','Know Khadijah RA — the first person to believe.')]});
 
 Z({id:'rumah-lahir', grp:'mk-haram', e:'🌟', f:'z-maktabah-makkah.jpg', t:L('Tapak Rumah Kelahiran Nabi Muhammad ﷺ','Birthplace of the Prophet Muhammad ﷺ'),
- lead:L('Tempat Rasulullah ﷺ dilahirkan pada Tahun Gajah (±570M) — kini berdiri bangunan Maktabah Makkah al-Mukarramah (perpustakaan).','Where the Prophet ﷺ was born in the Year of the Elephant (~570 CE) — now the site of the Makkah al-Mukarramah Library.'),
+ lead:L('Tempat Rasulullah ﷺ dilahirkan pada Tahun Gajah (570/571M) — kini berdiri bangunan Maktabah Makkah al-Mukarramah (perpustakaan).','Where the Prophet ﷺ was born in the Year of the Elephant (570/571 CE) — now the site of the Makkah al-Mukarramah Library.'),
  story:[L('Baginda lahir di kawasan Syi\'b Bani Hasyim, di sebelah timur Masjidil Haram, dalam keadaan yatim — bapanya Abdullah telah wafat sebelum baginda lahir.','He was born in the Shi\'b Bani Hashim area east of the Haram, already an orphan — his father Abdullah had died before his birth.'),
   L('Baginda kemudian disusukan oleh Halimah as-Sa\'diyah di perkampungan Bani Sa\'ad (kawasan Taif) seperti adat keluarga Quraisy ketika itu.','He was then nursed by Halimah as-Sa\'diyah among Bani Sa\'d (Taif area), as was the custom of Quraysh families.')],
  fact:L('Bangunan perpustakaan ini terletak di dataran timur Masjidil Haram, berhampiran pintu masuk ke arah Safa. Ia biasanya ditutup kepada orang ramai.','The library stands on the eastern plaza of Masjid al-Haram, near the Safa side. It is usually closed to the public.'),
@@ -80,8 +80,8 @@ Z({id:'kaabah', grp:'mk-haram', e:'🕋', f:'hero-1-kaabah.jpg', t:L('Kaabah','T
  tip:L('Memandang Kaabah juga satu ibadah — banyakkan berdoa sambil menghadapnya.','Looking at the Kaabah is itself worship — make plenty of dua facing it.')});
 
 Z({id:'multazam', grp:'mk-haram', e:'🤲', f:'tempat-multazam.jpg', t:L('Multazam','Multazam'),
- lead:L('Dinding Kaabah di antara Hajar Aswad dan pintu Kaabah — antara tempat paling mustajab untuk berdoa.','The wall of the Kaabah between the Black Stone and its door — among the best places to make dua.'),
- story:[L('Diriwayatkan bahawa Ibnu Abbas RA berdiri di Multazam dengan dada dan muka menghadap Kaabah, tangannya dihulur ke atas kepala menekap Kaabah, lalu berkata: "Aku melihat Rasulullah ﷺ melakukannya." (Riwayat Abu Daud)','Ibn Abbas RA is reported to have stood at the Multazam with chest and face against the Kaabah and arms stretched above, saying: "I saw the Messenger of Allah ﷺ do this." (Abu Dawud)')],
+ lead:L('Dinding Kaabah di antara Hajar Aswad dan pintu Kaabah — dianjurkan berdoa di sini menurut amalan para sahabat.','The wall of the Kaabah between the Black Stone and its door — making dua here is encouraged, following the practice of the Companions.'),
+ story:[L('Diriwayatkan bahawa Abdullah bin \'Amr RA berdiri di antara Hajar Aswad dan pintu Kaabah, meletakkan dada, muka dan kedua-dua tangannya pada Kaabah, lalu berkata: "Beginilah aku melihat Rasulullah ﷺ melakukannya." (Riwayat Abu Daud — sanad dipertikai)','Abdullah ibn \'Amr RA is reported to have stood between the Black Stone and the door, placing his chest, face and arms on the Kaabah, saying: "This is how I saw the Messenger of Allah ﷺ do it." (Abu Dawud — chain disputed)')],
  fact:L('Ramai tersilap menyangka pintu Kaabah itu Multazam. Kedudukan tepat Multazam ialah di antara penjuru Hajar Aswad dengan pintu Kaabah.','Many mistake the Kaabah door for the Multazam. Its exact position is between the Black Stone corner and the door.'),
  lesson:[L('Doa dengan penuh rendah diri — dada dan hati "melekat" kepada Allah.','Make dua with humility — heart and chest "clinging" to Allah.')],
  tip:L('Jika sesak, berdoalah dari jauh sambil menghadap Multazam — jangan menolak orang lain atau menyakiti wanita dan warga emas.','If crowded, make dua from a distance facing the Multazam — never push others or hurt women and the elderly.')});
@@ -92,14 +92,14 @@ Z({id:'hajar-aswad', grp:'mk-haram', e:'⚫', f:'tempat-hajar-aswad.jpg', t:L('H
   L('Sebelum kenabian, ketika Quraisy membina semula Kaabah, mereka bertelagah siapa layak meletakkan Hajar Aswad. Rasulullah ﷺ menyelesaikannya dengan meletakkan batu itu di atas kain dan meminta setiap ketua kabilah memegang hujungnya.','Before prophethood, when Quraysh rebuilt the Kaabah they quarrelled over who would place the Stone. The Prophet ﷺ solved it by placing it on a cloth held by every clan leader.')],
  fact:L('Waktu paling sesuai untuk cuba mendekati Hajar Aswad ialah 1–2 jam sebelum Subuh. Mencium Hajar Aswad sunat — menyakiti orang lain haram.','The best time to approach the Stone is 1–2 hours before Fajr. Kissing it is sunnah — hurting others is haram.'),
  lesson:[L('Kebijaksanaan Rasulullah ﷺ menyatukan kabilah yang bertelagah.','The Prophet\'s wisdom united quarrelling clans.')],
- tip:L('jangan masuk dari arah bertentangan; bergerak perlahan dari Rukun Yamani sambil berzikir. Jika tidak dapat, cukup isyarat dari jauh dengan tangan kanan.','don\'t enter from the opposite side; move slowly from the Yemeni Corner with dhikr. If you can\'t reach it, simply gesture from afar.')});
+ tip:L('Jangan masuk dari arah bertentangan; bergerak perlahan dari Rukun Yamani sambil berzikir. Jika tidak dapat, cukup isyarat dari jauh dengan tangan kanan.','Don\'t enter from the opposite side; move slowly from the Yemeni Corner with dhikr. If you can\'t reach it, simply gesture from afar.')});
 
 Z({id:'maqam-ibrahim', grp:'mk-haram', e:'👣', f:'tempat-maqam-ibrahim.jpg', t:L('Maqam Ibrahim','Maqam Ibrahim'),
  lead:L('Batu tempat Nabi Ibrahim AS berdiri ketika membina Kaabah — kesan kedua-dua tapak kaki baginda masih jelas kelihatan.','The stone Prophet Ibrahim AS stood on while building the Kaabah — both his footprints are still visible.'),
  story:[L('Maqam Ibrahim bukanlah makam (kubur) Nabi Ibrahim AS, tetapi sebiji batu yang dipijak baginda ketika meninggikan binaan Kaabah bersama Nabi Ismail AS.','Maqam Ibrahim is not a grave but the stone Ibrahim AS stood on while raising the Kaabah with Ismail AS.'),
   L('Pada asalnya ia bersambung dengan Kaabah; Khalifah Umar al-Khattab RA memindahkannya ke tempat sekarang supaya tidak menyempitkan kawasan tawaf dan solat.','It was originally next to the Kaabah; Caliph Umar RA moved it to its current position so it would not narrow the tawaf and prayer area.')],
  ayah:{ar:'وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى', m:L('"Dan jadikanlah Maqam Ibrahim itu tempat solat."','"And take the station of Ibrahim as a place of prayer."'), ref:'Al-Baqarah 2:125'},
- fact:L('Maqam Ibrahim terletak di sebelah timur Kaabah, di dalam bekas kaca berbingkai emas.','It lies east of the Kaabah inside a gold-framed glass casing.'),
+ fact:L('Maqam Ibrahim terletak di sebelah timur laut Kaabah, berhadapan pintu Kaabah, di dalam bekas kaca berbingkai emas.','It lies north-east of the Kaabah, facing its door, inside a gold-framed glass casing.'),
  lesson:[L('Amalan yang ikhlas kekal dikenang ribuan tahun.','Sincere deeds are remembered for thousands of years.')],
  tip:L('Solat sunat tawaf di belakang Maqam Ibrahim jika mudah; jika sesak, solat di mana-mana dalam masjid sudah memadai.','Pray the tawaf sunnah behind the Maqam if easy; if crowded, anywhere in the mosque is fine.')});
 
@@ -123,7 +123,7 @@ Z({id:'kunci-kaabah', grp:'mk-haram', e:'🗝️', f:'z-kunci-kaabah.jpg', t:L('
  story:[L('Ketika Pembukaan Makkah (8H), Rasulullah ﷺ mengambil kunci Kaabah daripada Uthman bin Talhah dan masuk ke dalamnya.','At the Conquest of Makkah (8 AH), the Prophet ﷺ took the key from Uthman ibn Talhah and entered the Kaabah.'),
   L('Selepas itu baginda memulangkan kunci tersebut kepada Uthman bin Talhah, dan menurut ahli tafsir, turunlah ayat tentang menunaikan amanah. Sejak itu kunci kekal dalam keluarga Bani Syaibah.','He then returned the key to Uthman ibn Talhah, and according to the exegetes the verse on fulfilling trusts was revealed. The key has remained with Banu Shaybah since.')],
  ayah:{ar:'إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا', m:L('"Sesungguhnya Allah menyuruh kamu menyerahkan amanah kepada yang berhak menerimanya."','"Indeed Allah commands you to render trusts to whom they are due."'), ref:'An-Nisa\' 4:58'},
- fact:L('Kaabah dibuka untuk dibasuh beberapa kali setahun; penjaga kuncinya dikenali sebagai "Sadin".','The Kaabah is opened for washing a few times a year; its key keeper is called the "Sadin".'),
+ fact:L('Kaabah dibuka untuk dibasuh sekali setahun (sekitar 15 Muharram); penjaga kuncinya dikenali sebagai "Sadin".','The Kaabah is opened for washing once a year (around 15 Muharram); its key keeper is called the "Sadin".'),
  lesson:[L('Walaupun berkuasa, Rasulullah ﷺ tetap memulangkan amanah kepada pemiliknya.','Even at the height of power, the Prophet ﷺ returned a trust to its owner.')]});
 
 Z({id:'zamzam', grp:'mk-haram', e:'💧', f:'step-6-maqam-zamzam.jpg', t:L('Telaga Zam-Zam','The Well of Zamzam'),
@@ -135,7 +135,7 @@ Z({id:'zamzam', grp:'mk-haram', e:'💧', f:'step-6-maqam-zamzam.jpg', t:L('Tela
  tip:L('Sunat minum sambil menghadap kiblat dan berdoa dengan hajat masing-masing. Lihat "Doa minum zamzam" dalam tab Doa.','It is sunnah to drink facing the qiblah and pray for your needs. See "Zamzam dua" in the Duas tab.')});
 
 Z({id:'safa-marwah', grp:'mk-haram', e:'⛰️', f:'tempat-safa.jpg', t:L('Bukit Safa & Marwah','Mounts Safa & Marwah'),
- lead:L('Dua bukit di sebelah selatan dan utara Masjidil Haram — tempat ibadah saie, mengenang Siti Hajar.','Two hills south and north of Masjid al-Haram — site of the sa\'i, remembering Hajar.'),
+ lead:L('Dua bukit di sisi timur Masjidil Haram — Safa di hujung selatan Mas\'a dan Marwah di hujung utara. Tempat ibadah saie, mengenang Siti Hajar.','Two hills on the east side of Masjid al-Haram — Safa at the south end of the Mas\'a and Marwah at the north end. Site of the sa\'i, remembering Hajar.'),
  story:[L('Siti Hajar berlari mendaki Safa, kemudian turun menuju Marwah sebanyak 7 kali mencari air untuk anaknya, sehingga air Zamzam keluar.','Hajar climbed Safa then hurried to Marwah seven times seeking water for her son, until Zamzam appeared.'),
   L('Ketika dakwah mula dibuat secara terang-terangan, Rasulullah ﷺ naik ke Bukit Safa dan menyeru kabilah-kabilah Quraisy kepada Islam (Sahih al-Bukhari).','When open da\'wah began, the Prophet ﷺ climbed Safa and called the clans of Quraysh to Islam (Sahih al-Bukhari).')],
  ayah:{ar:'إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ', m:L('"Sesungguhnya Safa dan Marwah itu sebahagian daripada syiar Allah."','"Indeed Safa and Marwah are among the symbols of Allah."'), ref:'Al-Baqarah 2:158'},
@@ -244,7 +244,7 @@ Z({id:'baiah-aqabah', grp:'mk-luar1', e:'🤝', f:'z-baiah.jpg', t:L("Masjid Bai
 Z({id:'jamrah', grp:'mk-luar1', e:'🪨', f:'z-jamarat.jpg', t:L('Kawasan Melontar Jamrah','The Jamarat'), q:'Jamarat Bridge Mina',
  lead:L('Tiga tugu — Jamrah Ula (Sughra), Wusta dan Aqabah (Kubra) — tempat jemaah haji melontar 7 biji batu.','Three pillars — Jamrat al-Ula, al-Wusta and al-Aqabah — where pilgrims throw 7 pebbles.'),
  story:[L('Melontar mengingati Nabi Ibrahim AS yang menolak godaan syaitan untuk taat kepada perintah Allah.','Stoning recalls Ibrahim AS rejecting Satan\'s temptation to obey Allah.'),
-  L('Rasulullah ﷺ bertakbir setiap kali melontar sebiji batu (Hisn al-Muslim).','The Prophet ﷺ said takbir with each pebble (Hisn al-Muslim).')],
+  L('Rasulullah ﷺ bertakbir setiap kali melontar sebiji batu (Sahih Muslim, hadis Jabir).','The Prophet ﷺ said takbir with each pebble (Sahih Muslim, hadith of Jabir).')],
  fact:L('Kini Jamrat ialah jambatan berbilang tingkat yang dibina untuk keselamatan jutaan jemaah.','The Jamarat is now a multi-storey bridge built for the safety of millions of pilgrims.'),
  lesson:[L('"Lontarlah" syaitan dalam diri — hawa nafsu dan sifat buruk.','"Stone" the inner devil — desires and bad traits.')]});
 
@@ -258,7 +258,7 @@ Z({id:'jiranah', grp:'mk-luar1', e:'🕌', f:'z-jiranah.jpg', t:L("Masjid Ji'ran
 
 /* ---------------- MAKKAH: ZIARAH LUAR 2 ---------------- */
 Z({id:'ladang-unta', grp:'mk-luar2', e:'🐫', f:'z-unta.jpg', t:L('Ladang Unta','Camel Farm'),
- lead:L('Lawatan santai melihat unta — haiwan tunggangan para nabi dan sahabat. Boleh merasa susu unta segar.','A relaxing visit to see camels — the mounts of the prophets and companions. You can taste fresh camel milk.'),
+ lead:L('Lawatan santai melihat unta — haiwan tunggangan para nabi dan sahabat. Boleh merasa susu unta yang telah dimasak/dipasteur (elak susu mentah — risiko MERS).','A relaxing visit to see camels — the mounts of the prophets and companions. You can taste boiled/pasteurised camel milk (avoid raw milk — MERS risk).'),
  story:[L('Unta tunggangan Rasulullah ﷺ bernama al-Qaswa\'. Ketika hijrah, unta inilah yang berhenti sendiri di tapak Masjid Nabawi kerana "ia diperintahkan".','The Prophet\'s camel was named al-Qaswa\'. During the Hijrah it knelt by itself at the site of the Prophet\'s Mosque "because it was commanded".')],
  fact:L('Unta boleh bertahan berhari-hari tanpa air dan dipanggil "kapal padang pasir".','Camels can go days without water — the "ships of the desert".'),
  lesson:[L('Renungi ciptaan Allah: "Tidakkah mereka memerhati unta, bagaimana ia diciptakan?" (al-Ghasyiyah 88:17)','Reflect on creation: "Do they not look at the camels, how they are created?" (al-Ghashiyah 88:17)')],
@@ -288,5 +288,5 @@ Z({id:'hudaibiah', grp:'mk-luar2', e:'📜', f:'z-hudaibiah.jpg', t:L('Masjid Hu
   L('Apabila tersebar khabar Uthman RA dibunuh, para sahabat berbai\'ah di bawah sebatang pohon untuk mempertahankan Islam — Bai\'ah ar-Ridwan.','When a rumour spread that Uthman RA was killed, the companions pledged under a tree to defend Islam — the Pledge of Ridwan.'),
   L('Akhirnya Perjanjian Hudaibiah dimeterai. Walaupun syaratnya kelihatan merugikan, Allah menamakannya "kemenangan yang nyata".','Finally the Treaty was signed. Though its terms seemed unfavourable, Allah called it "a clear victory".')],
  ayah:{ar:'لَّقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ', m:L('"Sesungguhnya Allah reda terhadap orang beriman ketika mereka berjanji setia kepadamu di bawah pohon itu."','"Allah was pleased with the believers when they pledged to you under the tree."'), ref:'Al-Fath 48:18'},
- fact:L('Hudaibiah juga salah satu miqat bagi jemaah di Makkah (±29 km).','Hudaybiyah is also a miqat for those in Makkah (~29 km).'),
+ fact:L('Hudaibiah juga salah satu miqat bagi jemaah di Makkah (±24 km).','Hudaybiyah is also a miqat for those in Makkah (~24 km).'),
  lesson:[L('Kesabaran dan diplomasi kadangkala lebih besar daripada kemenangan perang.','Patience and diplomacy can be greater than a battlefield victory.')]});

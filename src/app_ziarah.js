@@ -2,6 +2,8 @@
    ZIARAH & SIRAH + 4 PANDUAN BELAJAR BARU
    ============================================================ */
 if(!S.stamps) S.stamps = {};
+/* Label butang navigasi: potong teks asal DAHULU (ikut aksara Unicode), baru escape — elak '&am' / '&qu' terpotong */
+const navLbl = (s, n) => { const a = [...String(s ?? '')]; return esc(a.length > n ? a.slice(0, n).join('').trimEnd() + '…' : a.join('')); };
 UI.ziarah = L('Ziarah','Ziarah');
 TITLES.ziarah = 'ziarah';
 const ZCOL = {makkah:'#c99a2e', taif:'#d9628f', hijrah:'#e07b2a', madinah:'#2f9a68', lain:'#b5653d'};
@@ -112,8 +114,8 @@ function zPlace(id){
     </div>
    </div></div>
    <div class="row" style="margin-top:14px">
-    ${i>0?`<button class="btn ghost" data-go="ziarah/p/${list[i-1].id}">‹ ${esc(T(list[i-1].t)).slice(0,22)}</button>`:''}<div class="spacer"></div>
-    ${i<list.length-1?`<button class="btn ghost" data-go="ziarah/p/${list[i+1].id}">${esc(T(list[i+1].t)).slice(0,22)} ›</button>`:''}
+    ${i>0?`<button class="btn ghost" data-go="ziarah/p/${list[i-1].id}">‹ ${navLbl(T(list[i-1].t),22)}</button>`:''}<div class="spacer"></div>
+    ${i<list.length-1?`<button class="btn ghost" data-go="ziarah/p/${list[i+1].id}">${navLbl(T(list[i+1].t),22)} ›</button>`:''}
    </div>`;
 }
 function zDoaLinks(id){

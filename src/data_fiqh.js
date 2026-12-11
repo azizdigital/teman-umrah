@@ -106,7 +106,7 @@ const FIQH = [
   ]},
  {id:'beza', ic:'🔀', t:L('Beza haji & umrah','Hajj vs Umrah'), s:L('Jadual perbandingan','Comparison table'),
   table:{cols:[L('Perkara','Aspect'),L('Umrah','Umrah'),L('Haji','Hajj')], rows:[
-   [L('Waktu','Timing'),L('Sepanjang tahun','All year'),L('Musim haji (Syawal – 13 Zulhijjah)','Hajj season (Shawwal – 13 Dhul Hijjah)')],
+   [L('Waktu','Timing'),L('Sepanjang tahun','All year'),L('Ihram haji: 1 Syawal – sebelum fajar 10 Zulhijjah; amalan hingga 13 Zulhijjah','Hajj ihram: 1 Shawwal – before dawn of 10 Dhul Hijjah; rites until 13 Dhul Hijjah')],
    [L('Rukun','Pillars'),L('5: niat, tawaf, saie, bergunting, tertib','5: intention, tawaf, sa\'i, trimming, order'),L('6: tambah wukuf di Arafah','6: adds standing at Arafah')],
    [L('Wukuf di Arafah','Standing at Arafah'),L('Tiada','None'),L('Rukun utama — 9 Zulhijjah','The core pillar — 9 Dhul Hijjah')],
    [L('Mabit & melontar','Overnight stays & stoning'),L('Tiada','None'),L('Wajib: Muzdalifah, Mina, melontar jamrah','Obligatory: Muzdalifah, Mina, stoning')],
@@ -176,7 +176,7 @@ const GLOSS = [
  {k:'miqat', t:L('Miqat','Miqat'), ar:'مِيقَات', c:'ihram', d:L('Sempadan tempat wajib berniat ihram. Jemaah Malaysia: Qarnul Manazil (dalam pesawat) atau Bir Ali (dari Madinah).','The boundary where ihram must be made. Malaysians: Qarn al-Manazil (on the plane) or Bir Ali (from Madinah).'), v:['miqat','miqot']},
  {k:'qarnul-manazil', t:L('Qarnul Manazil','Qarn al-Manazil'), ar:'قَرْنُ الْمَنَازِل', c:'ihram', d:L('Miqat bagi yang datang dari arah Najd dan Taif. Penerbangan KL–Jeddah melintasinya — niat sebelum melintas.','The miqat for those coming via Najd and Taif. KL–Jeddah flights cross it — make the intention before.'), v:['qarnul manazil','qarn al-manazil']},
  {k:'bir-ali', t:L('Bir Ali (Zulhulaifah)','Bir Ali (Dhul Hulaifah)'), ar:'ذُو الْحُلَيْفَة', c:'ihram', d:L('Miqat bagi yang datang dari Madinah, kira-kira 10 km dari Masjid Nabawi.','The miqat for those coming from Madinah, about 10 km from the Prophet\'s Mosque.'), v:['bir ali','zulhulaifah','dhul hulaifah']},
- {k:'tanim', t:L('Tan\'im','Tan\'im'), ar:'التَّنْعِيم', c:'ihram', d:L('Tanah Halal terdekat (~5 km) dengan Masjid Aisyah — untuk berniat umrah kedua dari Makkah.','The nearest halal land (~5 km), with Aisha mosque — for a second Umrah from Makkah.'), v:['tan\'im','tanim']},
+ {k:'tanim', t:L('Tan\'im','Tan\'im'), ar:'التَّنْعِيم', c:'ihram', d:L('Tanah Halal terdekat (~7.5 km) dengan Masjid Aisyah — untuk berniat umrah kedua dari Makkah.','The nearest halal land (~7.5 km), with Aisha mosque — for a second Umrah from Makkah.'), v:['tan\'im','tanim']},
  {k:'jiranah', t:L('Ji\'ranah','Ji\'ranah'), ar:'الْجِعْرَانَة', c:'ihram', d:L('Tanah Halal kira-kira 22 km dari Makkah; Rasulullah ﷺ pernah berihram dari sini.','Halal land about 22 km from Makkah; the Prophet ﷺ once entered ihram here.'), v:['ji\'ranah','jiranah']},
  {k:'talbiah', t:L('Talbiah','Talbiyah'), ar:'تَلْبِيَة', c:'ihram', d:L('"Labbaikallahumma labbaik…" — dibaca selepas niat ihram hingga mula tawaf.','"Labbaykallahumma labbayk…" — recited from the intention until tawaf begins.'), v:['talbiah','talbiyah']},
  {k:'isytirat', t:L('Isytirat (niat bersyarat)','Ishtirat (conditional intention)'), ar:'اِشْتِرَاط', c:'ihram', d:L('Niat dengan syarat: jika terhalang (sakit, haid berpanjangan), boleh bertahallul tanpa dam.','A conditional intention: if prevented (illness, prolonged menses), you may exit ihram without dam.'), v:['isytirat','niat bersyarat']},

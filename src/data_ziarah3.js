@@ -7,7 +7,7 @@ Z({id:'madinah-intro', grp:'md-dalam1', e:'🌴', f:'hero-2-nabawi.jpg', t:L('Ko
  story:[L('Sebelum Islam, Yathrib didiami kabilah Arab Aus dan Khazraj serta beberapa kabilah Yahudi, dan terkenal dengan ladang kurma.','Before Islam, Yathrib was home to the Arab tribes of Aws and Khazraj and several Jewish tribes, and famed for its date groves.'),
   L('Selepas Bai\'ah \'Aqabah, Rasulullah ﷺ berhijrah ke sini pada tahun 622M. Kota ini diberi nama Madinah an-Nabi (Kota Nabi).','After the \'Aqabah pledges the Prophet ﷺ migrated here in 622 CE, and it became Madinat an-Nabi, the City of the Prophet.'),
   L('Madinah menjadi pusat negara Islam pertama: Masjid Nabawi dibina, Piagam Madinah dimeterai, dan dari sinilah Islam tersebar ke seluruh Semenanjung Arab.','Madinah became the centre of the first Islamic state: the Prophet\'s Mosque was built, the Charter of Madinah agreed, and from here Islam spread across Arabia.'),
-  L('Rasulullah ﷺ wafat dan dimakamkan di Madinah. Masjid Nabawi kini diperluas berkali-kali dan menampung lebih sejuta jemaah.','The Prophet ﷺ died and was buried in Madinah; his mosque has been expanded many times and now holds over a million worshippers.')],
+  L('Rasulullah ﷺ wafat dan dimakamkan di Madinah. Masjid Nabawi kini diperluas berkali-kali dan menampung hingga ±2 juta jemaah.','The Prophet ﷺ died and was buried in Madinah; his mosque has been expanded many times and now holds up to ~2 million worshippers.')],
  fact:L('Rasulullah ﷺ berdoa agar Madinah diberkati dua kali ganda daripada Makkah (Sahih al-Bukhari & Muslim).','The Prophet ﷺ prayed for Madinah to have double the blessing of Makkah (Bukhari & Muslim).'),
  lesson:[L('Kota yang menerima Rasulullah ﷺ dengan kasih sayang dimuliakan Allah hingga ke hari ini.','The city that welcomed the Prophet ﷺ with love is honoured by Allah to this day.')],
  tip:L('Lihat Peta Kota Madinah dalam bab Peta & Hijrah untuk kedudukan Masjid Nabawi, Quba\', Uhud, Qiblatain dan tempat lain.','See the Madinah City Map in the Maps & Hijrah chapter for the Prophet\'s Mosque, Quba\', Uhud, Qiblatain and more.')});
@@ -93,7 +93,7 @@ Z({id:'pintu-abubakar', grp:'md-dalam2', e:'🚪', f:'z-bababubakar.jpg', t:L('P
 
 Z({id:'masjid-asal', grp:'md-dalam2', e:'📐', f:'hero-2-nabawi.jpg', t:L('Kawasan Masjid Asal','The Original Mosque Area'),
  lead:L('Masjid asal yang dibina Rasulullah ﷺ bersama Muhajirin dan Ansar di atas tanah dua anak yatim, Sahl dan Suhail.','The original mosque built by the Prophet ﷺ with the Muhajirin and Ansar on land of two orphans, Sahl and Suhayl.'),
- quick:[['📏',L('Keluasan asal','Original area'),L('±850 m²','~850 m²')],['🌴',L('Bumbung','Roof'),L('Pelepah tamar & tanah liat','Palm fronds & clay')],['🕌',L('Kini','Today'),L('±257,000 jemaah','~257,000 worshippers')]],
+ quick:[['📏',L('Keluasan asal','Original area'),L('±850 m²','~850 m²')],['🌴',L('Bumbung','Roof'),L('Pelepah tamar & tanah liat','Palm fronds & clay')],['🕌',L('Kini','Today'),L('±2 juta jemaah','~2 million worshippers')]],
  story:[L('Tanah itu tempat menjemur kurma. Abu Bakar RA membayar harganya 10 dinar.','The land was used for drying dates. Abu Bakr RA paid 10 dinars for it.'),
   L('Rasulullah ﷺ sendiri mengangkat batu dan bata bersama para sahabat.','The Prophet ﷺ himself carried stones and bricks with the companions.'),
   L('Pada zaman Nabi ﷺ dan Khulafa\' ar-Rasyidin tiada menara; menara pertama dibina oleh Umar bin Abdul Aziz pada tahun 93H.','There were no minarets in the time of the Prophet and the Rightly Guided Caliphs; Umar ibn Abd al-Aziz built the first ones in 93 AH.')],
@@ -188,7 +188,7 @@ Z({id:'jabal-fath', grp:'md-luar', e:'⛰️', f:'z-fath.jpg', t:L('Masjid Jabal
 
 Z({id:'quba', grp:'md-luar', e:'🤍', f:'tempat-quba.jpg', t:L("Masjid Quba'","Quba' Mosque"), q:'Quba Mosque',
  lead:L('Masjid pertama dalam sejarah Islam, ±3 km di selatan Masjid Nabawi.','The first mosque in Islamic history, ~3 km south of the Prophet\'s Mosque.'),
- story:[L('Dibina pada hari Isnin 12 Rabiul Awwal (622M), hari pertama baginda tiba di Quba\'. Baginda tinggal 4 hari di rumah Kalthum bin al-Hadm.','Built on Monday 12 Rabi\' al-Awwal (622 CE), the day he arrived. He stayed 4 days in the house of Kulthum ibn al-Hadm.'),
+ story:[L('Dibina pada hari Isnin 12 Rabiul Awwal (622M; ada pendapat 8 Rabiul Awwal), hari pertama baginda tiba di Quba\'. Baginda tinggal di rumah Kalthum bin al-Hadm — ⚠️ khilaf: 4 hari (Ibnu Ishaq) atau 14 malam (Sahih al-Bukhari).','Built on Monday 12 Rabi\' al-Awwal (622 CE; some say the 8th), the day he arrived. He stayed in the house of Kulthum ibn al-Hadm — ⚠️ disputed: 4 days (Ibn Ishaq) or 14 nights (Sahih al-Bukhari).'),
   L('Sahabat Ammar bin Yasir RA mencadangkan dibina tempat berehat dan solat.','The companion Ammar ibn Yasir RA proposed building a place to rest and pray.'),
   L('Rasulullah ﷺ menziarahinya setiap hari Sabtu, berjalan kaki atau menunggang.','The Prophet ﷺ visited it every Saturday, walking or riding.')],
  ayah:{ar:'لَّمَسْجِدٌ أُسِّسَ عَلَى التَّقْوَىٰ مِنْ أَوَّلِ يَوْمٍ أَحَقُّ أَن تَقُومَ فِيهِ', m:L('"Masjid yang didirikan atas dasar takwa sejak hari pertama lebih patut kamu solat di dalamnya."','"A mosque founded on righteousness from the first day is more worthy for you to stand in."'), ref:'At-Taubah 9:108'},
@@ -197,8 +197,8 @@ Z({id:'quba', grp:'md-luar', e:'🤍', f:'tempat-quba.jpg', t:L("Masjid Quba'","
  tip:L('Ambil wuduk di hotel sebelum bertolak untuk mendapat fadilat hadis ini.','Make wudu at your hotel before leaving to gain this hadith\'s virtue.')});
 
 Z({id:'jumuah', grp:'md-luar', e:'🕌', f:'z-jumuah.jpg', t:L("Masjid Al-Jumu'ah","Al-Jumu'ah Mosque"), q:'Masjid Al Jumuah Medina',
- lead:L('Tempat solat Jumaat pertama Rasulullah ﷺ — ±500 m dari Masjid Quba\', ±2.5 km dari Masjid Nabawi.','Where the Prophet ﷺ led his first Jumu\'ah — ~500 m from Quba\', ~2.5 km from the Prophet\'s Mosque.'),
- story:[L('Selepas 4 hari di Quba\', baginda bergerak ke Madinah pada pagi Jumaat. Apabila masuk waktu, baginda berhenti di Wadi Ranuna, perkampungan Bani Salim bin Auf, dan solat Jumaat.','After 4 days in Quba\' he set off for Madinah on Friday morning. When the time came he stopped in Wadi Ranuna among Bani Salim ibn Awf and prayed Jumu\'ah.')],
+ lead:L('Tempat solat Jumaat pertama Rasulullah ﷺ — ±900 m di utara Masjid Quba\', ±2.5 km dari Masjid Nabawi.','Where the Prophet ﷺ led his first Jumu\'ah — ~900 m north of Quba\', ~2.5 km from the Prophet\'s Mosque.'),
+ story:[L('Selepas beberapa hari di Quba\' (⚠️ 4 hari atau 14 malam — khilaf), baginda bergerak ke Madinah pada pagi Jumaat. Apabila masuk waktu, baginda berhenti di Wadi Ranuna, perkampungan Bani Salim bin Auf, dan solat Jumaat.','After some days in Quba\' (⚠️ 4 days or 14 nights — disputed) he set off for Madinah on Friday morning. When the time came he stopped in Wadi Ranuna among Bani Salim ibn Awf and prayed Jumu\'ah.')],
  fact:L('Juga dikenali sebagai Masjid Wadi dan Masjid Atikah.','Also known as Masjid al-Wadi and Masjid Atikah.'),
  lesson:[L('Jumaat — hari raya mingguan umat Islam.','Friday — the weekly festival of Muslims.')]});
 
@@ -219,7 +219,7 @@ Z({id:'qiblatain', grp:'md-luar', e:'🧭', f:'z-qiblatain.jpg', t:L('Masjid Al-
 
 Z({id:'uhud', grp:'md-luar', e:'⛰️', f:'tempat-uhud.jpg', t:L('Bukit Uhud & Perang Uhud','Mount Uhud & the Battle of Uhud'), q:'Mount Uhud',
  lead:L('Bukit granit merah setinggi 1,077 m di utara Madinah — medan Perang Uhud, 3H.','A red granite mountain 1,077 m high north of Madinah — site of the Battle of Uhud, 3 AH.'),
- quick:[['📅',L('Tarikh','Date'),L('Sabtu, 7 atau 11 Syawal 3H','Saturday, 7 or 11 Shawwal 3 AH')],['⚔️',L('Tentera','Armies'),L('Islam 700 vs Quraisy 3,000','Muslims 700 vs Quraysh 3,000')],['🌹',L('Syuhada','Martyrs'),L('70 sahabat','70 companions')]],
+ quick:[['📅',L('Tarikh','Date'),L('Sabtu, 7 atau 15 Syawal 3H','Saturday, 7 or 15 Shawwal 3 AH')],['⚔️',L('Tentera','Armies'),L('Islam 700 vs Quraisy 3,000','Muslims 700 vs Quraysh 3,000')],['🌹',L('Syuhada','Martyrs'),L('70 sahabat','70 companions')]],
  story:[L('1,000 tentera Islam keluar, tetapi 300 berpatah balik dihasut Abdullah bin Ubai, ketua munafiq.','1,000 Muslims set out, but 300 turned back incited by Abdullah ibn Ubayy, leader of the hypocrites.'),
   L('Rasulullah ﷺ meletakkan 50 pemanah di Bukit Rumat (Bukit Pemanah) dengan arahan tegas: jangan tinggalkan kedudukan walau apa pun berlaku.','The Prophet ﷺ placed 50 archers on Mount Rumat with strict orders never to leave their post.'),
   L('Apabila tentera Islam hampir menang, kebanyakan pemanah turun mengutip harta. Khalid bin al-Walid (ketika itu belum Islam) menyerang dari belakang.','As the Muslims neared victory, most archers came down for the spoils. Khalid ibn al-Walid (not yet Muslim) attacked from behind.'),
@@ -267,7 +267,7 @@ Z({id:'dira', grp:'md-tambah', e:'🛡️', f:'z-dira.jpg', t:L("Masjid Al-Dira'
 Z({id:'quraizah', grp:'md-tambah', e:'🏔️', f:'z-khuraidah.jpg', t:L('Bukit Khuraidah','"Bukit Khuraidah"'),
  lead:L('⚠️ Nama ini tidak ditemui dalam sumber kami. Kemungkinan merujuk kawasan Bani Quraizah di tenggara Madinah.','⚠️ This name was not found in our sources. It may refer to the Banu Qurayzah area in south-east Madinah.'),
  story:[L('Bani Quraizah ialah kabilah Yahudi yang mengkhianati perjanjian ketika Perang Khandak (5H), lalu dikepung oleh tentera Islam (lihat Tiang Taubah).','Banu Qurayzah were a Jewish tribe who broke their covenant during the Trench (5 AH) and were besieged by the Muslims (see the Pillar of Repentance).')],
- fact:L('📝 Sila sahkan dengan mutawwif nama sebenar tempat ini; kandungan akan dikemas kini.','📝 Please confirm the actual place name with your mutawwif; content will be updated.'),
+ fact:L('📝 Nama dan lokasi tepat tempat ini belum dapat disahkan. Tanya mutawwif anda sebelum ke sini.','📝 The exact name and location of this place could not be verified. Ask your mutawwif before visiting.'),
  lesson:[L('Semak sebelum sebar — termasuk nama tempat ziarah.','Verify before sharing — including ziarah names.')], unsure:true});
 
 Z({id:'ghars', grp:'md-tambah', e:'🪣', f:'z-ghars.jpg', t:L('Telaga Ghars','The Well of Ghars'),
@@ -280,7 +280,7 @@ Z({id:'ghars', grp:'md-tambah', e:'🪣', f:'z-ghars.jpg', t:L('Telaga Ghars','T
 Z({id:'musabbih', grp:'md-tambah', e:'🕌', f:'z-musabbih.jpg', t:L('Masjid Musobbih','"Masjid Musobbih"'),
  lead:L('⚠️ Maklumat sahih tentang masjid ini sangat terhad. Ia disebut dalam beberapa senarai ziarah sebagai masjid kecil di kawasan Quba\'.','⚠️ Reliable information on this mosque is very limited. Some ziarah lists name it as a small mosque in the Quba\' area.'),
  story:[L('Kami belum menemui riwayat atau sumber sejarah yang boleh dipercayai tentang peristiwa di sini.','We have not found a reliable narration or historical source about events here.')],
- fact:L('📝 Sila sahkan dengan mutawwif; kandungan akan dikemas kini.','📝 Please confirm with your mutawwif; content will be updated.'),
+ fact:L('📝 Maklumat tentang masjid ini belum dapat disahkan. Tanya mutawwif anda untuk butiran lanjut.','📝 Information about this mosque could not be verified. Ask your mutawwif for details.'),
  lesson:[L('Tidak semua yang masyhur ada sumbernya — itu tidak mengurangkan pahala solat di masjid.','Not everything popular is sourced — that doesn\'t reduce the reward of praying in a mosque.')], unsure:true});
 
 Z({id:'iziq', grp:'md-tambah', e:'🌴', f:'z-iziq.jpg', t:L("Mazra'ah Al-Mustazal & Telaga 'Iziq","Al-Mustazal Orchard & the Well of 'Ethq"),

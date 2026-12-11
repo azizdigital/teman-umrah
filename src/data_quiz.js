@@ -26,7 +26,7 @@ const QUIZ = [
   e:L('Sunat. Menyakiti orang atau berasak dengan bukan mahram untuk perkara sunat dilarang.','Sunnah. Harming others or pushing against non-mahram for a Sunnah act is prohibited.')},
  {q:L('Mengapa jemaah berihram dinasihatkan tidak melekap pada dinding Kaabah?','Why should a pilgrim in ihram avoid pressing against the Kaabah?'),
   o:[L('Dinding panas','The wall is hot'),L('Kiswah & Hajar Aswad diwangikan','The kiswah & Black Stone are perfumed'),L('Dilarang sama sekali','Totally forbidden'),L('Membatalkan wuduk','It breaks wudu')], a:1,
-  e:L('Menghidu/terkena wangian semasa ihram boleh dikenakan dam.','Contact with perfume in ihram may incur dam.')},
+  e:L('Sengaja memakai atau terkena wangian semasa ihram boleh dikenakan dam. Terhidu bau tanpa sengaja tiada dam.','Deliberately applying or getting perfume on you in ihram may incur dam. Catching a scent unintentionally does not.')},
  {q:L('Saie bermula di ___ dan berakhir di ___.','Sa\'i starts at ___ and ends at ___.'),
   o:[L('Marwah, Safa','Marwah, Safa'),L('Safa, Marwah','Safa, Marwah'),L('Safa, Safa','Safa, Safa'),L('Hajar Aswad, Marwah','Black Stone, Marwah')], a:1,
   e:L('Safa → Marwah dikira 1, Marwah → Safa dikira 2… perjalanan ke-7 tamat di Marwah.','Safa → Marwah = 1, Marwah → Safa = 2… the 7th ends at Marwah.')},

@@ -67,8 +67,8 @@ function zPlace2(id){
    ${z.quick?`<div class="qfacts stag">${z.quick.map(([ic,a,b])=>`<div><span>${ic}</span><small>${esc(T(a))}</small><b>${esc(T(b))}</b></div>`).join('')}</div>`:''}
    <div class="zmas">${cards.join('')}</div>
    <div class="row" style="margin-top:6px">
-    ${i>0?`<button class="btn ghost" data-go="ziarah/p/${list[i-1].id}">‹ ${esc(T(list[i-1].t)).slice(0,24)}</button>`:''}<div class="spacer"></div>
-    ${i<list.length-1?`<button class="btn ghost" data-go="ziarah/p/${list[i+1].id}">${esc(T(list[i+1].t)).slice(0,24)} ›</button>`:''}
+    ${i>0?`<button class="btn ghost" data-go="ziarah/p/${list[i-1].id}">‹ ${navLbl(T(list[i-1].t),24)}</button>`:''}<div class="spacer"></div>
+    ${i<list.length-1?`<button class="btn ghost" data-go="ziarah/p/${list[i+1].id}">${navLbl(T(list[i+1].t),24)} ›</button>`:''}
    </div>`;
 }
 

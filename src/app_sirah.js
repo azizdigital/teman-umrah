@@ -54,7 +54,7 @@ function openSirah(id){
    ${(x.z||x.go)?`<div class="h3s">📍 ${T(L('Tempat ziarah berkaitan','Related ziarah sites'))}</div><div class="srs-z">${(x.z||[]).map(id=>{ const z=zById(id); return z?`<div class="srz" data-go="ziarah/p/${z.id}"><div class="srzp">${photo(z.f,z.e,'fill','')}</div><b>${esc(T(z.t))}</b></div>`:''; }).join('')}
      ${x.go?`<div class="srz srz-go" data-go="${x.go}"><div class="srzp">${typeof hijrahKitab==='function'?`<div class="hmini">${hijrahKitab(-1,true)}</div>`:'<div class="ph fill"><div class="phfb"><span>🗺️</span></div></div>'}</div><b>${T(L('Peta perjalanan Hijrah','Hijrah route map'))}</b></div>`:''}</div>`:''}
    <div class="h3s">📚 ${T(L('Sumber','Sources'))}</div><div class="srs-src">${x.src.map(s=>`<span>${esc(s)}</span>`).join('')}</div>
-   <div class="row" style="margin-top:14px">${pv?`<button class="btn ghost" data-srs="${pv.id}">‹ ${pv.a} · ${esc(T(pv.t)).slice(0,22)}…</button>`:''}<div class="spacer"></div>${nx?`<button class="btn ghost" data-srs="${nx.id}">${nx.a} · ${esc(T(nx.t)).slice(0,22)}… ›</button>`:''}</div>
+   <div class="row" style="margin-top:14px">${pv?`<button class="btn ghost" data-srs="${pv.id}">‹ ${pv.a} · ${navLbl(T(pv.t),22)}</button>`:''}<div class="spacer"></div>${nx?`<button class="btn ghost" data-srs="${nx.id}">${nx.a} · ${navLbl(T(nx.t),22)} ›</button>`:''}</div>
   </div>`);
   $('#sheetBody').scrollTop=0;
 }

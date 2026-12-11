@@ -81,7 +81,7 @@ const JENAZAH = {
  notes:[
   L('Tiada rukuk dan tiada sujud — semuanya dalam keadaan berdiri.','No ruku\' and no sujud — everything is done standing.'),
   L('Imam di Haramain biasanya memberi satu salam ke kanan. Dalam mazhab Syafie, salam kedua sunat — anda boleh menambahnya perlahan.','Haramain imams usually give one salam to the right. In the Shafi\'i school the second salam is sunnah — you may add it quietly.'),
-  L('Jika terlewat (masbuq): masuk dengan takbir, ikut imam, dan selepas imam salam sempurnakan takbir yang tertinggal dengan segera.','If late: join with a takbir, follow the imam, and after his salam quickly complete the missed takbirs.'),
+  L('Jika terlewat (masbuq): masuk dengan takbir, ikut imam, dan selepas imam salam sempurnakan takbir yang tertinggal berserta bacaannya (Fatihah, selawat, doa), kemudian salam.','If late: join with a takbir, follow the imam, and after his salam complete the missed takbirs together with their recitations (Fatihah, salawat, dua), then give salam.'),
   L('Wanita juga digalakkan menyertai solat jenazah di Haramain.','Women are also encouraged to join the funeral prayer at the Haramain.')
  ]
 };

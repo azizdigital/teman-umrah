@@ -20,7 +20,7 @@ const STEPS = [
   ],
   tips:[
    L('Lelaki: sapu Vaseline TANPA wangian di celah peha sebelum berihram untuk elak melecet.','Men: apply fragrance-free Vaseline to inner thighs before ihram to prevent chafing.'),
-   L('Wanita: pakai anak tudung sepanjang ihram — elak rambut gugur yang boleh dikenakan dam.','Women: wear an under-scarf throughout ihram — avoid hair falling, which may incur dam.'),
+   L('Wanita: pakai anak tudung sepanjang ihram — elak menggaru atau menyikat kuat hingga rambut tercabut (boleh dikenakan dam). Rambut yang gugur sendiri tiada dam.','Women: wear an under-scarf throughout ihram — avoid scratching or combing hard enough to pull hair out (may incur dam). Hair that falls out by itself incurs no dam.'),
    L('Bawa kain ihram dalam hand carry, bukan bagasi check-in.','Keep your ihram in hand carry, not checked luggage.')
   ]},
 
@@ -32,7 +32,7 @@ const STEPS = [
      L('KL → Jeddah: dalam pesawat sebelum melintasi Qarnul Manazil (krew/mutawwif akan umumkan ~1 jam sebelum mendarat).','KL → Jeddah: on board before crossing Qarn al-Manazil (crew/mutawwif announce ~1 hour before landing).'),
      L('Madinah → Makkah: Masjid Zulhulaifah (Bir Ali).','Madinah → Makkah: Dhul Hulaifah mosque (Bir Ali).'),
      L('Dari Taif: Qarnul Manazil (Masjid al-Sail al-Kabir).','From Taif: Qarn al-Manazil (al-Sail al-Kabir mosque).'),
-     L('Sudah di Makkah (umrah kedua): keluar ke Tanah Halal — Tan\'im (Masjid Aisyah, ~5 km) atau Ji\'ranah (~22 km).','Already in Makkah (2nd Umrah): go out to the halal land — Tan\'im (Aisha mosque, ~5 km) or Ji\'ranah (~22 km).')
+     L('Sudah di Makkah (umrah kedua): keluar ke Tanah Halal — Tan\'im (Masjid Aisyah, ~7.5 km) atau Ji\'ranah (~22 km).','Already in Makkah (2nd Umrah): go out to the halal land — Tan\'im (Aisha mosque, ~7.5 km) or Ji\'ranah (~22 km).')
    ]},
    {h:L('Ingat','Remember'), li:[
      L('Berniat di miqat atau SEBELUMNYA. Terlepas miqat tanpa niat = wajib dam (atau patah balik ke miqat).','Intend at or BEFORE the miqat. Passing it without intention = dam (or go back to the miqat).'),
@@ -97,7 +97,7 @@ const STEPS = [
    ]}
   ],
   tips:[
-   L('Ikut pandangan yang dipegang buku panduan tempatan: tersentuh kulit bukan mahram semasa tawaf tanpa sengaja/syahwat tidak membatalkan wuduk (untuk memudahkan jemaah).','Local guidebooks hold that unintentional touching of the opposite sex during tawaf does not break wudu (to ease pilgrims).'),
+   L('⚠️ Khilaf: pendapat muktamad mazhab Syafie — bersentuh kulit dengan bukan mahram membatalkan wuduk. Ketika sesak tawaf, buku panduan tempatan membenarkan berpegang kepada pendapat tidak batal jika tanpa sengaja dan tanpa syahwat. Rujuk ustaz/mutawwif.','⚠️ Differing views: the relied-upon Shafi\'i position is that skin contact with a non-mahram breaks wudu. In crowded tawaf, local guidebooks allow following the view that it does not, if unintentional and without desire. Ask your ustaz/mutawwif.'),
    L('Jika berpisah dan berjalan semata-mata untuk mencari kumpulan, pusingan itu sahaja batal — sambung semula.','If separated and walking only to find your group, only that round is void — resume.'),
    L('Penat? Boleh berhenti dan sambung dari tempat berhenti (afdal dari Hajar Aswad).','Tired? You may stop and resume from where you stopped (better from the Black Stone).'),
    L('Jangan ambil gambar/video semasa tawaf — fokus pada doa.','Do not take photos/videos during tawaf — focus on dua.')
@@ -182,8 +182,8 @@ const IHRAM_RULES = [
   ok:L('Dibenarkan: payung, berteduh di bangunan/kenderaan, meletak tangan di kepala.','Allowed: umbrella, shade of buildings/vehicles, placing a hand on the head.')},
  {who:'f', t:L('Menutup muka (niqab) & memakai sarung tangan.','Covering the face (niqab) & wearing gloves.'),
   ok:L('Tangan boleh disorok dalam telekung. Menutup hidung dengan tangan dari habuk dibenarkan. Pelitup muka (face mask): asalnya dilarang, tetapi harus tanpa dam jika ada keperluan kesihatan, risiko penularan penyakit atau arahan pihak berkuasa.','Hands may be tucked inside the telekung. Covering the nose with a hand against dust is allowed. Face mask: forbidden in principle, but permissible without dam for a health need, risk of infection or an instruction from the authorities.')},
- {who:'a', t:L('Memakai / menghidu wangian pada badan, pakaian, makanan.','Applying/smelling perfume on body, clothes, food.'),
-  ok:L('Dibenarkan (niat kebersihan): ubat gigi, sabun, syampu biasa, minyak angin. Pilih produk tanpa wangian bila boleh — semak label: "parfum/fragrance".','Allowed (for hygiene): toothpaste, regular soap, shampoo, ointment. Prefer fragrance-free — check labels for "parfum/fragrance".')},
+ {who:'a', t:L('Memakai wangian pada badan, pakaian, makanan.','Applying perfume to body, clothes, food.'),
+  ok:L('Terhidu bau wangi tanpa sengaja (cth. lalu di kedai minyak wangi): tiada dam. ⚠️ Sengaja menghidu wangian (cth. bunga, minyak wangi): ada khilaf — rujuk ustaz. Dibenarkan (niat kebersihan): ubat gigi, sabun, syampu biasa, minyak angin. Pilih produk tanpa wangian bila boleh — semak label: "parfum/fragrance".','Catching a scent unintentionally (e.g. passing a perfume shop): no dam. ⚠️ Deliberately sniffing perfume (e.g. flowers, perfume oil): views differ — ask your ustaz. Allowed (for hygiene): toothpaste, regular soap, shampoo, ointment. Prefer fragrance-free — check labels for "parfum/fragrance".')},
  {who:'a', t:L('Memakai minyak pada rambut kepala / janggut.','Applying oil to head hair / beard.'),
   ok:L('Losyen pelindung matahari tanpa wangian dibenarkan (niat kesihatan).','Fragrance-free sunscreen is allowed (for health).')},
  {who:'a', t:L('Mencabut / memotong rambut atau bulu.','Removing/cutting hair.'),
@@ -192,7 +192,7 @@ const IHRAM_RULES = [
   ok:L('Kuku pecah yang menyakitkan boleh dibuang tanpa dam.','A broken, painful nail may be removed without dam.')},
  {who:'a', t:L('Memburu binatang darat / memotong pokok di Tanah Haram.','Hunting land animals / cutting trees in the Haram.'),
   ok:L('Membunuh nyamuk/lalat yang mengganggu dibenarkan.','Killing bothersome mosquitoes/flies is allowed.')},
- {who:'a', t:L('Bernikah / menikahkan / meminang.','Marrying / officiating / proposing.'), ok:null},
+ {who:'a', t:L('Bernikah / menikahkan / meminang. (⚠️ Khilaf: meminang dalam mazhab Syafie hukumnya makruh, bukan haram — rujuk ustaz.)','Marrying / officiating / proposing. (⚠️ Views differ: in the Shafi\'i school proposing is disliked (makruh), not forbidden — ask your ustaz.)'), ok:null},
  {who:'a', t:L('Bersetubuh & pendahuluannya (bercumbu bersyahwat).','Intercourse & foreplay.'),
   ok:L('Suami isteri boleh berpimpin tangan ketika melintas jalan.','Spouses may hold hands when crossing the road.')},
  {who:'a', t:L('Bertengkar, berbantah, bercakap kotor (rafath, fusuq, jidal).','Quarrelling, arguing, obscene talk.'), ok:null}
@@ -213,7 +213,7 @@ const WOMEN_INFO = [
  L('Catat kitaran haid secara terperinci (tarikh mula/berhenti, warna, banyak/sedikit, tempoh suci) — membantu membezakan haid dan istihadah. Hadiri kelas haid sebelum pergi.','Record your cycle in detail (start/end dates, colour, flow, clean days) — it helps distinguish menses from istihadah. Attend a class beforehand.'),
  L('Pil tahan haid: dapatkan nasihat doktor dan mula beberapa minggu awal. Ada jemaah alami pendarahan berlebihan sebagai kesan sampingan. Di farmasi Saudi pil ini mahal (~SAR50–69).','Period-delay pills: see a doctor and start weeks earlier. Some experience heavy bleeding as a side effect. They are expensive in Saudi pharmacies (~SAR50–69).'),
  L('Wanita haid tetap berniat ihram di miqat dan kekal dalam ihram sehingga suci, kemudian mandi wajib dan tawaf.','Menstruating women still enter ihram at the miqat and remain in it until pure, then bathe and perform tawaf.'),
- L('Haid datang semula selepas tawaf, saie & gunting: jika lebih 24 jam selepas kering — sah; kurang 24 jam — tidak sah (ikut buku panduan tempatan, mazhab Syafie).','If bleeding returns after tawaf, sa\'i & trim: after more than 24 hours of dryness — valid; under 24 hours — not valid (local Shafi\'i guide).'),
+ L('Naqa\' (darah berhenti seketika dalam tempoh haid): tawaf yang dibuat semasa naqa\' adalah sah dengan syarat ketujuh-tujuh pusingan dibuat dalam keadaan yakin suci — tidak perlu tunggu 24 jam. Jika darah datang semula selepas itu, tawaf tetap sah (Muzakarah Haji Kebangsaan ke-40/1445H, Tabung Haji). Mandi wajib dahulu sebelum tawaf.','Naqa\' (a pause in bleeding within the menstrual period): tawaf done during naqa\' is valid provided all seven rounds are done while certain of being clean — no need to wait 24 hours. If bleeding returns afterwards, the tawaf remains valid (Malaysia\'s 40th National Hajj Muzakarah, 1445H, Tabung Haji). Take the obligatory bath before tawaf.'),
  L('Haid berterusan hingga hari pulang: jika berniat bersyarat — tahallul tanpa dam. Jika tidak — tahallul ihsar (sembelih kambing di tanah air & bergunting). Umrah wajib perlu diqada.','Still menstruating on departure day: with a conditional intention — exit without dam. Without it — tahallul ihsar (slaughter at home & trim). An obligatory Umrah must be made up.'),
  L('Bawa pad mencukupi walaupun sudah putus haid — ada kes darah keluar semula. Pad di sana mahal.','Bring enough pads even if menopausal — bleeding may return. Pads are expensive there.'),
  L('Semasa haid: banyakkan zikir, doa, selawat, dengar Quran & tadabbur, tazkirah, sedekah, bantu jemaah lain. Jangan rasa rugi.','During menses: dhikr, dua, salawat, listen to Quran, attend talks, give charity, help others. It is not a loss.'),
@@ -221,8 +221,8 @@ const WOMEN_INFO = [
 ];
 
 const REPEAT_INFO = [
- L('Umrah kedua dan seterusnya: keluar ke Tanah Halal (Tan\'im ~5 km / Ji\'ranah ~22 km), pakai ihram, niat, kemudian tawaf, saie, bergunting — wajib disempurnakan walaupun umrah sunat.','2nd and later Umrah: go to the halal land (Tan\'im ~5 km / Ji\'ranah ~22 km), wear ihram, intend, then tawaf, sa\'i, trim — must be completed even though it is voluntary.'),
- L('Ke Tan\'im: Makkah Bus percuma (bas no. 2 & 12), teksi sapu ~SR50, Uber ~SR30.','To Tan\'im: free Makkah Bus (routes 2 & 12), shared taxi ~SR50, Uber ~SR30.'),
+ L('Umrah kedua dan seterusnya: keluar ke Tanah Halal (Tan\'im ~7.5 km / Ji\'ranah ~22 km), pakai ihram, niat, kemudian tawaf, saie, bergunting — wajib disempurnakan walaupun umrah sunat.','2nd and later Umrah: go to the halal land (Tan\'im ~7.5 km / Ji\'ranah ~22 km), wear ihram, intend, then tawaf, sa\'i, trim — must be completed even though it is voluntary.'),
+ L('Ke Tan\'im: Makkah Bus SR4 sehala (bas no. 2 & 12; beli tiket di app Makkah Bus atau mesin di hentian), teksi sapu ~SR50, Uber ~SR30.','To Tan\'im: Makkah Bus SR4 one way (routes 2 & 12; buy tickets in the Makkah Bus app or at stop machines), shared taxi ~SR50, Uber ~SR30.'),
  L('Boleh buat umrah untuk orang lain (yang telah meninggal / uzur) selepas umrah sendiri selesai.','You may perform Umrah on behalf of others (deceased / unable) after completing your own.'),
  L('Umrah banyak = kurang masa iktikaf. Ikut tenaga; ada ulama berpandangan lebih baik perbanyakkan tawaf sunat.','More Umrahs = less i\'tikaf. Follow your stamina; some scholars prefer more voluntary tawaf.'),
  L('Tawaf wada\': buku panduan Malaysia (mazhab Syafie) mewajibkannya bagi yang meninggalkan Makkah ≥2 marhalah; ada pandangan lain mengatakan sunat bagi umrah. Ikut nasihat ustaz/mutawwif anda.','Farewell tawaf: Malaysian (Shafi\'i) guides make it obligatory when leaving Makkah ≥2 marhalah; other views say it is Sunnah for Umrah. Follow your ustaz/mutawwif.'),

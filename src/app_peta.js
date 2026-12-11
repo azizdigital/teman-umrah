@@ -49,7 +49,7 @@ const PETA = {
    {lo:39.9666,la:21.3522,n:L('Masjid Namirah','Namirah Mosque'),k:'site',lab:'l',zs:['namirah']},
    {lo:39.9842,la:21.3549,n:L('Jabal Rahmah','Jabal ar-Rahmah'),k:'site',lab:'b',zs:['jabal-rahmah','arafah']},
    {lo:39.9553,la:21.5622,n:L('Masjid Ji\'ranah','Ji\'ranah Mosque'),k:'miqat',lab:'l',zs:['jiranah'],d:L('Miqat umrah dari Makkah (Tanah Halal).','Miqat for umrah from Makkah (outside the Haram).')},
-   {lo:39.792,la:21.466,n:L('Tan\'im (Masjid Aisyah)','Tan\'im (Aishah Mosque)'),k:'miqat',lab:'t',d:L('Tanah Halal terdekat (±5 km), tempat ramai jemaah berniat untuk umrah kedua dan seterusnya.','The nearest point outside the Haram (~5 km), where many make intention for further umrahs.')},
+   {lo:39.792,la:21.466,n:L('Tan\'im (Masjid Aisyah)','Tan\'im (Aishah Mosque)'),k:'miqat',lab:'t',d:L('Tanah Halal terdekat (±7.5 km), tempat ramai jemaah berniat untuk umrah kedua dan seterusnya.','The nearest point outside the Haram (~7.5 km), where many make intention for further umrahs.')},
    {lo:39.615,la:21.443,n:L('Masjid Hudaibiah','Hudaybiyah Mosque'),k:'miqat',lab:'r',zs:['hudaibiah']},
    {lo:39.745,la:21.455,n:L('Muzium Dua Masjid Suci & Kompleks Kiswah','Two Holy Mosques Museum & Kiswah Complex'),k:'site',lab:false,zs:['muzium-makkah','kiswah'],d:L('Kawasan Umm al-Jud; kedudukan anggaran.','Umm al-Jud area; position approximate.')}
   ]},

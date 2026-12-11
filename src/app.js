@@ -1,7 +1,7 @@
 /* ============================================================
    TEMAN UMRAH — enjin app (satu fail, offline)
    ============================================================ */
-const APP_VER = '2.2';
+const APP_VER = '2.2.1';
 const KEY = 'temanUmrah.v1';
 const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => [...r.querySelectorAll(s)];
@@ -415,11 +415,12 @@ function raudhahTool(){
    <div class="chips" style="justify-content:center;margin:8px 0">${[10,20,30].map(v=>`<button class="chip ${S.slotInt===v?'on':''}" data-int="${v}">${v} min</button>`).join('')}</div>
    <div class="timer" id="slotT">--:--</div><div class="small muted">${T(L('ke pembukaan seterusnya pada','until the next opening at'))} <b id="slotN">--:--</b></div>
    <div class="small muted" style="margin-top:6px">${T(L('Bergetar 2 minit sebelum. Standby di skrin tempahan; cari simbol kilat hijau.','Vibrates 2 minutes before. Wait on the booking screen; look for the green lightning icon.'))}</div></div>
-  <div class="warnbox small">${T(L('Rasmi: permit PERCUMA melalui Nusuk sahaja · sekali setiap 365 hari · ~10 minit di dalam · batalkan jika tidak dapat hadir.','Official: FREE permit via Nusuk only · once every 365 days · ~10 minutes inside · cancel if you cannot attend.'))}</div>
+  <div class="warnbox small">${T(L('Rasmi: permit PERCUMA melalui Nusuk sahaja · tempahan biasa sekali setiap 365 hari · Instant Track bila berada dekat masjid · ~10 minit di dalam · batalkan slot yang tidak digunakan · masuk melalui dataran selatan, depan Pintu 37 (Bab Makkah).','Official: FREE permit via Nusuk only · regular booking once every 365 days · Instant Track when near the mosque · ~10 minutes inside · cancel slots you won\'t use · enter via the southern courtyards, in front of Gate 37 (Bab Makkah).'))}</div>
   <div class="card block small"><ul>
    <li>${T(L('Lokasi Nusuk: "Always". Tempahan secara individu.','Nusuk location: "Always". Bookings are individual.'))}</li>
    <li>${T(L('"Not enough capacity"? Undur & cuba lagi — ada yang cuba 10–15 kali.','"Not enough capacity"? Go back & retry — some try 10–15 times.'))}</li>
-   <li>${T(L('Lelaki: slot 18:00–18:29 boleh kekal hingga Isyak. Wanita: cuba dari 8 pagi.','Men: 18:00–18:29 slot lasts until Isha. Women: try from 8am.'))}</li>
+   <li>${T(L('Waktu rasmi — lelaki: 2 pagi–Subuh & 11:20 pagi–Isyak; wanita: selepas Subuh–11 pagi & selepas Isyak–2 pagi (Jumaat berbeza).','Official hours — men: 2am–Fajr & 11:20am–Isha; women: after Fajr–11am & after Isha–2am (Fridays differ).'))}</li>
+   <li>${T(L('Tips jemaah — lelaki: slot 18:00–18:29 boleh kekal hingga Isyak. Wanita: cuba dari 8 pagi.','Pilgrim tips — men: 18:00–18:29 slot lasts until Isha. Women: try from 8am.'))}</li>
    <li>${T(L('Beratur paling lewat 45 minit sebelum slot. Jangan tunjuk QR kepada orang lain.','Queue 45 minutes before. Never show your QR to strangers.'))}</li></ul></div>
   <button class="btn block" data-go="mod/qr">🔳 ${u('qr')}</button>`;
 }
@@ -525,9 +526,9 @@ VIEWS.madinah = () => {
   const rows=[[L('Lelaki — solat fardu dalam Raudhah','Men — fard prayer inside'),L('Slot ~30 min sebelum waktu solat','Slot ~30 min before prayer time')],
     [L('Lelaki — duduk lebih lama','Men — stay longer'),L('Slot 18:00–18:29 (lepas Maghrib) hingga Isyak','18:00–18:29 slot (after Maghrib) until Isha')],
     [L('Wanita','Women'),L('Cuba slot dari 8 pagi ke atas','Try slots from 8am onwards')],
-    [L('Wanita — slot Subuh','Women — Fajr slot'),L('Slot pertama ~5:40; solat Subuh di pintu 12/13','First slot ~5:40; pray Fajr near gates 12/13')]];
+    [L('Wanita — slot Subuh','Women — Fajr slot'),L('Slot pertama ~5:40 (selepas Subuh); masuk melalui dataran selatan depan Pintu 37','First slot ~5:40 (after Fajr); enter via the southern courtyards in front of Gate 37')]];
   return `<div class="banner">${photo(FOTO_HERO[1].f,'🕌','fill',T(FOTO_HERO[1].t))}<div class="bshade"></div><div class="btxt"><div class="h1" style="margin:0">🌙 ${u('madinah')}</div></div></div>
-  <div class="warnbox"><b>${T(L('Peraturan rasmi','Official rules'))}</b><br>${T(L('Permit Raudhah PERCUMA melalui Nusuk sahaja · sekali setiap 365 hari · ~10 minit di dalam · tidak hadir tanpa batal = tidak boleh tempah setahun.','Rawdah permit is FREE via Nusuk only · once every 365 days · ~10 minutes inside · no-show without cancelling = no booking for a year.'))}</div>
+  <div class="warnbox"><b>${T(L('Peraturan rasmi','Official rules'))}</b><br>${T(L('Permit Raudhah PERCUMA melalui Nusuk sahaja · tempahan biasa sekali setiap 365 hari (permit tidak digunakan tetap dikira — batalkan jika tidak dapat hadir) · Instant Track bila berada dekat Masjid Nabawi · ~10 minit di dalam · masuk melalui dataran selatan, depan Pintu 37 (Bab Makkah).','Rawdah permit is FREE via Nusuk only · regular booking once every 365 days (an unused permit still counts — cancel if you cannot attend) · Instant Track when near the Prophet\'s Mosque · ~10 minutes inside · enter via the southern courtyards, in front of Gate 37 (Bab Makkah).'))}<br><b>${T(L('Waktu rasmi','Official hours'))}</b>: ${T(L('lelaki 2 pagi–Subuh & 11:20 pagi–Isyak; wanita selepas Subuh–11 pagi & selepas Isyak–2 pagi. Jumaat berbeza — semak Nusuk.','men 2am–Fajr & 11:20am–Isha; women after Fajr–11am & after Isha–2am. Fridays differ — check Nusuk.'))}</div>
   <div class="banner short">${photo(FOTO_PLACE.nabawi[2],'🌿','fill',T(L('Raudhah','Rawdah')))}<div class="bshade"></div><div class="btxt"><b>${T(L('Pemasa slot ada dalam Mod Tanah Suci 🕋','The slot timer is in Holy Land Mode 🕋'))}</b></div></div>
   <div class="h2">📲 ${T(L('Langkah Nusuk','Nusuk steps'))}</div>
   <div class="card block"><ul>
@@ -536,7 +537,7 @@ VIEWS.madinah = () => {
    <li>${T(L('Pilih "Rawdah" (berasingan daripada permit umrah) → jantina → tarikh & masa.','Choose "Rawdah" (separate from the Umrah permit) → gender → date & time.'))}</li>
    <li>${T(L('Tempahan secara individu. "Not enough capacity"? Undur & cuba lagi — ada yang cuba 10–15 kali.','Bookings are individual. "Not enough capacity"? Go back & retry — some try 10–15 times.'))}</li>
    <li>${T(L('Simpan screenshot QR. Beratur paling lewat 45 minit sebelum slot; ikut arahan petugas.','Screenshot the QR. Queue at least 45 minutes before; follow staff.'))}</li></ul></div>
-  <div class="h2">🕰️ ${T(L('Waktu disyorkan jemaah','Times recommended by pilgrims'))}</div>
+  <div class="h2">🕰️ ${T(L('Waktu disyorkan jemaah (dalam waktu rasmi)','Times recommended by pilgrims (within official hours)'))}</div>
   <div class="card">${rows.map(([a,b])=>`<div class="numrow"><b class="small" style="min-width:45%">${T(a)}</b><span class="small">${T(b)}</span></div>`).join('')}</div>
   <div class="h2">🤍 ${T(L('Adab di Raudhah & makam','Etiquette at the Rawdah & grave'))}</div>
   <div class="card block"><ul>
@@ -546,7 +547,7 @@ VIEWS.madinah = () => {
    <li>${T(L('Jangan tunjuk QR kepada orang tidak dikenali; jangan beli permit.','Never show your QR to strangers; never buy a permit.'))}</li></ul></div>
   ${doaChip('salam-nabi')}${doaChip('masuk-madinah')}${doaChip('baqi')}
   <div class="h2">🌿 ${T(L('Jika belum dapat slot','If you cannot get a slot'))}</div>
-  <div class="tipbox">${T(L('Wanita: pinggir Raudhah melalui pintu 32 selepas Subuh & Isyak (dikongsi jemaah). Seluruh Masjid Nabawi tetap mulia — solat di mana-mana = 1,000 kali ganda.','Women: the Rawdah edge via gate 32 after Fajr & Isha (shared by pilgrims). The whole mosque is blessed — prayer anywhere = 1,000×.'))}</div>
+  <div class="tipbox">${T(L('Wanita (tanpa permit): pinggir Raudhah melalui pintu 32 selepas Subuh & Isyak (dikongsi jemaah; ikut papan tanda semasa). Seluruh Masjid Nabawi tetap mulia — solat di mana-mana = 1,000 kali ganda.','Women (without a permit): the Rawdah edge via gate 32 after Fajr & Isha (shared by pilgrims; follow current signage). The whole mosque is blessed — prayer anywhere = 1,000×.'))}</div>
   <div class="h2">🗺️ ${T(L('Ziarah sekitar Madinah','Sites around Madinah'))}</div>
   <div class="card list">
    <div class="li"><span class="ic">🕌</span><div><b>Masjid Quba</b><span class="small muted">${T(L('Berwuduk dari hotel & solat di sini = pahala seperti umrah. Van ~2 riyal dari gate 309.','Wudu at your hotel & pray here = reward like Umrah. Van ~2 riyal from gate 309.'))}</span></div></div>
@@ -586,7 +587,7 @@ const MAPS = {
   [2,196,226,L('Raudhah','Rawdah'),L('Antara rumah Nabi & mimbar — "taman dari taman-taman syurga". Permaidani hijau. Permit Nusuk diperlukan.','Between the Prophet\'s house & minbar — "a garden of Paradise". Green carpet. Nusuk permit required.')],
   [3,160,252,L('Mimbar','Minbar'),L('Mimbar Nabi ﷺ di hujung barat Raudhah.','The Prophet\'s ﷺ minbar at the west end of the Rawdah.')],
   [4,258,186,L('Kubah Hijau','Green Dome'),L('Penanda lokasi makam dari luar.','Marks the grave\'s location from outside.')],
-  [5,330,170,L('Pintu wanita ke Raudhah','Women\'s Rawdah entrance'),L('Jemaah berkongsi: pintu 25 (tepi Baqi\') & 37 untuk slot wanita; ikut papan tanda semasa.','Pilgrims report gates 25 (by Baqi\') & 37 for women\'s slots; follow current signage.')],
+  [5,130,264,L('Pintu masuk Raudhah (Pintu 37)','Rawdah entrance (Gate 37)'),L('Rasmi: masuk Raudhah (lelaki & wanita) melalui dataran selatan, depan Pintu 37 (Bab Makkah). Ikut papan tanda semasa.','Official: Rawdah entry (men & women) is via the southern courtyards, in front of Gate 37 (Bab Makkah). Follow current signage.')],
   [6,376,120,L('Perkuburan Baqi\'','Baqi\' cemetery'),L('Di sebelah timur masjid.','East of the mosque.')],
   [7,200,40,L('Dataran & payung gergasi','Courtyards & giant umbrellas'),L('Payung terbuka siang. Ambil gambar nombor pintu untuk titik jumpa.','Umbrellas open by day. Photograph gate numbers as meeting points.')],
   [8,200,286,L('Arah kiblat (selatan)','Qiblah (south)'),L('Masjid Quba ~3 km ke selatan.','Quba mosque ~3 km south.')]
