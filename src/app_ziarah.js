@@ -124,7 +124,7 @@ function zDoaLinks(id){
 }
 function passportView(){
   const n=ZIARAH.filter(z=>S.stamps[z.id]).length;
-  return `<div class="passhead"><div class="pcover"><span>🛂</span><b>${T(L('PASPORT ZIARAH','ZIARAH PASSPORT'))}</b><small>Teman Umrah</small></div>
+  return `<div class="passhead"><div class="pcover"><img class="plogo" src="${APP_LOGO}" alt=""><b>${T(L('PASPORT ZIARAH','ZIARAH PASSPORT'))}</b><small>Teman Umrah</small></div>
     <div><div class="h1" style="margin:0">${n} / ${ZIARAH.length}</div><div class="small muted">${T(L('Tekan "Dah sampai" di setiap tempat untuk mendapatkan cop.','Tap "I\'m here" at each place to get a stamp.'))}</div></div></div>
    ${ZREG.filter(R=>R.id!=='hijrah').map(R=>`<div class="h2" style="color:${ZCOL[R.id]}">${R.e} ${T(R.t)}</div>
     <div class="stamps">${ZIARAH.filter(z=>zReg(z)===R.id).map((z,k)=>{ const st=S.stamps[z.id];

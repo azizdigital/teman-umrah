@@ -203,7 +203,7 @@ VIEWS.home = () => {
 function ptile(go,f,ic,b,s){ return `<div class="tile ptile" data-go="${go}">${photo(f,ic,'thumb')}<div class="pt"><b>${tx(b)}</b><small>${tx(s)}</small></div></div>`; }
 function tx(v){ return v && typeof v==='object' ? T(v) : (v??''); }
 function tile(go,ic,b,s){ return `<div class="tile" data-go="${go}"><span class="ic">${ic}</span><b>${tx(b)}</b><small>${tx(s)}</small></div>`; }
-function footer(){ return `<div class="footer"><b>Teman Umrah</b> v${APP_VER} — Aziz Mohamad, Faith Development Division<br>Works offline · Data stays on this device</div>`; }
+function footer(){ return `<div class="footer"><img class="flogo" src="${APP_LOGO}" alt=""><b>Teman Umrah</b> v${APP_VER} — Aziz Mohamad, Faith Development Division<br>Works offline · Data stays on this device</div>`; }
 
 /* ---------- GUIDE ---------- */
 VIEWS.guide = (r) => {
