@@ -5,6 +5,7 @@
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-ar: "DK IndoPak","Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic","Geeza Pro","Times New Roman",serif;
   --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);   /* iPhone app skrin utama: bar status (jam/bateri) di atas app */
 }
 /* ---------- THEMES ---------- */
 [data-theme="dark"]{
@@ -38,7 +39,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 a{color:var(--acc)}
 .app{max-width:760px;margin:0 auto;min-height:100vh;padding-bottom:calc(84px + var(--safe-b))}
 /* ---------- TOPBAR ---------- */
-.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:10px 14px;
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:calc(10px + var(--safe-t)) calc(14px + env(safe-area-inset-right,0px)) 10px calc(14px + env(safe-area-inset-left,0px));
   background:var(--navbg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .topbar .logo{width:38px;height:38px;flex:none;border-radius:9px;object-fit:cover;display:block}
 .topbar .ttl{flex:1;min-width:0}
@@ -201,7 +202,7 @@ input:focus,textarea:focus{border-color:var(--acc)}
 /* ---------- MODAL ---------- */
 .modal{position:fixed;inset:0;z-index:60;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.5)}
 .modal.on{display:flex;animation:fade .2s}
-.sheet{width:100%;max-width:760px;max-height:88vh;overflow:auto;background:var(--bg);border-radius:24px 24px 0 0;padding:8px 16px calc(20px + var(--safe-b));border-top:1px solid var(--line)}
+.sheet{width:100%;max-width:760px;max-height:calc(88vh - var(--safe-t));overflow:auto;background:var(--bg);border-radius:24px 24px 0 0;padding:8px 16px calc(20px + var(--safe-b));border-top:1px solid var(--line)}
 .sheet .grab{width:44px;height:5px;border-radius:9px;background:var(--line);margin:6px auto 10px}
 .toast{position:fixed;left:50%;bottom:calc(96px + var(--safe-b));transform:translateX(-50%) translateY(20px);opacity:0;z-index:70;background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:700;font-size:14px;transition:.25s;pointer-events:none;max-width:90vw;text-align:center}
 .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
@@ -220,7 +221,7 @@ input:focus,textarea:focus{border-color:var(--acc)}
 .phr .a{font-family:var(--font-ar);font-size:22px;direction:rtl;text-align:right;grid-row:span 2}
 .phr .r{font-weight:700;color:var(--acc)}
 .phr .m{font-size:13px;color:var(--tx2)}
-.bigshow{position:fixed;inset:0;z-index:80;background:#fff;color:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px;text-align:center;font-size:34px;font-weight:800}
+.bigshow{position:fixed;inset:0;z-index:80;background:#fff;color:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(30px + var(--safe-t)) 30px calc(30px + var(--safe-b));text-align:center;font-size:34px;font-weight:800}
 .bigshow small{font-size:16px;font-weight:600;color:#555;margin-top:20px}
 .footer{text-align:center;color:var(--tx3);font-size:12px;padding:26px 10px 6px}
 .footer b{color:var(--tx2)}
@@ -312,11 +313,11 @@ input:focus,textarea:focus{border-color:var(--acc)}
 .gtxt small{color:var(--tx2);font-size:12.5px;line-height:1.4}
 
 /* lightbox */
-.lightbox{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;animation:fadein .25s both}
+.lightbox{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(16px + var(--safe-t)) 16px calc(16px + var(--safe-b));animation:fadein .25s both}
 .lightbox.out{animation:fadeout .22s both}
 .lightbox img{max-width:100%;max-height:82vh;border-radius:12px;animation:pop .35s both}
 .lbcap{color:#fff;margin-top:12px;font-weight:700;text-align:center}
-.lbx{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:none;background:rgba(255,255,255,.15);color:#fff;font-size:20px}
+.lbx{position:absolute;top:calc(14px + var(--safe-t));right:14px;width:44px;height:44px;border-radius:50%;border:none;background:rgba(255,255,255,.15);color:#fff;font-size:20px}
 @keyframes fadein{from{opacity:0}to{opacity:1}}
 @keyframes fadeout{to{opacity:0}}
 
@@ -330,7 +331,7 @@ body.modmode .topbar,body.modmode .bnav{display:none}
 body.modmode .app{padding-bottom:24px}
 .modview{animation:slideUp .35s cubic-bezier(.2,.8,.2,1) both}
 @keyframes slideUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
-.modhead{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:12px 4px;margin:0 -4px 10px;background:var(--bg)}
+.modhead{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:calc(12px + var(--safe-t)) 4px 12px;margin:0 -4px 10px;background:var(--bg)}
 .modhead .ttl{flex:1;display:flex;flex-direction:column;line-height:1.15}
 .modhead .ttl b{font-size:19px}
 .modhead .ttl small{color:var(--tx3);font-size:12px}
@@ -585,6 +586,14 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center;justify-conten
 #pwabar.ok{border-color:var(--ok)} #pwabar.warn{border-color:var(--warn)} #pwabar.upd{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,var(--card))}
 #pwabar .mini{margin-left:auto}
 body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
+/* jalur muat turun offline di bawah bar atas */
+#dlstrip{position:absolute;left:0;right:0;top:100%;height:22px;margin:0;padding:0 12px;border:0;border-bottom:1px solid var(--line);background:var(--navbg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--tx2);font-family:inherit;font-size:11.5px;font-weight:600;line-height:22px;text-align:left;cursor:pointer;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;transition:opacity .35s}
+#dlstrip i{position:absolute;left:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--acc),#f3d98f);transition:width .3s}
+#dlstrip span{position:relative}
+#dlstrip.ok{color:var(--ok)} #dlstrip.ok i{background:var(--ok)} #dlstrip.warn{color:var(--warn)} #dlstrip.warn i{background:var(--warn)}
+#dlstrip.gone{opacity:0}
+.dlbig{height:12px;border-radius:99px;background:var(--card2);overflow:hidden;margin:6px 0 8px}
+.dlbig i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),#f3d98f);border-radius:99px;transition:width .3s}
 .pwainst{display:flex;gap:12px;align-items:center;margin:14px 0 4px;border:1px solid color-mix(in srgb,var(--acc) 45%,var(--line))}
 .pwainst .pi{width:46px;height:46px;border-radius:11px;flex:none}
 .steps-ios{padding-left:22px;line-height:1.7;font-size:15px}
@@ -726,7 +735,7 @@ body.modmode #pwabar{bottom:calc(14px + env(safe-area-inset-bottom))}
 #sgrp{display:flex;gap:6px;flex-wrap:wrap}
 .topbar .ttl b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:430px){
-  .topbar{gap:7px;padding:10px 10px}
+  .topbar{gap:7px;padding:calc(10px + var(--safe-t)) 10px 10px}
   .topbar .iconbtn{min-width:36px;height:36px;padding:0 7px}
   .topbar .logo{width:34px;height:34px}
   .topbar .ttl b{font-size:16px}

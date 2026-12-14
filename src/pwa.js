@@ -24,6 +24,30 @@ function pwaBar(html, pct, cls=''){
   b.className=cls; b.innerHTML=`<div class="pwt">${html}</div>${pct!=null?`<div class="pwp"><i style="width:${Math.max(2,pct)}%"></i></div>`:''}`;
 }
 
+/* ---- jalur muat turun offline (nipis, di bawah bar atas; tekan = butiran) ---- */
+let DLS={pct:0,txt:'',det:'',cls:''};
+function dlStrip(pct, txt, det, cls=''){
+  let el=document.getElementById('dlstrip');
+  if(pct==null){ if(el){ el.classList.add('gone'); setTimeout(()=>{ const e=document.getElementById('dlstrip'); if(e && e.classList.contains('gone')) e.remove(); },400); } return; }
+  DLS={pct,txt,det,cls};
+  const top=document.querySelector('.topbar'); if(!top) return;
+  if(!el){ el=document.createElement('button'); el.id='dlstrip'; el.type='button'; el.onclick=dlSheet; top.appendChild(el); }
+  el.className=cls; el.setAttribute('aria-label', txt);
+  el.innerHTML=`<i style="width:${Math.max(2,Math.min(100,pct))}%"></i><span>${txt}</span>`;
+  if(document.getElementById('dlsheet')) dlSheet(true);
+}
+function dlSheet(refresh){
+  const html=`<div id="dlsheet"><div class="h2" style="margin-top:0">⬇️ ${PL('Simpanan offline','Offline storage')}</div>
+   <div class="dlbig"><i style="width:${Math.max(2,DLS.pct)}%"></i></div>
+   <p><b>${Math.floor(DLS.pct)}%</b> · ${DLS.det||''}</p>
+   <div class="small muted">${PL('Foto, audio doa dan peta disimpan dalam telefon supaya app boleh digunakan tanpa internet di Tanah Suci. Data anda (senarai, cop pasport) tidak terjejas.','Photos, dua audio and maps are saved on the phone so the app works without internet in the Holy Land. Your data (lists, passport stamps) is not affected.')}</div>
+   <div class="row" style="gap:8px;margin-top:12px">${PWA.dl?`<button class="btn sm ghost" id="dlPause">⏸ ${PL('Jeda','Pause')}</button>`:(DLS.pct<100?`<button class="btn sm" id="dlGo">▶️ ${PL('Teruskan','Resume')}</button>`:'')}</div></div>`;
+  if(refresh===true){ const b=document.getElementById('sheetBody'); if(b && document.getElementById('dlsheet')) b.innerHTML=html; else return; }
+  else openSheet(html);
+  const p=document.getElementById('dlPause'); if(p) p.onclick=()=>{ if(PWA.dl){ PWA.dl.stop=true; PWA.dl.paused=true; } };
+  const g=document.getElementById('dlGo'); if(g) g.onclick=()=>{ closeSheet(); pwaDownload(); };
+}
+
 /* ---- senarai aset & status ---- */
 async function pwaManifest(){
   try{ const r=await fetch('assets.json',{cache:'no-store'}); if(r.ok) return await r.json(); }catch(e){}
@@ -41,18 +65,18 @@ async function pwaStatus(){
 /* ---- muat turun semua untuk offline ---- */
 async function pwaDownload(force=false){
   if(!PWA.on || PWA.dl) return;
-  if(!navigator.onLine){ pwaBar('📴 '+PL('Tiada internet — muat turun akan disambung bila talian ada.','Offline — download will resume when online.'),null,'warn'); return; }
+  if(!navigator.onLine){ const s0=await pwaStatus().catch(()=>null); if(s0 && s0.need.length) dlStrip(s0.done/s0.n*100,'📴 '+PL('Tiada internet · muat turun disambung bila ada talian','Offline · download resumes when online'),PL(`${s0.done}/${s0.n} fail disimpan`,`${s0.done}/${s0.n} files saved`),'warn'); return; }
   const st=await pwaStatus(); if(!st) return;
   const have = force ? {} : pwaHave();
   const need = force ? st.man.files : st.need;
-  if(!need.length){ pwaBar(null); return; }
+  if(!need.length){ dlStrip(null); return; }
   try{ navigator.storage?.persist?.(); }catch(e){}
   const cache=await caches.open(PWA.MEDIA_CACHE);
   const bytesTotal=st.man.files.reduce((a,f)=>a+f.s,0);
   let bytesDone=st.man.files.filter(f=>!need.includes(f)).reduce((a,f)=>a+f.s,0), nDone=st.man.files.length-need.length, fail=0;
   PWA.dl={stop:false};
   const show=()=>{ const pct=bytesDone/bytesTotal*100;
-    pwaBar(`⬇️ <b>${PL('Menyimpan app untuk guna tanpa internet','Saving the app for offline use')}</b> · ${Math.floor(pct)}% <small>${nDone}/${st.man.files.length} ${PL('fail','files')} · ${fmtMB(bytesDone)} / ${fmtMB(bytesTotal)}</small>`, pct);
+    dlStrip(pct, `⬇️ ${PL('Menyimpan untuk offline','Saving for offline')} · ${Math.floor(pct)}%`, `${nDone}/${st.man.files.length} ${PL('fail','files')} · ${fmtMB(bytesDone)} / ${fmtMB(bytesTotal)}`);
     if(route().v==='settings') pwaRefreshPanel(); };
   show();
   const q=[...need]; const workers=Array.from({length:4},async()=>{
@@ -72,10 +96,11 @@ async function pwaDownload(force=false){
   // buang fail lama yang tiada lagi dalam senarai
   const keep=new Set(st.man.files.map(f=>new URL(f.p,location.href).href));
   for(const req of await cache.keys()) if(!keep.has(req.url)) await cache.delete(req);
-  const stopped=PWA.dl.stop; PWA.dl=null;
-  if(fail || stopped){ pwaBar(`⚠️ ${PL(`${fail} fail belum disimpan. Akan dicuba lagi bila ada internet.`,`${fail} files not saved yet. Will retry when online.`)} <button class="mini" id="pwaRetry">${PL('Cuba lagi','Retry')}</button>`,null,'warn');
-    const b=document.getElementById('pwaRetry'); if(b) b.onclick=()=>pwaDownload(); }
-  else { pwaBar(`✅ <b>${PL('Siap! App boleh digunakan tanpa internet.','Done! The app now works offline.')}</b>`,100,'ok'); setTimeout(()=>pwaBar(null),4000); if(typeof probeMedia==='function'){ probeMedia(); } }
+  const stopped=PWA.dl.stop, paused=PWA.dl.paused; PWA.dl=null;
+  const pctEnd=bytesDone/bytesTotal*100, detEnd=`${nDone}/${st.man.files.length} ${PL('fail','files')} · ${fmtMB(bytesDone)} / ${fmtMB(bytesTotal)}`;
+  if(paused) dlStrip(pctEnd, `⏸ ${PL('Dijeda','Paused')} · ${Math.floor(pctEnd)}% · ${PL('tekan untuk teruskan','tap to resume')}`, detEnd, 'warn');
+  else if(fail || stopped) dlStrip(pctEnd, `⚠️ ${PL(`${fail} fail belum disimpan · tekan untuk cuba lagi`,`${fail} files not saved · tap to retry`)}`, detEnd, 'warn');
+  else { dlStrip(100, `✅ ${PL('Siap! App boleh digunakan tanpa internet','Done! The app works offline')}`, detEnd, 'ok'); setTimeout(()=>{ if(!PWA.dl) dlStrip(null); },4000); if(typeof probeMedia==='function'){ probeMedia(); } }
   if(route().v==='settings') render();
 }
 window.addEventListener('online',()=>{ if(!pwaAutoOK()) return; pwaStatus().then(s=>{ if(s && s.need.length) pwaDownload(); }); });
@@ -185,7 +210,7 @@ if(PWA.on){
   window.addEventListener('load', async ()=>{
     try{
       const lb=localStorage.getItem('temanUmrah.lastBuild');
-      if(PWA.build){ if(lb && lb!==PWA.build) setTimeout(()=>toast('✅ '+PL('Teman Umrah dikemas kini ke versi ','Teman Umrah updated to version ')+APP_VER),900); localStorage.setItem('temanUmrah.lastBuild',PWA.build); }
+      if(PWA.build){ if(lb && lb!==PWA.build){ setTimeout(()=>{ pwaBar(`✅ <b>${PL('Teman Umrah dikemas kini ke versi ','Teman Umrah updated to version ')}${esc(PWA.build)}</b>`,null,'ok'); setTimeout(()=>pwaBar(null),5000); },700); } localStorage.setItem('temanUmrah.lastBuild',PWA.build); }
       PWA.reg = await navigator.serviceWorker.register('sw.js');
       if(PWA.reg.waiting && navigator.serviceWorker.controller) pwaShowUpdate();
       PWA.reg.addEventListener('updatefound',()=>{ const nw=PWA.reg.installing; nw && nw.addEventListener('statechange',()=>{ if(nw.state==='installed' && navigator.serviceWorker.controller) pwaShowUpdate(); }); });
@@ -195,6 +220,9 @@ if(PWA.on){
       if(pwaAutoOK()){ const st=await pwaStatus(); if(st && st.need.length) pwaDownload(); }
       // semak versi baru setiap kali app dibuka semula
       document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') pwaCheckUpdate(false); });
+      // iPhone (app skrin utama) kadang-kadang disambung semula tanpa visibilitychange
+      window.addEventListener('pageshow',e=>{ if(e.persisted) pwaCheckUpdate(false); });
+      window.addEventListener('focus',()=>{ const t=Date.now(); if(t-(PWA.lastChk||0)>60000){ PWA.lastChk=t; pwaCheckUpdate(false); } });
       setTimeout(()=>pwaCheckUpdate(false), 3000);
     }catch(e){ console.warn('SW', e); }
   });
