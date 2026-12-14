@@ -35,7 +35,20 @@ for sub in ['audio','img','3d']:
     add(f'{sub}/{f}', open(os.path.join(p,f),'rb').read())
 
 # ---- ikon ----
+LOGO=os.path.join(R,'media/icon/logo.png')   # logo Teman Umrah (1254x1254, bingkai emas); tiada fail = ikon dilukis
 def icon(size, maskable=False):
+  if os.path.exists(LOGO): return logo_icon(size, maskable)
+  return icon_drawn(size, maskable)
+def logo_icon(size, maskable):
+  im=Image.open(LOGO).convert('RGBA'); N=im.width
+  if maskable:   # iOS/Android memotong bucu sendiri: guna bahagian dalam bingkai emas, bucu diisi warna latar logo
+    k=round(N*36/1254); im=im.crop((k,k,N-k,N-k)); M=im.width
+    m=Image.new('L',(M,M),0); ImageDraw.Draw(m).rounded_rectangle([0,0,M-1,M-1],radius=round(N*300/1254),fill=255)
+    bg=Image.new('RGBA',(M,M),(4,28,34,255)); bg.paste(im,(0,0),m); im=bg
+  else:          # bucu luar bingkai dijadikan lutsinar
+    m=Image.new('L',(N,N),0); ImageDraw.Draw(m).rounded_rectangle([0,0,N-1,N-1],radius=round(N*350/1254),fill=255); im.putalpha(m)
+  return im.resize((size,size),Image.LANCZOS)
+def icon_drawn(size, maskable=False):
   W=size*4; im=Image.new('RGBA',(W,W),(0,0,0,0)); d=ImageDraw.Draw(im)
   # latar kecerunan zamrud
   bg=Image.new('RGBA',(W,W)); gd=ImageDraw.Draw(bg)
@@ -73,7 +86,7 @@ os.makedirs(os.path.join(D,'fonts'),exist_ok=True); shutil.copy(os.path.join(R,'
 for fn in ['IMFellEnglish-Regular.woff2','IMFellEnglish-Italic.woff2','OFL-IMFellEnglish.txt']: shutil.copy(os.path.join(R,'media/font',fn),os.path.join(D,'fonts',fn))
 css=rd('style.css').replace('/*__FONTFACE__*/',"@font-face{font-family:'DK IndoPak';src:url(fonts/DigitalKhattIndoPak.woff2) format('woff2');font-display:swap}@font-face{font-family:'Fell';font-style:normal;src:url(fonts/IMFellEnglish-Regular.woff2) format('woff2');font-display:swap}@font-face{font-family:'Fell';font-style:italic;src:url(fonts/IMFellEnglish-Italic.woff2) format('woff2');font-display:swap}")
 tmp=rd('index.html').replace('/*__CSS__*/',css).replace('/*__JS__*/',js)
-core_hash=h8(tmp.encode())
+core_hash=h8(tmp.encode()+(open(LOGO,'rb').read() if os.path.exists(LOGO) else b''))   # logo baru = build baru (ikon dikemas kini)
 BUILD=f"{APP_VER}.{core_hash[:6]}"
 head='''<link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
